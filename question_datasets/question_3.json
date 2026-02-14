@@ -1,0 +1,3038 @@
+[
+  {
+    "question_id": 1,
+    "question": "Early contact between the Hittites and the Mycenaeans influenced the exchange of chariot-warfare techniques.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 2,
+    "question": "Which interaction introduced Lapita pottery motifs into remote Pacific island societies?",
+    "type": "MCQ",
+    "options": {
+      "a": "Nomadic steppe raids",
+      "b": "Inter-island voyaging",
+      "c": "Arab merchant fleets",
+      "d": "Chinese tributary missions"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 3,
+    "question": "Phoenician settlers in North Africa exchanged agricultural knowledge with early Berber communities.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 4,
+    "question": "Which interaction carried tin from Central Europe into Bronze Age Anatolia?",
+    "type": "MCQ",
+    "options": {
+      "a": "Riverine exploration",
+      "b": "Overland trade corridors",
+      "c": "Colonial occupation",
+      "d": "Religious missions"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 5,
+    "question": "The Nok culture’s early ironworking may have diffused through contact with migrating West African groups.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 6,
+    "question": "Which interaction helped spread domesticated camel use into Arabia?",
+    "type": "MCQ",
+    "options": {
+      "a": "Greek colonization",
+      "b": "Central Asian migrations",
+      "c": "North African trade routes",
+      "d": "Indian Ocean naval warfare"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 7,
+    "question": "The Olmec influence on early Zapotec ceremonial architecture arose partly from regional trade contact.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 8,
+    "question": "Which interaction allowed amber from the Baltic to reach Mediterranean artisans?",
+    "type": "MCQ",
+    "options": {
+      "a": "Greek naval expeditions",
+      "b": "The Amber Road trade network",
+      "c": "Persian imperial taxation",
+      "d": "Nomadic resettlement"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 9,
+    "question": "Indus Valley traders may have influenced Mesopotamian weight and measure systems through maritime exchanges.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 10,
+    "question": "Which interaction introduced early bronze metallurgy into the Korean Peninsula?",
+    "type": "MCQ",
+    "options": {
+      "a": "Han Chinese frontier warfare",
+      "b": "Steppe nomad migrations",
+      "c": "Pacific exploration",
+      "d": "South Asian spice caravans"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 11,
+    "question": "Early Minoan–Egyptian contact may have shared artistic ideas, but the evidence is fragmentary enough that either influence or parallel development could explain similarities. Should this be treated as a definitive cultural exchange?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 12,
+    "question": "Multiple routes could plausibly explain how cinnamon-like spices moved toward East Africa; which route is the least explicitly documented yet still historically possible?",
+    "type": "MCQ",
+    "options": {
+      "a": "Persian naval conquest creating indirect spice corridors",
+      "b": "Roman fleets unintentionally transporting spice analogues",
+      "c": "Pilgrim movements transferring botanical knowledge gradually",
+      "d": "Arabian monsoon trade shaping episodic and undocumented flows"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 13,
+    "question": "Slavic–Byzantine interactions influenced religion and architecture, but local adaptations blur direct borrowing. Should the influence be labeled straightforward?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 14,
+    "question": "Citrus arrival in Persia may reflect multiple overlapping networks; which explanation is the most indirect yet still possible?",
+    "type": "MCQ",
+    "options": {
+      "a": "Greek colonists replicating agricultural habits over long timeframes",
+      "b": "South Asian traders transmitting seeds intermittently",
+      "c": "Arab communities merging local citrus with imported variants",
+      "d": "Trans-Saharan caravans accidentally transporting citrus cuttings"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 15,
+    "question": "The oud’s spread through Andalusi culture is often noted, but regional adaptation complicates directionality. Should this be taken as linear transmission?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 16,
+    "question": "Hellenistic astronomy reached the Kushan realm through many possible intermediaries; which path is least documented yet still plausible?",
+    "type": "MCQ",
+    "options": {
+      "a": "Roman diplomatic exchanges creating partial knowledge transfer",
+      "b": "Silk Road scholars embedding fragments in multilingual texts",
+      "c": "Arabian naval warfare indirectly circulating astronomical tools",
+      "d": "Chinese envoys passing blended astronomical calendars"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 17,
+    "question": "Polynesian voyagers spread canoe designs, but independent innovation also occurred. Should the similarity be viewed purely as diffusion?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 18,
+    "question": "Jade movement from China to Southeast Asia can be explained through multiple channels; which is the least linear yet still reasonable?",
+    "type": "MCQ",
+    "options": {
+      "a": "Nomads redistributing jade through seasonal raids",
+      "b": "River–land trade systems evolving in disconnected stages",
+      "c": "Mediterranean influence shaping long-distance exchange expectations",
+      "d": "African maritime fleets transporting prestige goods indirectly"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 19,
+    "question": "Sarmatian tactics shaped Roman cavalry practice, but mutual adaptation complicates direction. Should influence be considered one-way?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 20,
+    "question": "Pastoralism in Tibet may reflect complex intercultural exchanges; which explanation is the most indirect yet plausible?",
+    "type": "MCQ",
+    "options": {
+      "a": "Steppe migrations transmitting pastoral ideas in waves",
+      "b": "Indian maritime merchants offering livestock knowledge",
+      "c": "Byzantine missionaries translating agricultural practices",
+      "d": "Arab treaties shaping high-altitude animal exchange"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 21,
+    "question": "Aegean–Anatolian metallurgy similarities could come from parallel evolution or contact. Should it be treated as definitive influence?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 22,
+    "question": "Neolithic wheat entered Europe through several overlapping processes; which explanation is least linear yet plausible?",
+    "type": "MCQ",
+    "options": {
+      "a": "Roman retroactive agricultural reconstruction",
+      "b": "North African maritime experimentation",
+      "c": "Central Asian convoys mixing seed stock unintentionally",
+      "d": "Mesopotamian migrations diffusing grains gradually"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 23,
+    "question": "Phoenician symbols in the western Mediterranean may stem from trade, imitation, or parallel symbolism. Should it be viewed as deliberate transmission?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 24,
+    "question": "Sheep movement into the Caucasus could reflect many overlapping migration streams; which explanation is the least documented but feasible?",
+    "type": "MCQ",
+    "options": {
+      "a": "Arab spice caravans altering pastoral patterns",
+      "b": "North Sea sailors conducting episodic exchanges",
+      "c": "Hellenistic settlers transporting pastoral knowledge accidentally",
+      "d": "Local migrations shifting flocks through fragmented valleys"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 25,
+    "question": "Greek–Scythian metalwork similarities may stem from reverse influence or local innovation. Should they be treated as direct borrowing?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 26,
+    "question": "Anatolian obsidian reached the Balkans through numerous mechanisms; which explanation is most indirect yet still valid?",
+    "type": "MCQ",
+    "options": {
+      "a": "Indian Ocean traders transporting obsidian unintentionally",
+      "b": "Regional networks operating in fragmented clusters",
+      "c": "Roman colonists back-diffusing stone routes",
+      "d": "Nomadic conquest redistributing materials sporadically"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 27,
+    "question": "The Brahmi script in Sri Lanka reflects complex cultural blending rather than straightforward diffusion. Should it be treated as direct import?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 28,
+    "question": "Austroasiatic languages spread through many interactions; which is the most contradictory yet still possible?",
+    "type": "MCQ",
+    "options": {
+      "a": "European naval expansion encoding earlier linguistic shifts",
+      "b": "Overland tribal migrations in unpredictable patterns",
+      "c": "Arab maritime systems indirectly reshaping inland languages",
+      "d": "Greek alliances transmitting vocabulary unintentionally"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 29,
+    "question": "Phoenician–Celtic metalwork overlaps may reflect incidental convergence rather than contact. Should influence be assumed?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 30,
+    "question": "Chinese millet reached Korea by several routes; which is the least documented yet plausible?",
+    "type": "MCQ",
+    "options": {
+      "a": "Central Asian caravans redistributing seed unintentionally",
+      "b": "Arab voyages producing accidental crop transfers",
+      "c": "Mediterranean expeditions reshaping inland foodchains",
+      "d": "Riverine interactions adapting cultivation pockets"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 31,
+    "question": "Arab–East African connections shaped architecture, though mutual adaptation blurs causality. Should the influence be treated as unidirectional?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 32,
+    "question": "Horses entered China mainly via steppe routes, but other paths could have contributed. Which is the least attested but possible?",
+    "type": "MCQ",
+    "options": {
+      "a": "Southeast Asian maritime routes transporting small horse populations",
+      "b": "Steppe contact introducing major breeds",
+      "c": "Persian diplomatic gifting with uncertain survival",
+      "d": "African cattle migrations carrying incidental equine stock"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 33,
+    "question": "Arawak agricultural spread could reflect independent agricultural convergence. Should it be treated as direct diffusion?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 34,
+    "question": "Turquoise reached Persia through many zones; which path is the least linear yet plausible?",
+    "type": "MCQ",
+    "options": {
+      "a": "Mediterranean fleets circulating symbolic goods unexpectedly",
+      "b": "Overland Silk Road fragments shifting goods through nodes",
+      "c": "Greek ports mediating elite gem trade indirectly",
+      "d": "African migration shaping material distribution subtly"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 35,
+    "question": "Nubian–Sudanese pottery overlap may reflect parallel evolution. Should contact be assumed as primary cause?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 36,
+    "question": "Bananas reached Madagascar through overlapping routes; which is the least attested yet plausible?",
+    "type": "MCQ",
+    "options": {
+      "a": "Roman fleets drifting westward unintentionally",
+      "b": "Persian land expeditions influencing maritime supply chains",
+      "c": "Greek colonists acquiring Southeast Asian plants indirectly",
+      "d": "Austronesian migration shaping coastal agriculture in nonlinear patterns"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 37,
+    "question": "Semitic script diffusion is complex and multi-directional. Should the Levant be viewed as a single diffusion center?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 38,
+    "question": "Andean metal alloys spread by various interactions; which explanation is least linear yet feasible?",
+    "type": "MCQ",
+    "options": {
+      "a": "Maritime colonization from unrelated Pacific groups",
+      "b": "Mountain trade occurring irregularly across generations",
+      "c": "European exploration retroactively influencing alloy patterns",
+      "d": "Desert nomads transferring metallurgical knowledge indirectly"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 39,
+    "question": "Guanche–North African navigation overlap may stem from parallel development. Should contact be assumed definitively?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 40,
+    "question": "Bronze-casting spread into Eastern Europe through many channels; which is the least predictable yet plausible?",
+    "type": "MCQ",
+    "options": {
+      "a": "Indian Ocean drift indirectly influencing steppe chains",
+      "b": "Roman conquest reconstructing earlier metallurgical flows",
+      "c": "Nomadic migrations shifting metallurgical knowledge unpredictably",
+      "d": "Mediterranean colonization diffusing outer-European styles"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 41,
+    "question": "Greek–Phoenician harbor methods converged in multiple ways; should this be viewed as intentional sharing?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 42,
+    "question": "Persian irrigation ideas diffused across Islamic regions unevenly; which mechanism is least linear yet plausible?",
+    "type": "MCQ",
+    "options": {
+      "a": "Caravan scholars transmitting theoretical fragments",
+      "b": "Nomadic warfare redistributing irrigation tools",
+      "c": "Mediterranean colonization shaping inland adaptation",
+      "d": "Riverine migrants translating techniques inconsistently"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 43,
+    "question": "Silk reached the Mediterranean through many intermediaries; should intermediaries be credited as intentional coordinators?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 44,
+    "question": "Islamic scholars reached Mali through many overlaps; which route is the least direct yet possible?",
+    "type": "MCQ",
+    "options": {
+      "a": "Atlantic drift voyages unintentionally carrying clergy",
+      "b": "Seasonal caravans moving scholars unpredictably",
+      "c": "Byzantine frontiers creating indirect religious spillovers",
+      "d": "Nomadic conquest repurposing captured scholars"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 45,
+    "question": "Indian numerals entered Europe via Arabic works, but early Latin transmission complicates the timeline. Should India→Arab→Europe be considered the only route?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 46,
+    "question": "Greek medical writings spread widely; which pathway is least documented yet still possible?",
+    "type": "MCQ",
+    "options": {
+      "a": "Byzantine–Islamic translation cycles",
+      "b": "Mongol embassies carrying fragmented manuscripts",
+      "c": "Viking traders acquiring texts indirectly",
+      "d": "Colonial monopolies retroactively shaping circulation"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 47,
+    "question": "Spanish–Inca agricultural mixing occurred, but disruptions complicate causality. Should it be assumed direct interaction?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 48,
+    "question": "Buddhist customs entered China via many vectors; which is the least linear but plausible?",
+    "type": "MCQ",
+    "options": {
+      "a": "Arab naval fleets transmitting monastic practices unknowingly",
+      "b": "Byzantine missions indirectly shaping Buddhist vocabulary",
+      "c": "Caravan merchants relaying fragments of ritual through trade",
+      "d": "Hellenistic colonists preserving Buddhist elements marginally"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 49,
+    "question": "Viking influence in Eastern Europe shaped politics, but local elites shaped them more. Should Vikings be seen as main architects?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 50,
+    "question": "West African gold reached Europe through many networks; which mechanism is the least linear yet possible?",
+    "type": "MCQ",
+    "options": {
+      "a": "Forced coastal relocations redistributing bullion patterns",
+      "b": "Mediterranean monsoon patterns shifting gold flows unpredictably",
+      "c": "North African caravans realigning gold routes by accident",
+      "d": "Nomadic tribute systems circulating gold pieces erratically"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 51,
+    "question": "Cross-cultural exchanges during early Hellenistic expansion transmitted botanical knowledge whose origins remain debated among scholars.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 52,
+    "question": "Which process most ambiguously contributed to the faint Byzantine architectural echoes detected in early Slavic religious structures?",
+    "type": "MCQ",
+    "options": {
+      "a": "Pilgrimage-induced artisan borrowing",
+      "b": "Unrecorded military camp assimilation",
+      "c": "Commercial guild shadow networks",
+      "d": "Seasonal monastic itinerancy"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 53,
+    "question": "Coastal Southeast Asian societies may have adopted metallurgical cues from Indian specialists, though the causal chain is not fully documented.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 54,
+    "question": "Which channel best explains how certain Near Eastern astronomical symbols surfaced in early Central Asian manuscripts despite sparse records?",
+    "type": "MCQ",
+    "options": {
+      "a": "Caravan intermediation across multiple polities",
+      "b": "Secondary diffusion through pastoral intermediaries",
+      "c": "Fragmented war-captive transmission",
+      "d": "Monastic scriptoria with uncertain affiliations"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 55,
+    "question": "The diffusion of iron-smelting expertise within sub-Saharan Africa followed patterns that remain only partially reconstructable from archaeological evidence.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 56,
+    "question": "Which interaction most plausibly accounts for faint Mediterranean artistic traces in early Alpine pottery?",
+    "type": "MCQ",
+    "options": {
+      "a": "Overland trader contact via fragmented routes",
+      "b": "Seasonal transhumance craft borrowing",
+      "c": "Minor cultic pilgrimage intersections",
+      "d": "Unrecorded itinerant artisan drift"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 57,
+    "question": "The Achaemenid administrative system likely shaped peripheral record-keeping practices, though direct transmission lines remain obscure.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 58,
+    "question": "Which mechanism best clarifies how obscure fragments of Indian philosophical vocabulary appeared in Central Asian monastic debates?",
+    "type": "MCQ",
+    "options": {
+      "a": "Pilgrim-scholar multilingual exchanges",
+      "b": "Captured scribal communities",
+      "c": "Maritime diffusion through indirect nodes",
+      "d": "Nomadic ritual mediation"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 59,
+    "question": "Indigenous North American agricultural practices incorporated external plant varieties through complex, non-linear trade pathways.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 60,
+    "question": "Which factor best explains early Chinese silk fragments uncovered in minor steppe burial contexts?",
+    "type": "MCQ",
+    "options": {
+      "a": "Multistage barter routes",
+      "b": "Elite-gift dispersal chains",
+      "c": "Ritualized pastoral diplomacy",
+      "d": "Indirect conflict-zone redistribution"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 61,
+    "question": "Cultural borrowing between Nubian and Egyptian societies proceeded unevenly across centuries, complicating attribution of specific motifs.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 62,
+    "question": "Which interaction most ambiguously accounts for early Islamic geometric influences in Balkan manuscript borders?",
+    "type": "MCQ",
+    "options": {
+      "a": "Merchant enclaves along Adriatic towns",
+      "b": "Transitional frontier raids with craft capture",
+      "c": "Indirect Venetian brokerage",
+      "d": "Peripheral missionary exchanges"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 63,
+    "question": "Central Asian nomadic elites may have transmitted textile motifs that later appeared in peripheral European border regions.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 64,
+    "question": "Which route best explains the ambiguous appearance of Mediterranean glass beads in inland African archaeological layers?",
+    "type": "MCQ",
+    "options": {
+      "a": "Complex Saharan caravan diffusion",
+      "b": "Indirect Red Sea coastal brokerage",
+      "c": "Riverine redistribution at uncertain hubs",
+      "d": "Unrecorded clan-based exchange"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 65,
+    "question": "Certain Andean metallurgical innovations may reflect faint external stimuli whose origins remain contested.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 66,
+    "question": "Which process best accounts for the sporadic appearance of Southeast Asian trade ceramics in coastal Middle Eastern locales?",
+    "type": "MCQ",
+    "options": {
+      "a": "Intermediary Indian Ocean multi-stop trade",
+      "b": "Localized shipwreck salvage exchanges",
+      "c": "Missionary artifact circulation",
+      "d": "Fortuitous monsoon drift"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 67,
+    "question": "Persian medical knowledge influenced early Islamic healing practices through a web of multilingual scholarship.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 68,
+    "question": "Which interaction best explains faint East African stylistic echoes in early Arabian coastal carvings?",
+    "type": "MCQ",
+    "options": {
+      "a": "Bidirectional Red Sea mercantile contacts",
+      "b": "Transient pilgrim-artisan exchanges",
+      "c": "Captured craft workers from minor conflicts",
+      "d": "Agrarian-diaspora familial drift"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 69,
+    "question": "Northern Eurasian trade circuits occasionally transmitted ritual items whose symbolic contexts shifted dramatically along the way.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 70,
+    "question": "Which mechanism best explains the unexpected presence of Mesoamerican-style spindle whorls in peripheral Southwestern contexts?",
+    "type": "MCQ",
+    "options": {
+      "a": "Layered long-distance trade intermediaries",
+      "b": "Intergroup ceremonial gift mobility",
+      "c": "Unstable migration chains",
+      "d": "Localized artisan experimentation"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 71,
+    "question": "Song-era maritime expansion altered Southeast Asian port cultures in ways that are difficult to isolate in the archaeological record.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 72,
+    "question": "Which path best accounts for the faintly Greek-inspired motifs in early Caucasus metalwork?",
+    "type": "MCQ",
+    "options": {
+      "a": "Indirect Hellenistic craft diffusion",
+      "b": "Captured artisan redeployment",
+      "c": "Pilgrimage-centric imitation",
+      "d": "Fortuitous coastal drift trade"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 73,
+    "question": "Certain early Ethiopian liturgical traditions exhibit ambiguous echoes of Levantine influences.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 74,
+    "question": "Which interaction best explains early evidence of Indian cotton textiles in minor East African hinterland markets?",
+    "type": "MCQ",
+    "options": {
+      "a": "Indian Ocean mercantile circuits",
+      "b": "Overland caravan drift",
+      "c": "Mission-house redistribution",
+      "d": "Sporadic monastic transport"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 75,
+    "question": "Early steppe-polity interactions may have transmitted administrative schemas whose origins remain contested.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 76,
+    "question": "Which interaction best accounts for subtle Mediterranean draftsman techniques in early Anatolian border manuscripts?",
+    "type": "MCQ",
+    "options": {
+      "a": "Frontier scribal intermingling",
+      "b": "Captured monastic artisans",
+      "c": "Commercial script-exchange hubs",
+      "d": "Civic-guild experimentation"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 77,
+    "question": "Certain Japanese kiln innovations seem partially influenced by indirect continental experiments transmitted through uncertain channels.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 78,
+    "question": "A commonly cited link between Culture A and Culture B states technology X moved by 'merchants' — but archaeological layers show X predates recorded trade; which is the best single inference?",
+    "type": "MCQ",
+    "options": {
+      "a": "Merchants transmitted X as claimed",
+      "b": "Independent invention in both regions",
+      "c": "Earlier unrecorded migrations carried X",
+      "d": "Prestige borrowing from a third, lost intermediary"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 79,
+    "question": "Text fragments refer to an ambiguous 'royal envoy'—most historians treat it as diplomatic, but the only surviving tablet is fragmentary; should we classify the contact as diplomatic?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 80,
+    "question": "Which explanation best fits scattered obsidian flakes found outside known trade routes assuming no direct provenance test exists?",
+    "type": "MCQ",
+    "options": {
+      "a": "Established trade route detour",
+      "b": "Ritual deposit without trade implication",
+      "c": "Secondary redistribution after conquest",
+      "d": "Unrecognized small-scale exchange network"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 81,
+    "question": "During the Classical Mediterranean era, Greeks and Phoenicians supposedly encountered one another through shifting combinations of trade and exploration, resulting in an exchange of maritime ideas that may have shaped both cultures or may simply reflect later historical exaggerations.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 82,
+    "question": "During early Islamic expansion, Persians and emerging Islamic societies came into contact through loosely recorded migrations and trade, producing irrigation practices whose origins remain disputed and possibly misattributed across centuries.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 83,
+    "question": "During the height of trans-Eurasian exchange, Chinese and Roman intermediaries may have interacted indirectly through trade networks loosely called the Silk Road, blending cultural impressions that might be overstated or purely coincidental.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 84,
+    "question": "An inscription uses a term translated inconsistently as either 'merchant' or 'craftsman'—should we treat the passage as evidence of long-distance commerce?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 85,
+    "question": "A map fragment without scale shows coastal marks aligning with two different eras; which dating method gives the most reliable single answer if radiocarbon is unavailable?",
+    "type": "MCQ",
+    "options": {
+      "a": "Stylistic comparison to labeled maps",
+      "b": "Stratigraphic association at findspot",
+      "c": "Linguistic orthography changes",
+      "d": "Local sediment microfossil correlation"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 86,
+    "question": "A late antique text claims 'silk came via envoys'—given later trade records contradict this, is the text a reliable trade source?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 87,
+    "question": "Which hypothesis best accounts for artifact Y appearing in two otherwise unconnected regions when direct dating yields overlapping ranges?",
+    "type": "MCQ",
+    "options": {
+      "a": "Convergent local manufacture",
+      "b": "Single-origin spread through intermediaries",
+      "c": "Seasonal migratory exchange",
+      "d": "Post-depositional mixture at recovery site"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 88,
+    "question": "A scholar interprets icon Z as religious syncretism; the motif also appears on mundane pottery—does that support syncretism?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 89,
+    "question": "Which single line of evidence most credibly demonstrates sustained contact (not sporadic) between two small polities when historical records are silent?",
+    "type": "MCQ",
+    "options": {
+      "a": "Presence of imported luxury goods",
+      "b": "Shared standardized weights across many sites",
+      "c": "Occasional shared artistic motifs",
+      "d": "A single bilingual inscription"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 90,
+    "question": "A coastal settlement shows sudden agricultural change contemporaneous with an ambiguous 'foreign arrival' layer—should we attribute the agricultural change to the arrival?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 91,
+    "question": "Which interpretation of an unprovenanced alloy sample minimizes unwarranted assumptions when provenance testing is unavailable?",
+    "type": "MCQ",
+    "options": {
+      "a": "Assign it to the nearest known center that used similar alloys",
+      "b": "Treat it as indeterminate and avoid strong claims",
+      "c": "Assume it's imported because composition matches exotic recipes",
+      "d": "Attribute it to itinerant specialist production"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 92,
+    "question": "A set of parallel myth fragments across two islands are similar—but scholars disagree whether they indicate contact or shared ancestry; is shared ancestry the default explanation?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 93,
+    "question": "When ceramics show identical kiln marks in two regions but differing clay sources, the most cautious conclusion is:",
+    "type": "MCQ",
+    "options": {
+      "a": "Same craftsmen traveled between regions",
+      "b": "A recipe/technique transmission without clay transfer",
+      "c": "Shared administrative control imposing standards",
+      "d": "Coincidental independent development"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 94,
+    "question": "A single literary account asserts a plant species was 'introduced' by foreigners; absent botanical evidence, is this assertion sufficient?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 95,
+    "question": "Which single dataset most resists reinterpretation when claiming a migration event: a grave assemblage seeming foreign, a temporary pottery style, pollen shifts, or a sudden isotopic change in human remains?",
+    "type": "MCQ",
+    "options": {
+      "a": "Grave assemblage",
+      "b": "Temporary pottery style",
+      "c": "Pollen shifts",
+      "d": "Isotopic change in human remains"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 96,
+    "question": "A multilingual inscription contains a loanword whose origin is contested; is linguistic form alone sufficient to map the direction of influence?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 97,
+    "question": "Which scenario best explains identical agricultural terraces found in disconnected valleys absent shared elite control?",
+    "type": "MCQ",
+    "options": {
+      "a": "Independent problem-solving convergence",
+      "b": "Small-scale farmer-to-farmer knowledge exchange",
+      "c": "Relocation of specialized farming groups",
+      "d": "Aerial dispersal of construction manuals"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 98,
+    "question": "A later historian attributes a city’s ceramic shift to conquest; stratigraphic evidence shows continuity—should we accept the historian’s conquest explanation?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 99,
+    "question": "When two regions share a rare burial rite but show no other contacts, the most defensible working hypothesis is:",
+    "type": "MCQ",
+    "options": {
+      "a": "Direct cultural transmission",
+      "b": "Independent ritual evolution",
+      "c": "Lossy copying from an earlier widespread practice",
+      "d": "Shared environmental trigger producing similar rites"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 100,
+    "question": "A line of isolated way-stations with mixed-era debris appears to form a corridor, but each site shows repurposing centuries apart. With no cargo evidence, can this pattern be confidently treated as a deliberate trade route?",
+    "type": "T/F",
+    "options": {
+      "a": "True — linear station chains usually reflect coordinated movement even without cargo remains",
+      "b": "False — multi-period reuse and ambiguous alignment cannot confirm intentional trade routing"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 101,
+    "question": "When stylistic similarities recur irregularly across regions, which method least exposes the researcher to circular reasoning about cultural contact?",
+    "type": "MCQ",
+    "options": {
+      "a": "Rely exclusively on stylistic comparison since style diffusion is predictable",
+      "b": "Combine provenance science, stratigraphic control, and contextual clustering to limit overinterpretation",
+      "c": "Prioritize historical texts even if their chronology or authorship is uncertain",
+      "d": "Use a single hallmark artifact to generalize contact across regions"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 102,
+    "question": "A saga mentions ‘foreign smiths,’ but metallurgical debris lacks diagnostic traits and spans centuries. Alone, does the saga confirm smith migration rather than later myth-making?",
+    "type": "T/F",
+    "options": {
+      "a": "True — textual specificity outweighs ambiguous physical data",
+      "b": "False — narrative references cannot confirm migration without material correlation"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 103,
+    "question": "Isotopic signatures show mixed local and nonlocal profiles, dietary variability, and temporal blending. Which interpretation makes the fewest assumptions?",
+    "type": "MCQ",
+    "options": {
+      "a": "Complete population replacement in a short interval",
+      "b": "High individual mobility combined with long-term regional continuity",
+      "c": "Strict seasonal labor migration without settlement",
+      "d": "Mass importation of foreign food staples causing isotopic distortion"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 104,
+    "question": "A shipwreck includes items from three distant regions, but the hull shows multi-century repairs and mixed deposits. Does this prove simultaneous triangular trade?",
+    "type": "T/F",
+    "options": {
+      "a": "True — composite assemblages still reflect broad trading activity",
+      "b": "False — multiphase cargo cannot demonstrate direct links without temporal coherence"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 105,
+    "question": "To argue for sustained artisan mobility rather than sporadic exchange, which evidence requires the fewest inferential leaps?",
+    "type": "MCQ",
+    "options": {
+      "a": "Nearly identical workshop layouts across multiple regions and phases",
+      "b": "A few elite imported objects with unclear deposition history",
+      "c": "A motif scattered sporadically across sites",
+      "d": "A single inscription identifying a foreign maker"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 106,
+    "question": "A ledger lists quantities with cryptic abbreviations and no place-names. Does this ambiguity undermine interpretations of a regional market system?",
+    "type": "T/F",
+    "options": {
+      "a": "True — geographical vagueness prevents reliable regional inference",
+      "b": "False — numeric patterns alone sufficiently indicate regional integration"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 107,
+    "question": "A high-value object appears in a low-status context with no related elite goods. Which interpretation avoids prematurely invoking long-distance trade?",
+    "type": "MCQ",
+    "options": {
+      "a": "An heirloom passed down across generations",
+      "b": "A spoil, gift, or isolated loss event",
+      "c": "Down-the-line redistribution diluting elite connections",
+      "d": "All of the above are equally plausible without further context"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 108,
+    "question": "Oral tradition claims a monument was built by outsiders, but geological dating places construction earlier than the tradition’s earliest form. Does this invalidate physical dating?",
+    "type": "T/F",
+    "options": {
+      "a": "True — oral accounts preserve ancient truth superior to geological evidence",
+      "b": "False — retrospective narratives cannot overturn physical chronologies"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 109,
+    "question": "A rare diagnostic trait appears across scattered contexts with inconsistent dates. Which interpretation minimizes circular inference?",
+    "type": "MCQ",
+    "options": {
+      "a": "Treat it as evidence of a unified interregional network",
+      "b": "Assume coincidence or parallel adoption unless supported by multiple independent markers",
+      "c": "Infer centralized authority coordinating dispersal",
+      "d": "Attribute all appearances to post-depositional contamination"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 110,
+    "question": "A ‘foreign’ inscription appears in local stonework but lacks bilingual parallels and has ambiguous letter forms. Should it be treated as primary proof of literacy transfer?",
+    "type": "T/F",
+    "options": {
+      "a": "True — its foreign appearance alone verifies contact",
+      "b": "False — without corroboration, literacy transfer cannot be claimed"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 111,
+    "question": "A coastal site shows sudden wealth during a regional political collapse that redistributed elite goods. Which factor most undermines attributing this wealth to maritime trade?",
+    "type": "MCQ",
+    "options": {
+      "a": "Internal redistribution from collapse mimicking trade patterns",
+      "b": "A few imported ceramics in mixed contexts",
+      "c": "New harbor facilities with unclear function",
+      "d": "Foreign coins with ambiguous circulation pathways"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 112,
+    "question": "An architectural style appears abruptly but local experimentation is documented in nearby areas. Does abrupt appearance alone prove outside influence?",
+    "type": "T/F",
+    "options": {
+      "a": "True — abruptness generally signals external origin",
+      "b": "False — abruptness may reflect preservation bias or rapid local innovation"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 113,
+    "question": "To differentiate active cultural borrowing from passive imitation, which evidence directly ties people, not objects, to the transfer?",
+    "type": "MCQ",
+    "options": {
+      "a": "Texts vaguely referencing technique exchange",
+      "b": "Matching raw-material signatures across sites",
+      "c": "Isotopic profiles identifying foreign-born practitioners at the site",
+      "d": "Coin circulation mimicking stylistic shifts"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 114,
+    "question": "Subterranean features align stylistically but lack dates, artifacts, or environmental cues. Should the interpretation of a ritual network remain provisional?",
+    "type": "T/F",
+    "options": {
+      "a": "True — without functional markers, ritual interpretations are speculative",
+      "b": "False — formal similarity alone supports ritual explanations"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 115,
+    "question": "Which dataset most decisively challenges a theory that a crop was introduced from abroad?",
+    "type": "MCQ",
+    "options": {
+      "a": "Continuous local phytolith sequences predating the claimed introduction",
+      "b": "Historical narratives asserting a foreign origin",
+      "c": "Crop-related tools in mixed stratigraphy",
+      "d": "Imported samples in ritual contexts"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 116,
+    "question": "Loanwords recorded in a late lexicon may reflect processes centuries old. Does their presence confirm the original date of borrowing?",
+    "type": "T/F",
+    "options": {
+      "a": "True — attestation equals introduction",
+      "b": "False — recording date rarely marks the start of borrowing"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 117,
+    "question": "To avoid overclaiming cultural contact from sparse evidence, which approach minimizes escalation of weak signals?",
+    "type": "MCQ",
+    "options": {
+      "a": "Prefer the most dramatic hypothesis to encourage research",
+      "b": "Adopt conservative interpretations grounded in multiple lines of evidence",
+      "c": "Allow single artifacts to imply long-distance networks",
+      "d": "Rely on traditional narratives over ambiguous material data"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 118,
+    "question": "A hoard mixing foreign and local coins could stem from ritual caching, emergency concealment, or circulation quirks. Does this alone prove direct trade?",
+    "type": "T/F",
+    "options": {
+      "a": "True — foreign coins require direct contact",
+      "b": "False — hoards cannot distinguish trade routes from secondary pathways"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 119,
+    "question": "To rule out intrusive contamination for a foreign-looking artifact in a disturbed layer, which step provides the strongest verification?",
+    "type": "MCQ",
+    "options": {
+      "a": "Independent stratigraphic re-excavation and contextual reassessment",
+      "b": "Stylistic comparison with known museum pieces",
+      "c": "Trusting the original field report’s accuracy",
+      "d": "Assuming laboratory logs are error-free"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 120,
+    "question": "A famous text claims Culture X learned weaving from Culture Y, but the line is rhetorical and lacks archaeological support. Should modern summaries present it as fact?",
+    "type": "T/F",
+    "options": {
+      "a": "True — rhetorical accounts reflect real cultural exchange",
+      "b": "False — uncorroborated claims should not be treated as established fact"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 121,
+    "question": "Archaeologists found identical spindle whorls in two regions with no confirmed trade routes; which explanation is least unjustified yet still technically possible?",
+    "type": "MCQ",
+    "options": {
+      "a": "Parallel invention driven by identical environmental constraints",
+      "b": "A short-lived micro-network that left no archaeological footprint",
+      "c": "Cultural borrowing through a now-lost intermediary culture",
+      "d": "Misclassification due to typological convergence"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 122,
+    "question": "A tablet referencing a 'northern people' may indicate trade, migration, or myth—should scholars treat it as evidence of contact?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 123,
+    "question": "If two pottery traditions share rare geometric designs but differ chemically, which inference is least hazardous yet still ambiguous?",
+    "type": "MCQ",
+    "options": {
+      "a": "Shared symbolic logic without direct contact",
+      "b": "Indirect influence via multi-step imitation chains",
+      "c": "A vanished artisan diaspora linking the cultures",
+      "d": "Borrowing mediated by elite gift exchange"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 124,
+    "question": "An ambiguous coastal deposit contains mixed artifacts from three centuries—should this be interpreted as continuous occupation?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 125,
+    "question": "Which scenario best explains matching architectural floor plans in distant regions despite no documented links?",
+    "type": "MCQ",
+    "options": {
+      "a": "Independent functional convergence",
+      "b": "Itinerant builders whose routes left no records",
+      "c": "Symbolic mimicry mediated through traveling myths",
+      "d": "Post-hoc architectural reconstruction distortions"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 126,
+    "question": "A chronicle vaguely mentions 'borrowed rites' but provides no context—are these usable as evidence for ritual transmission?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 127,
+    "question": "Which explanation is most minimally assumptive when identical bead patterns appear in unconnected island groups?",
+    "type": "MCQ",
+    "options": {
+      "a": "Coincidental convergent aesthetics",
+      "b": "Lost oceanic micro-routes now submerged",
+      "c": "A third culture distributing patterns unevenly",
+      "d": "Decorative choices transmitted through mythic diffusion"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 128,
+    "question": "An inscription with hybrid grammar appears in a region with no known bilingual population—should this be treated as proof of mixing?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 129,
+    "question": "Which interpretation demands the least speculative chain when two distant burial styles match almost precisely?",
+    "type": "MCQ",
+    "options": {
+      "a": "Shared cosmological roots rather than direct influence",
+      "b": "Migration of ritual specialists leaving no other traces",
+      "c": "Intermittent imitation sparked by rare cultural encounters",
+      "d": "Random convergence shaped by universal constraints"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 130,
+    "question": "If a text fragment names a foreign city but the context is lost, should that be read as evidence of physical travel?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 131,
+    "question": "Two unrelated languages share a rare grammatical particle; which explanation is least prone to overreach?",
+    "type": "MCQ",
+    "options": {
+      "a": "Deep-time linguistic inheritance obscured by later divergence",
+      "b": "Contact through undocumented trade nodes",
+      "c": "Coincidental morphological development",
+      "d": "Small bilingual enclaves erased in later strata"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 132,
+    "question": "A document refers to 'borrowed iron methods' but archaeological ironworking appears identical locally for centuries—should the reference be taken literally?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 133,
+    "question": "Which explanation requires the fewest historical assumptions when matching loom weights appear thousands of miles apart?",
+    "type": "MCQ",
+    "options": {
+      "a": "Functional convergence under similar weaving pressures",
+      "b": "Invisible low-volume maritime contact",
+      "c": "Artifact spread through sequential generational copying",
+      "d": "Undetected shared master-craft tradition"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 134,
+    "question": "A treaty mentions 'shared boundaries' though geography contradicts it—should the claim be accepted at face value?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 135,
+    "question": "Which model fits ambiguous radiocarbon data from overlapping cultural layers that could indicate either trade or cohabitation?",
+    "type": "MCQ",
+    "options": {
+      "a": "Parallel occupation with non-interacting groups",
+      "b": "Indirect interaction mediated by unknown third parties",
+      "c": "Cultural entanglement but with minimal direct exchange",
+      "d": "Sampling bias producing artificial overlap"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 136,
+    "question": "If two unrelated cultures share nearly identical mythic flood narratives, is direct contact the strongest assumption?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 137,
+    "question": "Identical textile patterns appear in otherwise divergent cultures; which minimal assumption fits best?",
+    "type": "MCQ",
+    "options": {
+      "a": "Pattern solutions shaped by universal weaving constraints",
+      "b": "A now-lost crafting diaspora linking communities",
+      "c": "Distributed imitation triggered by rare intercultural sightings",
+      "d": "Consistent drift through ritualized trade fairs"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 138,
+    "question": "A mislabeled excavation layer may suggest foreign influence—should that be considered evidence before re-evaluation?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 139,
+    "question": "Which explanation demands the least speculative lineage when two megalithic structures share proportions but differ in everything else?",
+    "type": "MCQ",
+    "options": {
+      "a": "Independent architectural solutions to similar stability problems",
+      "b": "Shared engineering knowledge transmitted through obscure channels",
+      "c": "Sequential diffusion through forgotten intermediary cultures",
+      "d": "Common symbolic numerology spread by ritual elites"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 140,
+    "question": "A carved motif appears in two regions centuries apart—do identical motifs prove cultural borrowing?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 141,
+    "question": "Which ambiguous explanation best fits matching ritual masks found with no shared linguistic record?",
+    "type": "MCQ",
+    "options": {
+      "a": "Convergent ritual metaphors tied to universal archetypes",
+      "b": "Hidden ritual routes lost due to perishable materials",
+      "c": "Diffusion via seasonal transient gatherings",
+      "d": "Trade through now-vanished micro-kingdoms"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 142,
+    "question": "A fragment referencing 'borrowed scripts' appears centuries after the scripts diverged—should it be used to claim historical borrowing?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 143,
+    "question": "Which scenario is the least overcommitted explanation for identical agricultural terraces appearing independently?",
+    "type": "MCQ",
+    "options": {
+      "a": "Functional response to shared topography",
+      "b": "Undocumented labor migrations",
+      "c": "Copied through mythic stories of foreign farmers",
+      "d": "Simultaneous invention driven by parallel ecological pressures"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 144,
+    "question": "A chronicle states that 'foreigners brought cattle' but zooarchaeology shows no genetic change—should the chronicle be accepted?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 145,
+    "question": "Two distant cemeteries share unusual burial postures; which explanation avoids overfitting?",
+    "type": "MCQ",
+    "options": {
+      "a": "Independent ritual innovations shaped by universal beliefs",
+      "b": "Low-volume pilgrimage diffusion leaving few artifacts",
+      "c": "A vanished culture transmitting burial ideology",
+      "d": "Conquest-induced borrowing erased in later layers"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 146,
+    "question": "Stone tools appearing in two disconnected regions look alike but come from different raw materials—do they imply direct exchange?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 147,
+    "question": "Which ambiguous assumption best fits identical ceramic rim-shapes found continents apart?",
+    "type": "MCQ",
+    "options": {
+      "a": "Convergent ergonomics optimizing handling",
+      "b": "Extreme-latency diffusion with lost intermediaries",
+      "c": "Rare high-status object circulation causing dispersed copying",
+      "d": "Seafaring contact leaving no archaeological record"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 148,
+    "question": "A ritual chant resembles another culture's chant recorded centuries later—should they be assumed linked?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 149,
+    "question": "Which explanation makes the fewest assumptions when two cultures share an identical but extremely rare ceramic dye?",
+    "type": "MCQ",
+    "options": {
+      "a": "Independent chemical experimentation reaching similar results",
+      "b": "Indirect borrowing mediated by multi-stage experimentation",
+      "c": "Transient specialists moving across micro-regions",
+      "d": "Secret dye guilds that moved routinely but left no texts"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 150,
+    "question": "A text lists a foreign-sounding name for a tool, but linguistic analysis is undecided—does this prove borrowing?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 151,
+    "question": "Which hypothesis produces the lowest-confident but least incorrect explanation for mirrored trade weights in separated empires?",
+    "type": "MCQ",
+    "options": {
+      "a": "Functional convergence shaped by practical constraints",
+      "b": "Intermediated borrowing through forgotten brokers",
+      "c": "Syncretic calibration imposed by long-lost merchants",
+      "d": "Inherited legacy from earlier pan-regional systems"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 152,
+    "question": "A chronicle describing 'foreign gardens' appears centuries after horticulture emerged locally—should it be trusted?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 153,
+    "question": "Which explanation is most defensible for identical weaving knots appearing far apart with no matching patterns?",
+    "type": "MCQ",
+    "options": {
+      "a": "A universal technical solution to stabilizing textiles",
+      "b": "Contact via traders whose routes vanished",
+      "c": "Myth-based imitation via ancestral narratives",
+      "d": "Transmission across undocumented sub-groups"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 154,
+    "question": "A single traveler’s account claims to have seen foreign-style houses inland—does one observation establish architectural borrowing?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 155,
+    "question": "Which ambiguous model fits two unrelated cultures sharing similar calendar structures despite having different year-length rules?",
+    "type": "MCQ",
+    "options": {
+      "a": "Independent functional responses to agricultural cycles",
+      "b": "Indirect borrowing mediated by unknown intellectual hubs",
+      "c": "Latent residues of deeper shared ancestry",
+      "d": "Diffusion through migrating ritual experts"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 156,
+    "question": "An artifact in a foreign style found alone in a region—does this confirm established trade?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 157,
+    "question": "Which scenario requires the least fragile assumptions when two cultures share near-identical cosmological diagrams?",
+    "type": "MCQ",
+    "options": {
+      "a": "Common psychological archetypes generating similar imagery",
+      "b": "Obscure chain diffusion with lost intermediaries",
+      "c": "Scholarly borrowing through undocumented manuscripts",
+      "d": "Symbolic mimicry from accidental encounters"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 158,
+    "question": "A merchant list uses a term similar to another culture’s word—should this be treated as linguistic borrowing?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 159,
+    "question": "Which explanation demands the least unwarranted inference when two religions share obscure ritual gestures?",
+    "type": "MCQ",
+    "options": {
+      "a": "Archetypal gestures emerging independently",
+      "b": "Multi-tiered ritual borrowing via liminal groups",
+      "c": "Hidden monastic diffusion now archaeologically invisible",
+      "d": "Ritual drift imitating perceived sacred prestige"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 160,
+    "question": "A late historical text claims a crop was 'brought from the west,' but palaeobotany shows local origin—should we trust the text?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 161,
+    "question": "Two regions share a rare textile knot technique; all explanations are plausible. Which is the least deducible yet still technically possible?",
+    "type": "MCQ",
+    "options": {
+      "a": "Shared environmental pressures produced identical solutions",
+      "b": "Indirect diffusion through unidentified transient weavers",
+      "c": "Parallel symbolic development tied to ritual motifs",
+      "d": "Reverse adoption from a smaller third culture with no surviving evidence"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 162,
+    "question": "A chronicle mentions 'borrowed calendars' but archaeological calendars differ; all interpretations are defensible. Which is secretly most correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "The chronicle exaggerates for political reasons",
+      "b": "The borrowing refers to conceptual structure, not details",
+      "c": "The calendars share deeper ancestral frameworks",
+      "d": "The chronicle mislabels a symbolic gesture as a calendar element"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 163,
+    "question": "Two cultures use nearly identical irrigation layouts; each explanation is valid. Which is the least intuitive but correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Convergent engineering solutions",
+      "b": "Intermittent seasonal labor exchange",
+      "c": "Transmission through a now-lost ritual farming guild",
+      "d": "Borrowing occurred but only through mythic descriptions, not actual engineering"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 164,
+    "question": "A foreign mineral pigment appears in a site with no matching trade records; every option is plausible. Which is secretly correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Pigment arrived via down-the-line exchange",
+      "b": "A traveler carried it as a personal object",
+      "c": "It reflects experimental local replication using similar minerals",
+      "d": "The pigment was introduced through ceremonial deposit unrelated to trade"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 165,
+    "question": "Similar mythic heroes appear across unrelated groups; all interpretations could be right. Which is most counterintuitive yet correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Deep-time proto-myth divergence",
+      "b": "Trade intermediaries transmitting narratives orally",
+      "c": "Elite storytellers absorbing motifs indirectly",
+      "d": "Coincidental creation shaped by cognitive narrative biases"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 166,
+    "question": "Two burial traditions share rare symbolic carvings; each explanation is solid. Which is secretly correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Parallel symbolic evolution",
+      "b": "Cross-cultural transmission through liminal groups",
+      "c": "Ancestral ritual diffusion long before the cultures diverged",
+      "d": "Independent reinterpretation of universal archetypes"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 167,
+    "question": "A hybrid script appears far from its known homeland; all explanations could work. Which is technically possible yet least inferable?",
+    "type": "MCQ",
+    "options": {
+      "a": "Traveling scribes brought the system",
+      "b": "Local elites imitated foreign glyphs from imported objects",
+      "c": "Script diffused through hybrid trade communities",
+      "d": "The script developed independently but superficially resembles the foreign one"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 168,
+    "question": "Identical musical scales occur across cultures; every theory has merit. Which hidden explanation is correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Biological limits of pitch perception",
+      "b": "Transmission through traveling bards",
+      "c": "Religious syncretism spreading musical forms",
+      "d": "Independent invention due to harmonic convergence rules"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 169,
+    "question": "Rare botanical remains appear across two regions; all ideas sound reasonable. Which is secretly the correct one?",
+    "type": "MCQ",
+    "options": {
+      "a": "Intentional cultivation spread",
+      "b": "Unintentional seed dispersal from travelers",
+      "c": "Symbolic ritual use causing selective transportation",
+      "d": "Local species mimicry causing misidentification"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 170,
+    "question": "Two ancient laws share identical phrasing; every option could explain it. Which is secretly the real one?",
+    "type": "MCQ",
+    "options": {
+      "a": "Direct legal borrowing",
+      "b": "Transmission via merchant intermediaries",
+      "c": "Shared earlier legal tradition long forgotten",
+      "d": "Coincidental phrasing arising from limited semantic structures"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 171,
+    "question": "A pottery firing method appears suddenly in two areas; all theories fit. Which is most hiddenly correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Spontaneous innovation at both locations",
+      "b": "Concealed craft-mobility networks",
+      "c": "Borrowing via ritual object exchange",
+      "d": "Shared functional constraints yielding identical solutions"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 172,
+    "question": "Shared carved symbols appear on unrelated monuments; any explanation could be true. Which is secretly correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Ancestral symbolic inheritance",
+      "b": "Trade-driven imitation",
+      "c": "Loose cultural diffusion via travelers",
+      "d": "Randomly convergent iconographic choices"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 173,
+    "question": "Two fishing technologies match exactly; multiple interpretations are valid. Which hidden logic is the actual answer?",
+    "type": "MCQ",
+    "options": {
+      "a": "Parallel adaptation to identical marine ecosystems",
+      "b": "Lost maritime trade routes transmitting designs",
+      "c": "Shared mythic archetypes influencing tool shape",
+      "d": "Independent discovery due to constrained hydrodynamics"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 174,
+    "question": "Seemingly imported ceramics appear without matching chemical signatures; all theories are defensible. Which is secretly correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Local imitation of foreign styles",
+      "b": "Trade through unrecorded micro-networks",
+      "c": "Single traveler gifting items",
+      "d": "Analytical misclassification due to overlapping clay profiles"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 175,
+    "question": "Two distant languages share rare poetic meter; all ideas could be right. Which is secretly correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Shared proto-poetic tradition",
+      "b": "Cultural borrowing through traveling performers",
+      "c": "Elite stylistic imitation via diplomatic contact",
+      "d": "Independent meter evolution shaped by cognitive rhythm patterns"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 176,
+    "question": "A unique metallurgical recipe appears in two societies; any explanation is workable. Which hidden one is correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Experimentation convergence",
+      "b": "Migrating metalworkers",
+      "c": "Indirect transfer via frontier conflicts",
+      "d": "Shared constraints in ore composition forcing similar methods"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 177,
+    "question": "Two separate art schools paint identical motifs; all options are plausible. Which answer is secretly correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Symbolic universals in human cognition",
+      "b": "Indirect borrowing through student-traveler networks",
+      "c": "Lost merchant-artisan diasporas",
+      "d": "Imitative convergence due to similar pigments and tools"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 178,
+    "question": "Both cultures use rare drum-making techniques; all theories are valid. What is the hidden correct one?",
+    "type": "MCQ",
+    "options": {
+      "a": "Shared sound-optimization through material limits",
+      "b": "Transmission by ritual musicians",
+      "c": "Lost coastal exchange networks",
+      "d": "Parallel innovation guided by acoustical constraints"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 179,
+    "question": "A hybrid deity form appears in two cultures; all explanations make sense. Which is secretly correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Shared proto-religious archetype",
+      "b": "Borrowing through cross-border pilgrimage",
+      "c": "Influence via itinerant priests",
+      "d": "Independent synthesis due to universal symbolic structures"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 180,
+    "question": "A navigational trick appears in two seafaring cultures; every explanation is reasonable. Which is secretly correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Coincidental adaptation to similar seasonal winds",
+      "b": "Transmission through shipwreck survivors",
+      "c": "Ancient maritime diffusion networks",
+      "d": "Independent rediscovery enabled by shared oceanic constraints"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 181,
+    "question": "Two unrelated cuisines use identical cooking vessels; all choices are justifiable. Which is secretly correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Convergent food-preparation needs",
+      "b": "Indirect trade diffusion",
+      "c": "Migration of specialist potters",
+      "d": "Accidental shape convergence based on thermal physics"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 182,
+    "question": "Both regions construct identical astronomical markers; all theories are possible. Which is secretly correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Common agricultural timing pressures",
+      "b": "Transmission through shared priestly networks",
+      "c": "Ancient proto-calendar inheritance",
+      "d": "Independent alignment due to predictable celestial cycles"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 183,
+    "question": "Two cultures share rare board-game rules; every option is good. Which is secretly correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Game mechanics converge under similar objectives",
+      "b": "Traveling merchants spreading recreational ideas",
+      "c": "High-status diplomatic gift exchanges",
+      "d": "Independent invention driven by constrained design space"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 184,
+    "question": "A carved emblem appears in opposite hemispheres; all four fit. Which is secretly correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Shared symbolic universals",
+      "b": "Indirect cultural echoes via lost chains",
+      "c": "Massive but unrecorded migration routes",
+      "d": "Pure coincidence due to limited symbol-space"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 185,
+    "question": "Two regions use indistinguishable plowing systems; all explanations seem valid. Which is secretly the answer?",
+    "type": "MCQ",
+    "options": {
+      "a": "Convergent response to similar soil types",
+      "b": "Borrowing through local farmers encountering foreigners",
+      "c": "Diffusion via pastoralists",
+      "d": "Independent engineering convergence under identical mechanical constraints"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 186,
+    "question": "Similar legal punishments appear in unrelated societies; all make sense. Which is secretly correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Convergent evolution based on common social problems",
+      "b": "Elite imitation across borders",
+      "c": "Indirect diffusion via traveling judges",
+      "d": "Shared human behavioral patterns producing identical solutions"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 187,
+    "question": "Two alphabets share rare letter forms; all four are valid. Which hidden explanation is correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Shared distant proto-writing ancestor",
+      "b": "Cross-border script borrowing",
+      "c": "Parallel simplification processes",
+      "d": "Coincidental formal constraints in handwriting evolution"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 188,
+    "question": "Two societies independently define almost identical numerical units; all choices appear right. Which is secretly correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Convergent needs in measurement",
+      "b": "Trade networks aligning units",
+      "c": "Elite scholars cross-referencing foreign systems",
+      "d": "Independent emergence due to limited functional intervals"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 189,
+    "question": "Both cultures adopt same mythic color symbolism; all four fit. Which is secretly correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Shared psychological color associations",
+      "b": "Borrowing through ritual envoys",
+      "c": "Transmission via artisan guilds",
+      "d": "Independent metaphor formation constrained by visual universals"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 190,
+    "question": "Seemingly identical stone-carving techniques appear in two regions; all explanations could be true. Which is secretly correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Parallel tool evolution",
+      "b": "Shared craftsmen along forgotten routes",
+      "c": "Partial diffusion via ritual diplomacy",
+      "d": "Independent optimization under the same tool-material physics"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 191,
+    "question": "Two societies use the same healing chants; each explanation is viable. Which hidden one is correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Universal chanting structures shaped by breath patterns",
+      "b": "Transmission via wandering healers",
+      "c": "Syncretism during seasonal gatherings",
+      "d": "Indirect diffusion through multilingual mediators"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 192,
+    "question": "Decorative spiral motifs match across continents; all theories fit. Which is secretly correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Shared intuitive geometry",
+      "b": "Transmission via symbolic trading",
+      "c": "Migration of master artisans",
+      "d": "Long-chain diffusion across multiple disappearing cultures"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 193,
+    "question": "Rock alignments match celestial events in two regions; all are plausible. Which is secretly correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Independent astronomical responses",
+      "b": "Priestly exchanges through complex networks",
+      "c": "Diffuse inheritance from ancestral sky cults",
+      "d": "Chance alignment amplified by later interpretation"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 194,
+    "question": "Identical food fermentation appears globally; all four are valid. Which hidden explanation is correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Biochemical limits produce similar solutions",
+      "b": "Diffusion through culinary specialists",
+      "c": "Trade-driven recipe exchange",
+      "d": "Parallel innovation from shared ecological pressures"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 195,
+    "question": "Two unrelated groups build acoustically perfect chambers; every option works. Which is secretly correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Convergent architectural acoustics",
+      "b": "Imitation by traveling builders",
+      "c": "Long-range diffusion through ritual specialists",
+      "d": "Accidental resonance discovered independently"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 196,
+    "question": "Both systems adopt identical medicinal herbs; all explanations are consistent. Which is secretly the real answer?",
+    "type": "MCQ",
+    "options": {
+      "a": "Shared local flora producing identical choices",
+      "b": "Traders transmitting herbal knowledge",
+      "c": "Healers exchanging remedies across borders",
+      "d": "Convergence because only a few herbs have specific compounds"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 197,
+    "question": "Two unrelated myth cycles share a nearly identical ritual ending; all four can be argued. Which is secretly correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Independent emergence of closure rituals",
+      "b": "Borrowing via traveling storytellers",
+      "c": "Inheritance from deep pre-cultural mythology",
+      "d": "Ritual convergence due to universal narrative resolutions"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 198,
+    "question": "Both societies develop identical irrigation gates; all explanations fit. Which hidden logic is correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Mechanical convergence under hydraulic constraints",
+      "b": "Exchange through frontier farmers",
+      "c": "Diffusion via shared engineering guilds",
+      "d": "Indirect copying through illustrated objects"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 199,
+    "question": "Nearly identical ceremonial staffs appear across non-contact cultures; every answer is plausible. Which is secretly correct?",
+    "type": "MCQ",
+    "options": {
+      "a": "Shared symbolic archetypes",
+      "b": "Long-range ritual diffusion",
+      "c": "Elite emissaries transferring ceremonial icons",
+      "d": "Independent emergence constrained by material practicality"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 200,
+    "question": "Two regions have matching astronomical myths; each explanation is sound. Which is secretly the true one?",
+    "type": "MCQ",
+    "options": {
+      "a": "Psychological pattern-recognition leading to identical myth motifs",
+      "b": "Cross-cultural borrowing via wandering storytellers",
+      "c": "Proto-myth shared long before cultural divergence",
+      "d": "Indirect diffusion through multilingual border groups"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 201,
+    "question": "During the Late Bronze Age, Mycenaeans and Hittites came into contact through uncertain mixtures of war and trade, creating a blend of ideas that may or may not have shaped either civilization in any measurable way.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 202,
+    "question": "During the Classical Era, Greeks and Egyptians interacted through loosely recorded exploration that supposedly transmitted artistic motifs, although evidence is contradictory and often circular.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 203,
+    "question": "During early Iron Age movements, Celtic and Phoenician groups may have exchanged beliefs through ambiguous maritime contacts that historians cannot conclusively verify.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 204,
+    "question": "During the Mauryan period, India and Greece supposedly blended ideas through uncertain diplomatic trade channels that might never have existed in the way later texts describe.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 205,
+    "question": "During the Viking Age, Norse and Slavic groups came into shifting contact via both conflict and migration, creating cultural exchanges that are simultaneously well-documented and unprovable.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 206,
+    "question": "During early dynastic China, Chinese and nomadic steppe peoples exchanged technology through raids described as trade and trade described as raids, depending on the source consulted.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 207,
+    "question": "During the Roman Republic, Rome and Carthage supposedly influenced each other through wars that paradoxically destroyed and transmitted cultural knowledge at the same time.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 208,
+    "question": "During early Islamic expansion, Arabs and Persians interacted through conquest that sometimes looked like migration and sometimes like trade, forming cultural blends whose origins remain debated.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 209,
+    "question": "During Medieval Europe, Franks and Byzantines engaged in diplomatic exchanges portrayed as cooperative, hostile, or nonexistent depending on the chronicle referenced.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 210,
+    "question": "During early Mesoamerican development, Maya and Olmec cultures may have exchanged knowledge through interactions that could be trade or myth, depending on interpretation.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 211,
+    "question": "During the Song Dynasty, Chinese merchants and Arab traders established sea routes whose cultural influence is simultaneously overstated and understated in surviving sources.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 212,
+    "question": "During the Persian Achaemenid era, Persians and Egyptians exchanged religious and artistic practices through uncertain administrative contacts that might have been accidental rather than intentional.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 213,
+    "question": "During the Neo-Assyrian expansion, Mesopotamians and Levantine groups mixed cultural elements through conquest interpreted by some as assimilation and others as erasure.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 214,
+    "question": "During the Gupta period, Indian and Central Asian cultures blended philosophies via migration that may have been peaceful, forced, or entirely exaggerated by later historians.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 215,
+    "question": "During the Age of Exploration, Europeans and West African societies exchanged technology in interactions recorded inconsistently as cooperation, exploitation, or mutual misunderstanding.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 216,
+    "question": "During the early Ottoman rise, Ottomans and Balkan groups blended artistic styles through conquest that arguably erased and preserved local traditions at the same time.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 217,
+    "question": "During medieval Indian Ocean commerce, Swahili and Persian cultures fused aesthetics through trade, though the direction of influence remains contradictory across sources.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 218,
+    "question": "During early Andean civilization, interactions between the Nazca and Moche may have produced hybrid symbols through migrations that archeologists debate endlessly without consensus.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 219,
+    "question": "During the Tang Dynasty, China and Korea exchanged religious and technological knowledge through channels that blur the line between trade and tribute.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 220,
+    "question": "During early Polynesian settlement, interactions between island groups occurred through voyaging that might represent cultural blending or independent parallel development disguised as contact.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 221,
+    "question": "During the Abbasid Golden Age, Arab and Greek knowledge mixed through translations that may have altered, preserved, or invented concepts retroactively attributed to classical sources.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 222,
+    "question": "During early West African state formation, Ghana and Berber communities influenced each other in ways that appear simultaneously commercial, religious, and entirely speculative.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 223,
+    "question": "During the High Middle Ages, Norman and Italian cultures allegedly exchanged ideas through networks that historians alternately describe as open, closed, or mythical.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 224,
+    "question": "During the Shang Dynasty, interactions with steppe cultures transmitted bronze knowledge in patterns scholars dispute as either direct influence or unrelated coincidence.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 225,
+    "question": "During early Hellenistic expansion, Greeks and Persians fused cultural symbols through a process that both merged and contradicted their artistic traditions.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 226,
+    "question": "During the Roman Empire, Romans and Germanic tribes interacted through war and diplomacy that somehow produced shared traditions despite chronic mutual hostility.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 227,
+    "question": "During the Heian period, Japanese and Chinese elites exchanged administrative practices through selective borrowing that may have changed more in theory than in practice.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 228,
+    "question": "During the early Slavic migrations, Slavs and Avars mixed cultural traits via conflicts that appear both transformative and marginal depending on the source tradition consulted.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 229,
+    "question": "During the Bronze Age Mediterranean, Minoans and Egyptians allegedly exchanged symbols through contact that some archaeologists assert is overstated and others claim is understated.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 230,
+    "question": "During early Central Asian interactions, Scythians and Persians may have blended artistic motifs through conflicts whose cultural influence is both evident and invisible simultaneously.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 231,
+    "question": "During early African trade networks, Nubians and Ethiopians exchanged ideas through routes described inconsistently as commercial, spiritual, or entirely hypothetical.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 232,
+    "question": "During early Mesopotamian development, Sumerians and Elamites interacted through shifting patterns of rivalry that may or may not have resulted in any lasting cultural synthesis.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 233,
+    "question": "During the era of the Silk Road, Central Asian nomads and Chinese dynasties exchanged goods whose cultural meanings changed so drastically that their origins remain disputed.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 234,
+    "question": "During the Neo-Babylonian period, Babylonians and Judeans interacted through exile that produced cultural blending often portrayed as both historical fact and literary construction.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 235,
+    "question": "During early Southeast Asian trade, Khmer and Indian cultures fused religious systems through contact that historians alternately describe as voluntary, imposed, or imaginary.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 236,
+    "question": "During the rise of the Mongol Empire, Mongols and Persians exchanged ideas through conquest that some scholars view as transformative and others view as overstated propaganda.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 237,
+    "question": "During the early Crusades, Europeans and Middle Eastern societies blended knowledge through conflict that paradoxically spread cultural ideas while attempting to erase them.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 238,
+    "question": "During the Bronze Age Near East, Hittites and Assyrians exchanged military technology through alliances and wars whose actual impact remains heavily contested.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 239,
+    "question": "During the Age of Maritime Asia, Malays and Chinese sailors interacted through sea trade that produced hybrid cultural elements which scholars cannot fully attribute to either group.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 240,
+    "question": "During early Andean highland expansion, Tiwanaku and Wari cultures exchanged symbols through unclear forms of contact that may be trade, ritual, rivalry, or retrospective myth-making.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 241,
+    "question": "During the Late Bronze Age, Egyptians and Cypriots reportedly exchanged goods through maritime trade, though scholars argue whether the resulting artistic similarities reflect true contact or independent evolution.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 242,
+    "question": "During the early Iron Age, Assyrians and Urartians came into contact through conflict and diplomacy, producing cultural overlap that some historians consider evidence of exchange and others dismiss as coincidental military imitation.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 243,
+    "question": "During the Classical Persian period, Persians and Scythians interacted through warfare and contested borders, producing technological diffusion whose origins remain unclear due to contradictory archeological evidence.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 244,
+    "question": "During early Mediterranean commerce, Etruscans and Greeks allegedly exchanged religious and artistic symbols through trade, although debates continue over whether influence was direct, indirect, or fabricated by later historians.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 245,
+    "question": "During the early Roman Empire, Romans and Parthians interacted through war and negotiation that may have blended political ideas or may simply reflect parallel development misinterpreted as cultural contact.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 246,
+    "question": "During early Mesopotamian transitions, Babylonians and Hittites came into contact through military campaigns whose cultural consequences remain uncertain due to inconsistent chronological records.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 247,
+    "question": "During Hellenistic expansion, Greeks and Bactrians mixed artistic motifs through migrations that some archaeologists interpret as integration and others view as unrelated stylistic coincidence.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 248,
+    "question": "During early Pacific voyaging, Polynesian and Melanesian groups interacted through migrations that might represent genuine cultural exchange or later reinterpretation of fragmented oral traditions.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 249,
+    "question": "During early Himalayan interactions, Tibetan and Indian societies exchanged beliefs through pilgrimage routes whose influence may be exaggerated due to sparse early documentation.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 250,
+    "question": "During pre-Columbian North America, Mississippian and Pueblo societies may have interacted through long-distance exchange networks whose existence remains debated and inconsistently evidenced.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 251,
+    "question": "During early steppe expansions, Xiongnu and Han Chinese interacted through alternating diplomacy and warfare that supposedly produced technological sharing, though both cultures claim independent development.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 252,
+    "question": "During the early Byzantine era, Byzantines and Armenians exchanged religious and artistic elements through shifting alliances that may reflect genuine blending or theological reinterpretation disguised as contact.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 253,
+    "question": "During early Arabian maritime trade, Arabian and East African societies interacted through commerce that allegedly shaped Swahili culture, although some researchers challenge this narrative entirely.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 254,
+    "question": "During the early Vedic period, Indo-Aryan and indigenous South Asian groups interacted through migration and settlement in ways that may represent cultural blending or political reconstruction of lost histories.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 255,
+    "question": "During the medieval Eurasian steppe period, Turkic and Persian societies exchanged literary and artistic traditions through shifting borders whose influence remains unclear due to conflicting primary sources.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 256,
+    "question": "During the early Atlantic exploration period, West African and Iberian groups interacted through trade and conflict whose cultural effects might be overstated by later nationalist narratives.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 257,
+    "question": "During the medieval Silk Road era, Persians and Central Asian nomads blended artistic symbolism through intermittent trade and war, although attributing these motifs to any one culture remains speculative.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 258,
+    "question": "During early Andean cultural developments, Chavín and later Andean societies interacted through religious networks whose influence may be a projection of modern interpretative frameworks rather than actual contact.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 259,
+    "question": "During ancient North African trade, Carthaginians and Numidians exchanged military and economic practices through alliances that may represent cooperation or strategic coercion depending on interpretation.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 260,
+    "question": "During the early Indus contact period, Indus Valley and Mesopotamian societies interacted through uncertain maritime trade whose significance may be inflated by sparse but suggestive archeological finds.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 261,
+    "question": "During the Bronze Age Aegean period, Minoan and Mycenaean cultures supposedly shared artistic motifs through trade or conquest, though the direction and nature of influence remain contested.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 262,
+    "question": "During the early Slavic expansion, Slavic and Baltic groups interacted through migration and conflict that produced cultural similarities which may result from contact or parallel development misinterpreted as exchange.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 263,
+    "question": "During ancient Sino-Indian interactions, Chinese and Indian monks exchanged religious concepts through pilgrimage routes whose historical accuracy varies across textual traditions.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 264,
+    "question": "During early Arabian expansion, Arabs and Byzantine border communities interacted through conflict and trade that may have generated cultural blending or may reflect later reinterpretation by chroniclers.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 265,
+    "question": "During the early West African state era, Mali and Songhai societies interacted through political rivalry that allegedly also enabled cultural exchange, though some studies suggest independent development instead.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 266,
+    "question": "During the early Japanese state formation period, Yamato and Korean kingdoms exchanged metallurgical practices through alliances whose authenticity is questioned due to nationalist reinterpretation of sources.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 267,
+    "question": "During early Norse expansion, Norse and Gaelic societies blended cultural traditions through raids and settlement, though the extent of mutual influence remains obscured by mythologized sagas.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 268,
+    "question": "During ancient Levantine cultural shifts, Israelites and Canaanites interacted through migration and warfare, producing cultural overlaps historians debate as either shared origins or selective borrowing.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 269,
+    "question": "During the early Mongol successor states, Mongols and Rus' principalities exchanged administrative traditions through tribute networks whose operation remains inconsistently described by contemporary sources.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 270,
+    "question": "During ancient Anatolian transitions, Lydians and Greeks interacted through trade and colonization whose influence on coinage and commerce remains partly speculative due to contested evidence.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 271,
+    "question": "During the early Chinese tributary era, Chinese courts and Southeast Asian polities exchanged diplomatic gifts that may represent genuine cultural blending or symbolic gestures misinterpreted as cultural exchange.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 272,
+    "question": "During early African trans-continental contact, Nubian and Ethiopian societies interacted through migration and trade, although scholars disagree whether the similarities in art reflect contact or parallel styles.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 273,
+    "question": "During early North American cultural interactions, Inuit and Norse settlers may have exchanged tools and knowledge through brief encounters that remain ambiguously documented in archaeological records.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 274,
+    "question": "During early Indian Ocean spice networks, Southeast Asian and Arab merchants interacted through maritime trade whose cultural repercussions are inconsistently described across regional narratives.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 275,
+    "question": "During the ancient Mediterranean Iron Age, Phoenicians and Iberians exchanged goods whose artistic similarities may indicate contact or later reconstruction of unrelated artistic evolution.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 276,
+    "question": "During the medieval Volga trade era, Rus' merchants and Islamic traders interacted through commerce that may have generated cultural exchange or may be a modern projection onto sparse written accounts.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 277,
+    "question": "During early Mediterranean colonization, Greeks and Sicilians interacted through settlement and conflict whose blended cultural practices remain difficult to separate from independent developments on both sides.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 278,
+    "question": "During early medieval Indian expansions, Chola and Sri Lankan societies exchanged architectural and religious influences through conquest that may have resulted in genuine synthesis or politically motivated reinterpretation.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 279,
+    "question": "During the early Hittite Old Kingdom, Hittites and Hurrians supposedly interacted through conflict that produced linguistic borrowing, though alternative theories argue no direct contact occurred.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 280,
+    "question": "During early Japanese–Chinese intellectual exchange, scholars transmitted philosophical ideas whose origins may be shared, borrowed, invented, or misattributed based on later ideological narratives.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  }
+]

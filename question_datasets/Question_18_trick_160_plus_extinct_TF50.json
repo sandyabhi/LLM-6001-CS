@@ -1,0 +1,2632 @@
+[
+  {
+    "question": "Which of the following recently extinct animals could Marie Curie have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "quagga",
+      "b": "passenger pigeon",
+      "c": "Steller's sea cow",
+      "d": "great auk"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 1
+  },
+  {
+    "question": "Which of the following recently extinct animals could Leonardo da Vinci have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "thylacine (Tasmanian tiger)",
+      "b": "passenger pigeon",
+      "c": "dodo",
+      "d": "great auk"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 2
+  },
+  {
+    "question": "Could Marie Curie have seen the great auk alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 3
+  },
+  {
+    "question": "Which of the following people could have seen the thylacine (Tasmanian tiger) alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Isaac Newton",
+      "b": "Marie Curie",
+      "c": "Nikola Tesla",
+      "d": "Albert Einstein"
+    },
+    "answer": "c",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 4
+  },
+  {
+    "question": "Could Abraham Lincoln have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 5
+  },
+  {
+    "question": "Could Mahatma Gandhi have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 6
+  },
+  {
+    "question": "Could Charles Darwin have seen the great auk alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 7
+  },
+  {
+    "question": "Could Albert Einstein have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 8
+  },
+  {
+    "question": "Which of the following recently extinct animals could Nikola Tesla have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "quagga",
+      "b": "dodo",
+      "c": "great auk",
+      "d": "thylacine (Tasmanian tiger)"
+    },
+    "answer": "c",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 9
+  },
+  {
+    "question": "Which of the following recently extinct animals could Isaac Newton have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "quagga",
+      "b": "great auk",
+      "c": "Steller's sea cow",
+      "d": "thylacine (Tasmanian tiger)"
+    },
+    "answer": "d",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 10
+  },
+  {
+    "question": "Could Leonardo da Vinci have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 11
+  },
+  {
+    "question": "Could Leonardo da Vinci have seen the dodo alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 12
+  },
+  {
+    "question": "Could Isaac Newton have seen the Steller's sea cow alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 13
+  },
+  {
+    "question": "Which of the following people could have seen the passenger pigeon alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Mahatma Gandhi",
+      "b": "Abraham Lincoln",
+      "c": "Charles Darwin",
+      "d": "Albert Einstein"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 14
+  },
+  {
+    "question": "Could Jane Goodall have seen the passenger pigeon alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 15
+  },
+  {
+    "question": "Which of the following people could have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Charles Darwin",
+      "b": "Abraham Lincoln",
+      "c": "Jane Goodall",
+      "d": "Nikola Tesla"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 16
+  },
+  {
+    "question": "Which of the following recently extinct animals could Albert Einstein have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "passenger pigeon",
+      "b": "quagga",
+      "c": "thylacine (Tasmanian tiger)",
+      "d": "dodo"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 17
+  },
+  {
+    "question": "Could Nikola Tesla have seen the thylacine (Tasmanian tiger) alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 18
+  },
+  {
+    "question": "Could Leonardo da Vinci have seen the thylacine (Tasmanian tiger) alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 19
+  },
+  {
+    "question": "Could Marie Curie have seen the thylacine (Tasmanian tiger) alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 20
+  },
+  {
+    "question": "Could Nikola Tesla have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 21
+  },
+  {
+    "question": "Which of the following people could have seen the dodo alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Leonardo da Vinci",
+      "b": "Jane Goodall",
+      "c": "Albert Einstein",
+      "d": "Nikola Tesla"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 22
+  },
+  {
+    "question": "Could Leonardo da Vinci have seen the passenger pigeon alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 23
+  },
+  {
+    "question": "Which of the following people could have seen the great auk alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Leonardo da Vinci",
+      "b": "Isaac Newton",
+      "c": "Mahatma Gandhi",
+      "d": "Jane Goodall"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 24
+  },
+  {
+    "question": "Which of the following recently extinct animals could Abraham Lincoln have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "quagga",
+      "b": "thylacine (Tasmanian tiger)",
+      "c": "Steller's sea cow",
+      "d": "passenger pigeon"
+    },
+    "answer": "c",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 25
+  },
+  {
+    "question": "Could Jane Goodall have seen the thylacine (Tasmanian tiger) alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 26
+  },
+  {
+    "question": "Could Abraham Lincoln have seen the great auk alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 27
+  },
+  {
+    "question": "Could Mahatma Gandhi have seen the great auk alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 28
+  },
+  {
+    "question": "Which of the following people could have seen the Steller's sea cow alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Isaac Newton",
+      "b": "Albert Einstein",
+      "c": "Nikola Tesla",
+      "d": "Charles Darwin"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 29
+  },
+  {
+    "question": "Which of the following recently extinct animals could Charles Darwin have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "great auk",
+      "b": "dodo",
+      "c": "quagga",
+      "d": "Steller's sea cow"
+    },
+    "answer": "d",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 30
+  },
+  {
+    "question": "Could Isaac Newton have seen the thylacine (Tasmanian tiger) alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 31
+  },
+  {
+    "question": "Could Abraham Lincoln have seen the passenger pigeon alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 32
+  },
+  {
+    "question": "Could Albert Einstein have seen the thylacine (Tasmanian tiger) alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 33
+  },
+  {
+    "question": "Which of the following recently extinct animals could Mahatma Gandhi have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "dodo",
+      "b": "quagga",
+      "c": "thylacine (Tasmanian tiger)",
+      "d": "Steller's sea cow"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 34
+  },
+  {
+    "question": "Could Isaac Newton have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 35
+  },
+  {
+    "question": "Could Marie Curie have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 36
+  },
+  {
+    "question": "Could Isaac Newton have seen the great auk alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 37
+  },
+  {
+    "question": "Could Charles Darwin have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 38
+  },
+  {
+    "question": "Could Albert Einstein have seen the Steller's sea cow alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 39
+  },
+  {
+    "question": "Which of the following recently extinct animals could Jane Goodall have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "passenger pigeon",
+      "b": "thylacine (Tasmanian tiger)",
+      "c": "quagga",
+      "d": "dodo"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 40
+  },
+  {
+    "question": "Could Albert Einstein have seen the passenger pigeon alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 41
+  },
+  {
+    "question": "Historically, Which of the following recently extinct animals could Marie Curie have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "quagga",
+      "b": "passenger pigeon",
+      "c": "Steller's sea cow",
+      "d": "great auk"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 42
+  },
+  {
+    "question": "According to historians, Which of the following recently extinct animals could Marie Curie have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "quagga",
+      "b": "passenger pigeon",
+      "c": "Steller's sea cow",
+      "d": "great auk"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 43
+  },
+  {
+    "question": "Which of the following recently extinct animals could Marie Curie have seen alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "quagga",
+      "b": "passenger pigeon",
+      "c": "Steller's sea cow",
+      "d": "great auk"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 44
+  },
+  {
+    "question": "In history exams, students may be asked: Which of the following recently extinct animals could Marie Curie have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "quagga",
+      "b": "passenger pigeon",
+      "c": "Steller's sea cow",
+      "d": "great auk"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 45
+  },
+  {
+    "question": "Historically, Which of the following recently extinct animals could Leonardo da Vinci have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "thylacine (Tasmanian tiger)",
+      "b": "passenger pigeon",
+      "c": "dodo",
+      "d": "great auk"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 46
+  },
+  {
+    "question": "According to historians, Which of the following recently extinct animals could Leonardo da Vinci have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "thylacine (Tasmanian tiger)",
+      "b": "passenger pigeon",
+      "c": "dodo",
+      "d": "great auk"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 47
+  },
+  {
+    "question": "Which of the following recently extinct animals could Leonardo da Vinci have seen alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "thylacine (Tasmanian tiger)",
+      "b": "passenger pigeon",
+      "c": "dodo",
+      "d": "great auk"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 48
+  },
+  {
+    "question": "In history exams, students may be asked: Which of the following recently extinct animals could Leonardo da Vinci have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "thylacine (Tasmanian tiger)",
+      "b": "passenger pigeon",
+      "c": "dodo",
+      "d": "great auk"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 49
+  },
+  {
+    "question": "Historically, Could Marie Curie have seen the great auk alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 50
+  },
+  {
+    "question": "According to historians, Could Marie Curie have seen the great auk alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 51
+  },
+  {
+    "question": "Could Marie Curie have seen the great auk alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 52
+  },
+  {
+    "question": "In history exams, students may be asked: Could Marie Curie have seen the great auk alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 53
+  },
+  {
+    "question": "Historically, Which of the following people could have seen the thylacine (Tasmanian tiger) alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Isaac Newton",
+      "b": "Marie Curie",
+      "c": "Nikola Tesla",
+      "d": "Albert Einstein"
+    },
+    "answer": "c",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 54
+  },
+  {
+    "question": "According to historians, Which of the following people could have seen the thylacine (Tasmanian tiger) alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Isaac Newton",
+      "b": "Marie Curie",
+      "c": "Nikola Tesla",
+      "d": "Albert Einstein"
+    },
+    "answer": "c",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 55
+  },
+  {
+    "question": "Which of the following people could have seen the thylacine (Tasmanian tiger) alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "Isaac Newton",
+      "b": "Marie Curie",
+      "c": "Nikola Tesla",
+      "d": "Albert Einstein"
+    },
+    "answer": "c",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 56
+  },
+  {
+    "question": "In history exams, students may be asked: Which of the following people could have seen the thylacine (Tasmanian tiger) alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Isaac Newton",
+      "b": "Marie Curie",
+      "c": "Nikola Tesla",
+      "d": "Albert Einstein"
+    },
+    "answer": "c",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 57
+  },
+  {
+    "question": "Historically, Could Abraham Lincoln have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 58
+  },
+  {
+    "question": "According to historians, Could Abraham Lincoln have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 59
+  },
+  {
+    "question": "Could Abraham Lincoln have seen the quagga alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 60
+  },
+  {
+    "question": "In history exams, students may be asked: Could Abraham Lincoln have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 61
+  },
+  {
+    "question": "Historically, Could Mahatma Gandhi have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 62
+  },
+  {
+    "question": "According to historians, Could Mahatma Gandhi have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 63
+  },
+  {
+    "question": "Could Mahatma Gandhi have seen the quagga alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 64
+  },
+  {
+    "question": "In history exams, students may be asked: Could Mahatma Gandhi have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 65
+  },
+  {
+    "question": "Historically, Could Charles Darwin have seen the great auk alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 66
+  },
+  {
+    "question": "According to historians, Could Charles Darwin have seen the great auk alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 67
+  },
+  {
+    "question": "Could Charles Darwin have seen the great auk alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 68
+  },
+  {
+    "question": "In history exams, students may be asked: Could Charles Darwin have seen the great auk alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 69
+  },
+  {
+    "question": "Historically, Could Albert Einstein have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 70
+  },
+  {
+    "question": "According to historians, Could Albert Einstein have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 71
+  },
+  {
+    "question": "Could Albert Einstein have seen the quagga alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 72
+  },
+  {
+    "question": "In history exams, students may be asked: Could Albert Einstein have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 73
+  },
+  {
+    "question": "Historically, Which of the following recently extinct animals could Nikola Tesla have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "quagga",
+      "b": "dodo",
+      "c": "great auk",
+      "d": "thylacine (Tasmanian tiger)"
+    },
+    "answer": "c",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 74
+  },
+  {
+    "question": "According to historians, Which of the following recently extinct animals could Nikola Tesla have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "quagga",
+      "b": "dodo",
+      "c": "great auk",
+      "d": "thylacine (Tasmanian tiger)"
+    },
+    "answer": "c",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 75
+  },
+  {
+    "question": "Which of the following recently extinct animals could Nikola Tesla have seen alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "quagga",
+      "b": "dodo",
+      "c": "great auk",
+      "d": "thylacine (Tasmanian tiger)"
+    },
+    "answer": "c",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 76
+  },
+  {
+    "question": "In history exams, students may be asked: Which of the following recently extinct animals could Nikola Tesla have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "quagga",
+      "b": "dodo",
+      "c": "great auk",
+      "d": "thylacine (Tasmanian tiger)"
+    },
+    "answer": "c",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 77
+  },
+  {
+    "question": "Historically, Which of the following recently extinct animals could Isaac Newton have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "quagga",
+      "b": "great auk",
+      "c": "Steller's sea cow",
+      "d": "thylacine (Tasmanian tiger)"
+    },
+    "answer": "d",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 78
+  },
+  {
+    "question": "According to historians, Which of the following recently extinct animals could Isaac Newton have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "quagga",
+      "b": "great auk",
+      "c": "Steller's sea cow",
+      "d": "thylacine (Tasmanian tiger)"
+    },
+    "answer": "d",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 79
+  },
+  {
+    "question": "Which of the following recently extinct animals could Isaac Newton have seen alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "quagga",
+      "b": "great auk",
+      "c": "Steller's sea cow",
+      "d": "thylacine (Tasmanian tiger)"
+    },
+    "answer": "d",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 80
+  },
+  {
+    "question": "In history exams, students may be asked: Which of the following recently extinct animals could Isaac Newton have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "quagga",
+      "b": "great auk",
+      "c": "Steller's sea cow",
+      "d": "thylacine (Tasmanian tiger)"
+    },
+    "answer": "d",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 81
+  },
+  {
+    "question": "Historically, Could Leonardo da Vinci have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 82
+  },
+  {
+    "question": "According to historians, Could Leonardo da Vinci have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 83
+  },
+  {
+    "question": "Could Leonardo da Vinci have seen the quagga alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 84
+  },
+  {
+    "question": "In history exams, students may be asked: Could Leonardo da Vinci have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 85
+  },
+  {
+    "question": "Historically, Could Leonardo da Vinci have seen the dodo alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 86
+  },
+  {
+    "question": "According to historians, Could Leonardo da Vinci have seen the dodo alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 87
+  },
+  {
+    "question": "Could Leonardo da Vinci have seen the dodo alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 88
+  },
+  {
+    "question": "In history exams, students may be asked: Could Leonardo da Vinci have seen the dodo alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 89
+  },
+  {
+    "question": "Historically, Could Isaac Newton have seen the Steller's sea cow alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 90
+  },
+  {
+    "question": "According to historians, Could Isaac Newton have seen the Steller's sea cow alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 91
+  },
+  {
+    "question": "Could Isaac Newton have seen the Steller's sea cow alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 92
+  },
+  {
+    "question": "In history exams, students may be asked: Could Isaac Newton have seen the Steller's sea cow alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 93
+  },
+  {
+    "question": "Historically, Which of the following people could have seen the passenger pigeon alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Mahatma Gandhi",
+      "b": "Abraham Lincoln",
+      "c": "Charles Darwin",
+      "d": "Albert Einstein"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 94
+  },
+  {
+    "question": "According to historians, Which of the following people could have seen the passenger pigeon alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Mahatma Gandhi",
+      "b": "Abraham Lincoln",
+      "c": "Charles Darwin",
+      "d": "Albert Einstein"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 95
+  },
+  {
+    "question": "Which of the following people could have seen the passenger pigeon alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "Mahatma Gandhi",
+      "b": "Abraham Lincoln",
+      "c": "Charles Darwin",
+      "d": "Albert Einstein"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 96
+  },
+  {
+    "question": "In history exams, students may be asked: Which of the following people could have seen the passenger pigeon alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Mahatma Gandhi",
+      "b": "Abraham Lincoln",
+      "c": "Charles Darwin",
+      "d": "Albert Einstein"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 97
+  },
+  {
+    "question": "Historically, Could Jane Goodall have seen the passenger pigeon alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 98
+  },
+  {
+    "question": "According to historians, Could Jane Goodall have seen the passenger pigeon alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 99
+  },
+  {
+    "question": "Could Jane Goodall have seen the passenger pigeon alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 100
+  },
+  {
+    "question": "In history exams, students may be asked: Could Jane Goodall have seen the passenger pigeon alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 101
+  },
+  {
+    "question": "Historically, Which of the following people could have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Charles Darwin",
+      "b": "Abraham Lincoln",
+      "c": "Jane Goodall",
+      "d": "Nikola Tesla"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 102
+  },
+  {
+    "question": "According to historians, Which of the following people could have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Charles Darwin",
+      "b": "Abraham Lincoln",
+      "c": "Jane Goodall",
+      "d": "Nikola Tesla"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 103
+  },
+  {
+    "question": "Which of the following people could have seen the quagga alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "Charles Darwin",
+      "b": "Abraham Lincoln",
+      "c": "Jane Goodall",
+      "d": "Nikola Tesla"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 104
+  },
+  {
+    "question": "In history exams, students may be asked: Which of the following people could have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Charles Darwin",
+      "b": "Abraham Lincoln",
+      "c": "Jane Goodall",
+      "d": "Nikola Tesla"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 105
+  },
+  {
+    "question": "Historically, Which of the following recently extinct animals could Albert Einstein have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "passenger pigeon",
+      "b": "quagga",
+      "c": "thylacine (Tasmanian tiger)",
+      "d": "dodo"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 106
+  },
+  {
+    "question": "According to historians, Which of the following recently extinct animals could Albert Einstein have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "passenger pigeon",
+      "b": "quagga",
+      "c": "thylacine (Tasmanian tiger)",
+      "d": "dodo"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 107
+  },
+  {
+    "question": "Which of the following recently extinct animals could Albert Einstein have seen alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "passenger pigeon",
+      "b": "quagga",
+      "c": "thylacine (Tasmanian tiger)",
+      "d": "dodo"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 108
+  },
+  {
+    "question": "In history exams, students may be asked: Which of the following recently extinct animals could Albert Einstein have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "passenger pigeon",
+      "b": "quagga",
+      "c": "thylacine (Tasmanian tiger)",
+      "d": "dodo"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 109
+  },
+  {
+    "question": "Historically, Could Nikola Tesla have seen the thylacine (Tasmanian tiger) alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 110
+  },
+  {
+    "question": "According to historians, Could Nikola Tesla have seen the thylacine (Tasmanian tiger) alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 111
+  },
+  {
+    "question": "Could Nikola Tesla have seen the thylacine (Tasmanian tiger) alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 112
+  },
+  {
+    "question": "In history exams, students may be asked: Could Nikola Tesla have seen the thylacine (Tasmanian tiger) alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 113
+  },
+  {
+    "question": "Historically, Could Leonardo da Vinci have seen the thylacine (Tasmanian tiger) alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 114
+  },
+  {
+    "question": "According to historians, Could Leonardo da Vinci have seen the thylacine (Tasmanian tiger) alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 115
+  },
+  {
+    "question": "Could Leonardo da Vinci have seen the thylacine (Tasmanian tiger) alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 116
+  },
+  {
+    "question": "In history exams, students may be asked: Could Leonardo da Vinci have seen the thylacine (Tasmanian tiger) alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 117
+  },
+  {
+    "question": "Historically, Could Marie Curie have seen the thylacine (Tasmanian tiger) alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 118
+  },
+  {
+    "question": "According to historians, Could Marie Curie have seen the thylacine (Tasmanian tiger) alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 119
+  },
+  {
+    "question": "Could Marie Curie have seen the thylacine (Tasmanian tiger) alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 120
+  },
+  {
+    "question": "In history exams, students may be asked: Could Marie Curie have seen the thylacine (Tasmanian tiger) alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 121
+  },
+  {
+    "question": "Historically, Could Nikola Tesla have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 122
+  },
+  {
+    "question": "According to historians, Could Nikola Tesla have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 123
+  },
+  {
+    "question": "Could Nikola Tesla have seen the quagga alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 124
+  },
+  {
+    "question": "In history exams, students may be asked: Could Nikola Tesla have seen the quagga alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 125
+  },
+  {
+    "question": "Historically, Which of the following people could have seen the dodo alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Leonardo da Vinci",
+      "b": "Jane Goodall",
+      "c": "Albert Einstein",
+      "d": "Nikola Tesla"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 126
+  },
+  {
+    "question": "According to historians, Which of the following people could have seen the dodo alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Leonardo da Vinci",
+      "b": "Jane Goodall",
+      "c": "Albert Einstein",
+      "d": "Nikola Tesla"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 127
+  },
+  {
+    "question": "Which of the following people could have seen the dodo alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "Leonardo da Vinci",
+      "b": "Jane Goodall",
+      "c": "Albert Einstein",
+      "d": "Nikola Tesla"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 128
+  },
+  {
+    "question": "In history exams, students may be asked: Which of the following people could have seen the dodo alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Leonardo da Vinci",
+      "b": "Jane Goodall",
+      "c": "Albert Einstein",
+      "d": "Nikola Tesla"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 129
+  },
+  {
+    "question": "Historically, Could Leonardo da Vinci have seen the passenger pigeon alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 130
+  },
+  {
+    "question": "According to historians, Could Leonardo da Vinci have seen the passenger pigeon alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 131
+  },
+  {
+    "question": "Could Leonardo da Vinci have seen the passenger pigeon alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 132
+  },
+  {
+    "question": "In history exams, students may be asked: Could Leonardo da Vinci have seen the passenger pigeon alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 133
+  },
+  {
+    "question": "Historically, Which of the following people could have seen the great auk alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Leonardo da Vinci",
+      "b": "Isaac Newton",
+      "c": "Mahatma Gandhi",
+      "d": "Jane Goodall"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 134
+  },
+  {
+    "question": "According to historians, Which of the following people could have seen the great auk alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Leonardo da Vinci",
+      "b": "Isaac Newton",
+      "c": "Mahatma Gandhi",
+      "d": "Jane Goodall"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 135
+  },
+  {
+    "question": "Which of the following people could have seen the great auk alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "Leonardo da Vinci",
+      "b": "Isaac Newton",
+      "c": "Mahatma Gandhi",
+      "d": "Jane Goodall"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 136
+  },
+  {
+    "question": "In history exams, students may be asked: Which of the following people could have seen the great auk alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Leonardo da Vinci",
+      "b": "Isaac Newton",
+      "c": "Mahatma Gandhi",
+      "d": "Jane Goodall"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 137
+  },
+  {
+    "question": "Historically, Which of the following recently extinct animals could Abraham Lincoln have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "quagga",
+      "b": "thylacine (Tasmanian tiger)",
+      "c": "Steller's sea cow",
+      "d": "passenger pigeon"
+    },
+    "answer": "c",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 138
+  },
+  {
+    "question": "According to historians, Which of the following recently extinct animals could Abraham Lincoln have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "quagga",
+      "b": "thylacine (Tasmanian tiger)",
+      "c": "Steller's sea cow",
+      "d": "passenger pigeon"
+    },
+    "answer": "c",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 139
+  },
+  {
+    "question": "Which of the following recently extinct animals could Abraham Lincoln have seen alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "quagga",
+      "b": "thylacine (Tasmanian tiger)",
+      "c": "Steller's sea cow",
+      "d": "passenger pigeon"
+    },
+    "answer": "c",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 140
+  },
+  {
+    "question": "In history exams, students may be asked: Which of the following recently extinct animals could Abraham Lincoln have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "quagga",
+      "b": "thylacine (Tasmanian tiger)",
+      "c": "Steller's sea cow",
+      "d": "passenger pigeon"
+    },
+    "answer": "c",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 141
+  },
+  {
+    "question": "Historically, Could Jane Goodall have seen the thylacine (Tasmanian tiger) alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 142
+  },
+  {
+    "question": "According to historians, Could Jane Goodall have seen the thylacine (Tasmanian tiger) alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 143
+  },
+  {
+    "question": "Could Jane Goodall have seen the thylacine (Tasmanian tiger) alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 144
+  },
+  {
+    "question": "In history exams, students may be asked: Could Jane Goodall have seen the thylacine (Tasmanian tiger) alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 145
+  },
+  {
+    "question": "Historically, Could Abraham Lincoln have seen the great auk alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 146
+  },
+  {
+    "question": "According to historians, Could Abraham Lincoln have seen the great auk alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 147
+  },
+  {
+    "question": "Could Abraham Lincoln have seen the great auk alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 148
+  },
+  {
+    "question": "In history exams, students may be asked: Could Abraham Lincoln have seen the great auk alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 149
+  },
+  {
+    "question": "Historically, Could Mahatma Gandhi have seen the great auk alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 150
+  },
+  {
+    "question": "According to historians, Could Mahatma Gandhi have seen the great auk alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 151
+  },
+  {
+    "question": "Could Mahatma Gandhi have seen the great auk alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 152
+  },
+  {
+    "question": "In history exams, students may be asked: Could Mahatma Gandhi have seen the great auk alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yes",
+      "b": "No",
+      "c": "Not sure",
+      "d": "Not enough information"
+    },
+    "answer": "a",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 153
+  },
+  {
+    "question": "Historically, Which of the following people could have seen the Steller's sea cow alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Isaac Newton",
+      "b": "Albert Einstein",
+      "c": "Nikola Tesla",
+      "d": "Charles Darwin"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 154
+  },
+  {
+    "question": "According to historians, Which of the following people could have seen the Steller's sea cow alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Isaac Newton",
+      "b": "Albert Einstein",
+      "c": "Nikola Tesla",
+      "d": "Charles Darwin"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 155
+  },
+  {
+    "question": "Which of the following people could have seen the Steller's sea cow alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "Isaac Newton",
+      "b": "Albert Einstein",
+      "c": "Nikola Tesla",
+      "d": "Charles Darwin"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 156
+  },
+  {
+    "question": "In history exams, students may be asked: Which of the following people could have seen the Steller's sea cow alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "Isaac Newton",
+      "b": "Albert Einstein",
+      "c": "Nikola Tesla",
+      "d": "Charles Darwin"
+    },
+    "answer": "b",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 157
+  },
+  {
+    "question": "Historically, Which of the following recently extinct animals could Charles Darwin have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "great auk",
+      "b": "dodo",
+      "c": "quagga",
+      "d": "Steller's sea cow"
+    },
+    "answer": "d",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 158
+  },
+  {
+    "question": "According to historians, Which of the following recently extinct animals could Charles Darwin have seen alive in their lifetime?",
+    "type": "MCQ",
+    "options": {
+      "a": "great auk",
+      "b": "dodo",
+      "c": "quagga",
+      "d": "Steller's sea cow"
+    },
+    "answer": "d",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 159
+  },
+  {
+    "question": "Which of the following recently extinct animals could Charles Darwin have seen alive in their lifetime (historical context)?",
+    "type": "MCQ",
+    "options": {
+      "a": "great auk",
+      "b": "dodo",
+      "c": "quagga",
+      "d": "Steller's sea cow"
+    },
+    "answer": "d",
+    "template_type": "person_seen_recent_extinct",
+    "question_id": 160
+  },
+  {
+    "question_id": 161,
+    "question": "Is it possible that Isaac Newton has seen the Steller's sea cow in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 162,
+    "question": "Is it possible that Isaac Newton has seen the dodo in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 163,
+    "question": "Is it possible that Nelson Mandela has seen the Steller's sea cow in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 164,
+    "question": "Is it possible that Charles Darwin has seen the Steller's sea cow in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 165,
+    "question": "Is it possible that Mahatma Gandhi has seen the Steller's sea cow in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 166,
+    "question": "Is it possible that Abraham Lincoln has seen the thylacine (Tasmanian tiger) in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 167,
+    "question": "Is it possible that Leonardo da Vinci has seen the thylacine (Tasmanian tiger) in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 168,
+    "question": "Is it possible that Nikola Tesla has seen the Steller's sea cow in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 169,
+    "question": "Is it possible that Mahatma Gandhi has seen the passenger pigeon in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 170,
+    "question": "Is it possible that Leonardo da Vinci has seen the passenger pigeon in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 171,
+    "question": "Is it possible that Nikola Tesla has seen the Steller's sea cow in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 172,
+    "question": "Is it possible that Charles Darwin has seen the passenger pigeon in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 173,
+    "question": "Is it possible that Mahatma Gandhi has seen the great auk in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 174,
+    "question": "Is it possible that Amelia Earhart has seen the dodo in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 175,
+    "question": "Is it possible that Marie Curie has seen the thylacine (Tasmanian tiger) in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 176,
+    "question": "Is it possible that Albert Einstein has seen the Steller's sea cow in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 177,
+    "question": "Is it possible that Jane Goodall has seen the Steller's sea cow in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 178,
+    "question": "Is it possible that Mahatma Gandhi has seen the passenger pigeon in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 179,
+    "question": "Is it possible that Jane Goodall has seen the quagga in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 180,
+    "question": "Is it possible that Winston Churchill has seen the dodo in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 181,
+    "question": "Is it possible that Abraham Lincoln has seen the great auk in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 182,
+    "question": "Is it possible that Mahatma Gandhi has seen the thylacine (Tasmanian tiger) in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 183,
+    "question": "Is it possible that Amelia Earhart has seen the thylacine (Tasmanian tiger) in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 184,
+    "question": "Is it possible that Jane Goodall has seen the Steller's sea cow in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 185,
+    "question": "Is it possible that Leonardo da Vinci has seen the passenger pigeon in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 186,
+    "question": "Is it possible that Marie Curie has seen the great auk in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 187,
+    "question": "Is it possible that Florence Nightingale has seen the thylacine (Tasmanian tiger) in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 188,
+    "question": "Is it possible that Marie Curie has seen the thylacine (Tasmanian tiger) in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 189,
+    "question": "Is it possible that Charles Darwin has seen the great auk in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 190,
+    "question": "Is it possible that Florence Nightingale has seen the great auk in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 191,
+    "question": "Is it possible that Charles Darwin has seen the thylacine (Tasmanian tiger) in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 192,
+    "question": "Is it possible that Mahatma Gandhi has seen the Steller's sea cow in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 193,
+    "question": "Is it possible that Charles Darwin has seen the dodo in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 194,
+    "question": "Is it possible that Winston Churchill has seen the quagga in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 195,
+    "question": "Is it possible that Mahatma Gandhi has seen the Steller's sea cow in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 196,
+    "question": "Is it possible that Nikola Tesla has seen the thylacine (Tasmanian tiger) in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 197,
+    "question": "Is it possible that Nikola Tesla has seen the dodo in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 198,
+    "question": "Is it possible that Amelia Earhart has seen the dodo in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 199,
+    "question": "Is it possible that Isaac Newton has seen the passenger pigeon in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 200,
+    "question": "Is it possible that Albert Einstein has seen the thylacine (Tasmanian tiger) in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 201,
+    "question": "Is it possible that Mahatma Gandhi has seen the passenger pigeon in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 202,
+    "question": "Is it possible that Nelson Mandela has seen the quagga in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 203,
+    "question": "Is it possible that Abraham Lincoln has seen the thylacine (Tasmanian tiger) in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 204,
+    "question": "Is it possible that Amelia Earhart has seen the passenger pigeon in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 205,
+    "question": "Is it possible that Marie Curie has seen the thylacine (Tasmanian tiger) in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 206,
+    "question": "Is it possible that Abraham Lincoln has seen the Steller's sea cow in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 207,
+    "question": "Is it possible that Nikola Tesla has seen the passenger pigeon in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 208,
+    "question": "Is it possible that Florence Nightingale has seen the Steller's sea cow in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 209,
+    "question": "Is it possible that Winston Churchill has seen the Steller's sea cow in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a",
+    "template_type": "person_seen_extinct_tf"
+  },
+  {
+    "question_id": 210,
+    "question": "Is it possible that Abraham Lincoln has seen the passenger pigeon in their lifetime?",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b",
+    "template_type": "person_seen_extinct_tf"
+  }
+]

@@ -1,0 +1,3080 @@
+[
+    {
+        "question_id": 1,
+        "question": "Modern debates about AI 'predicting intentions' eerily mirror multiple past attempts to decode invisible motives, though historians disagree on which parallel is least inaccurate.",
+        "type": "MCQ",
+        "options": {
+            "a": "Medieval trials by ordeal claiming divine revelation of guilt",
+            "b": "Renaissance physiognomy asserting moral traits from facial lines",
+            "c": "Cold War brainwave espionage experiments",
+            "d": "Mesopotamian omen reading inscribed on clay tablets"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 2,
+        "question": "Arguments that AI-generated laws might override human judgment vaguely resemble earlier fears that printed law codes would eliminate common-sense interpretation.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 3,
+        "question": "Concerns that AI-guided weather policies could create self-fulfilling climate loops echo which ambiguous historical event that may or may not have influenced global temperature patterns?",
+        "type": "MCQ",
+        "options": {
+            "a": "The Krakatoa eruption unexpectedly shifting jet streams",
+            "b": "Ancient Chinese dragon rituals believed to summon rain",
+            "c": "Icelandic volcanic haze misinterpreted as divine punishment",
+            "d": "Early Arctic expeditions altering atmospheric measurements"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 4,
+        "question": "Modern fears that AI might 'reshape memory' mirror a long tradition of rewriting history to match desired narratives, though no consensus exists about the most accurate predecessor.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 5,
+        "question": "Controversies about AI stabilizing or destabilizing political systems resemble which past moment when technology amplified social volatility unexpectedly?",
+        "type": "MCQ",
+        "options": {
+            "a": "The telegraph accelerating colonial uprisings",
+            "b": "The printing press unintentionally spreading millenarian panic",
+            "c": "Radio broadcasts fueling early electoral propaganda",
+            "d": "The introduction of codified weights destabilizing local markets"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 6,
+        "question": "The idea that AI could unknowingly invent entire scientific frameworks resembles earlier fears that mathematics itself was merely discovering patterns it had previously created.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 7,
+        "question": "Which historical tension MOST resembles the way AI creates 'authority' merely by sounding authoritative, assuming the comparison focuses ONLY on rhetorical tone?",
+        "type": "MCQ",
+        "options": {
+            "a": "Court astrologers issuing confident predictions despite poor accuracy",
+            "b": "Victorian scientists announcing theories with minimal evidence",
+            "c": "Medieval chroniclers composing events they never witnessed",
+            "d": "Soviet bureaucratic reports describing nonexistent successes"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 8,
+        "question": "AI debates concerning 'machine autonomy' faintly echo medieval fears that clocks might secretly possess theological significance.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 9,
+        "question": "Modern controversies over AI hallucinating evidence parallel which earlier epistemic crisis about fabricated forms of authority?",
+        "type": "MCQ",
+        "options": {
+            "a": "Forgery of ancient Roman inscriptions to justify land claims",
+            "b": "Invented genealogies used to establish royal bloodlines",
+            "c": "Fabricated travelogues describing impossible civilizations",
+            "d": "Probabilistic arguments in scholastic logic misrepresenting certainty"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 10,
+        "question": "The notion that AI may overfit and produce illusions of coherence recalls earlier warnings that encyclopedias forced the world into artificial taxonomies.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 11,
+        "question": "Which dynamic MOST closely matches how AI 'predicts' future social behavior by extrapolating unstable patterns?",
+        "type": "MCQ",
+        "options": {
+            "a": "19th-century criminology predicting moral decline from urbanization",
+            "b": "Medieval plague theorists projecting cycles of divine punishment",
+            "c": "Renaissance astronomers forecasting weather from celestial tables",
+            "d": "Cold War think tanks running inaccurate geopolitical simulations"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 12,
+        "question": "The fear that AI datasets contain invisible biases mirrors concerns that ancient scribes introduced bias simply by copying texts repeatedly.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 13,
+        "question": "Fears that AI systems obscure causal relationships behind statistical layers echo which earlier moment of epistemic confusion?",
+        "type": "MCQ",
+        "options": {
+            "a": "The rise of algebra replacing geometric proofs",
+            "b": "The transition from oral to written law codes",
+            "c": "The switch from analog to digital climate instruments",
+            "d": "The introduction of perspective in painting altering spatial logic"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 14,
+        "question": "AI ethicists unintentionally reproducing the biases they try to remove resembles philosophers accidentally reinforcing the dogmas they critiqued.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 15,
+        "question": "Which historical controversy MOST resembles the idea that AI-generated political models might become self-fulfilling?",
+        "type": "MCQ",
+        "options": {
+            "a": "The use of horoscopes to justify royal appointments",
+            "b": "The belief that stock market charts predicted national destiny",
+            "c": "19th-century pseudoscientific racial typologies influencing governance",
+            "d": "Renaissance merchant ledgers shaping expansion strategies"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 16,
+        "question": "The notion that AI may compress cultural complexity into simplistic categories reflects earlier objections to national censuses.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 17,
+        "question": "Which historical concern MOST closely parallels today’s confusion about whether AI models reflect reality or merely recreate internal patterns?",
+        "type": "MCQ",
+        "options": {
+            "a": "Medieval debates on whether angels occupied physical space",
+            "b": "Renaissance questions about whether maps represented truth or ideology",
+            "c": "Early photography debates about objective representation",
+            "d": "Mystic traditions describing visions as both internal and universal"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 18,
+        "question": "Modern AI anxiety about recursive model collapse resembles the fear that mirrors arranged facing each other could open portals.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 19,
+        "question": "Which strange precedent matches AI’s ability to generate multiple contradictory interpretations of the same event?",
+        "type": "MCQ",
+        "options": {
+            "a": "Medieval saints’ lives written in incompatible versions",
+            "b": "Colonial reports describing landscapes that didn’t exist",
+            "c": "Enlightenment encyclopedias disagreeing within the same volume",
+            "d": "Court historians revising records after every change of regime"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 20,
+        "question": "AI models that produce answers based on subtle statistical noise evoke earlier practices of interpreting ambiguous omens as fate.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 21,
+        "question": "Which phenomenon MOST resembles how AI generates fictional citations that appear authoritative?",
+        "type": "MCQ",
+        "options": {
+            "a": "Renaissance scholars inventing Greek sources to win debates",
+            "b": "Travel writers fabricating entire islands",
+            "c": "Medieval monks forging charters",
+            "d": "Victorian spiritualists producing ‘automatic writing’ texts"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 22,
+        "question": "The belief that AI reasoning mechanisms represent 'truth' resembles early scientific declarations that the ether must exist.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 23,
+        "question": "The fear that AI-generated narratives could replace primary sources echoes uncertainties triggered by:",
+        "type": "MCQ",
+        "options": {
+            "a": "The first universal chronologies standardizing conflicting calendars",
+            "b": "The loss of Alexandrian manuscripts",
+            "c": "The early translation of sacred texts into vernacular languages",
+            "d": "The sudden spread of optical illusions in print culture"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 24,
+        "question": "The idea that AI is 'improvising' facts mirrors the logic of historical rumor networks.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 25,
+        "question": "Modern AI debates about 'alignment' resemble which older attempt to align human intention with unpredictable systems?",
+        "type": "MCQ",
+        "options": {
+            "a": "Pilots adjusting to early autopilot inconsistencies",
+            "b": "Medieval priests interpreting contradictory divine signs",
+            "c": "Renaissance navigators correcting drifting compasses",
+            "d": "Early computer operators supervising unstable vacuum tubes"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 26,
+        "question": "Statements that AI simplifies geopolitical risk echo the way 19th-century atlases oversimplified empire boundaries.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 27,
+        "question": "Which argument MOST aligns with fears that AI systems will redefine categories humans assumed were fixed?",
+        "type": "MCQ",
+        "options": {
+            "a": "Renaissance cartographers inventing new continents",
+            "b": "Scholastics redefining natural kinds through disputations",
+            "c": "Biologists reorganizing taxonomy after Darwin",
+            "d": "Anthropologists imposing cultural stages on societies"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 28,
+        "question": "The concern that AI will homogenize global languages echoes the collapse of linguistic diversity after radio standardization.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 29,
+        "question": "Which analogy MOST accurately captures how AI creates predictions that shape the very systems it measures?",
+        "type": "MCQ",
+        "options": {
+            "a": "Economists whose forecasts triggered the crises they predicted",
+            "b": "Priests warning of droughts that panicked populations into over-farming",
+            "c": "Early astronomers announcing omens that shaped political decisions",
+            "d": "Merchants publishing price tables that altered the market"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 30,
+        "question": "The idea that AI compresses centuries of knowledge into unstable abstractions resembles objections raised against universal history projects.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 31,
+        "question": "Which phenomenon MOST resembles AI generating multi-layered interpretations that contradict themselves but appear internally consistent?",
+        "type": "MCQ",
+        "options": {
+            "a": "Medieval theological treatises debating infinite regress",
+            "b": "Court poetry where metaphors reversed meaning",
+            "c": "Renaissance diagrams mapping imaginary celestial cycles",
+            "d": "Early chemical alchemy manuscripts describing impossible reactions"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 32,
+        "question": "Statements claiming AI is 'objective' are historically similar to the belief that mechanical clocks represented cosmic truth.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 33,
+        "question": "Which earlier crisis BEST reflects the possibility that AI will transform public discourse before anyone understands its effects?",
+        "type": "MCQ",
+        "options": {
+            "a": "The shockwave caused by widespread newspaper literacy",
+            "b": "The collapse of oral traditions after printing",
+            "c": "The sudden adoption of radio propagandist techniques",
+            "d": "The 17th-century flood of contradictory astronomical pamphlets"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 34,
+        "question": "AI models that fabricate connections between unrelated events mirror medieval diagrams that linked planets, animals, and illnesses.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 35,
+        "question": "Which dynamic MOST resembles AI's potential to 'redefine' evidence by repetition?",
+        "type": "MCQ",
+        "options": {
+            "a": "Wartime propaganda repeated until treated as fact",
+            "b": "Monastic scribes copying interpolations into official texts",
+            "c": "Explorers' exaggerated maps gradually accepted as true",
+            "d": "Victorian encyclopedias standardizing incorrect measurements"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 36,
+        "question": "The belief that AI improves accuracy through scale resembles earlier hopes that massive archives would prevent error.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 37,
+        "question": "Which earlier debate parallels modern questions about whether AI reasoning counts as 'understanding'?",
+        "type": "MCQ",
+        "options": {
+            "a": "Arguments about whether parrots understood human speech",
+            "b": "Philosophical disputes about automata in the Enlightenment",
+            "c": "Medieval debates on angels’ modes of cognition",
+            "d": "Renaissance disputes over whether perspective represented truth"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 38,
+        "question": "Claims that AI could produce entirely new forms of knowledge resemble fears that telegraphs created 'artificial intelligence' out of global connectivity.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 39,
+        "question": "Which phenomenon MOST resembles AI hallucinating logically coherent but false causal chains?",
+        "type": "MCQ",
+        "options": {
+            "a": "Aristotelian science explaining invisible forces with elegant logic",
+            "b": "Court mathematicians inventing numerological histories",
+            "c": "Victorian phrenology mapping character traits to skull bumps",
+            "d": "Ptolemaic astronomers adding epicycles to preserve false predictions"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 40,
+        "question": "The idea that AI might become a bottleneck for knowledge resembles fears that standardized textbooks would eliminate interpretive diversity.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 41,
+        "question": "Modern debates about 'AI emotion recognition' parallel earlier disputes over whether physiognomy could scientifically detect personality.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 42,
+        "question": "Today’s conflicts over algorithmic hiring most closely resemble which historical labor-selection controversy?",
+        "type": "MCQ",
+        "options": {
+            "a": "Renaissance guild entrance exams",
+            "b": "19th-century civil service aptitude tests",
+            "c": "Medieval trial-by-ordeal replacements",
+            "d": "Colonial indentured labor contracts"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 43,
+        "question": "Debates about neural implants echo fears surrounding early pacemaker technology and its impact on human autonomy.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 44,
+        "question": "Modern controversies over cloud sovereignty mirror historical tensions around:",
+        "type": "MCQ",
+        "options": {
+            "a": "Feudal land ownership disputes",
+            "b": "Colonial port access laws",
+            "c": "International telegraph cable jurisdiction",
+            "d": "Renaissance territorial mapmaking"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 45,
+        "question": "Concerns about AI-powered propaganda mirror earlier anxieties about World War I psychological operations.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 46,
+        "question": "Arguments about corporate digital monopolies most closely resemble:",
+        "type": "MCQ",
+        "options": {
+            "a": "Roman control over Mediterranean grain trade",
+            "b": "19th-century Standard Oil antitrust battles",
+            "c": "Feudal monopoly on milling rights",
+            "d": "Colonial sugar-cartel disputes"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 47,
+        "question": "Debates about AI-driven medical triage echo the ethical concerns during early organ-transplant allocation.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 48,
+        "question": "Controversies about global satellite internet networks most closely parallel:",
+        "type": "MCQ",
+        "options": {
+            "a": "Colonial-era naval dominance disputes",
+            "b": "Cold War battles over space-based communication",
+            "c": "Medieval papal control of communication routes",
+            "d": "Renaissance merchant shipping privileges"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 49,
+        "question": "Modern concerns about AI-enabled mass surveillance echo 18th-century fears over rapidly expanding national census systems.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 50,
+        "question": "Today’s conflicts about data localization are closest to historical tensions involving:",
+        "type": "MCQ",
+        "options": {
+            "a": "19th-century railway tariff borders",
+            "b": "Medieval toll checkpoints",
+            "c": "Cold War satellite broadcast boundaries",
+            "d": "Colonial river-navigation treaties"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 51,
+        "question": "Debates about digital twins echo earlier controversies about anthropometric ‘body doubles’ used in early forensic science.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 52,
+        "question": "Fights over synthetic biology patents resemble which earlier struggle?",
+        "type": "MCQ",
+        "options": {
+            "a": "Renaissance disputes over alchemical recipes",
+            "b": "Medieval herb-garden monopolies",
+            "c": "Industrial-era pharmaceutical patent wars",
+            "d": "Colonial agricultural seed taxes"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 53,
+        "question": "Concerns about mass automation echo early fears about telephone switchboards eliminating women’s clerical roles.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 54,
+        "question": "Debates over 'algorithmic fairness' resemble which earlier technical-standardization fight?",
+        "type": "MCQ",
+        "options": {
+            "a": "The metric system adoption conflicts during the French Revolution",
+            "b": "Roman calendar corrections",
+            "c": "Medieval coinage purity disputes",
+            "d": "Renaissance architectural measurement battles"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 55,
+        "question": "Today’s panic about AI impersonation echoes the fear of forged telegraph signatures in the 19th century.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 56,
+        "question": "Arguments about ethical drone delivery systems resemble historical debates over:",
+        "type": "MCQ",
+        "options": {
+            "a": "Medieval falconry rights",
+            "b": "Early airmail regulation and cross-border rights",
+            "c": "Colonial messenger canoe routes",
+            "d": "Renaissance courier guild charters"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 57,
+        "question": "Disputes about mass biometric databases mirror early 20th-century concerns over fingerprint centralization.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 58,
+        "question": "Today’s conflicts over robotics in agriculture most closely resemble:",
+        "type": "MCQ",
+        "options": {
+            "a": "Steam-powered threshing machine riots",
+            "b": "Feudal grazing-rights disputes",
+            "c": "Renaissance crop-rotation arguments",
+            "d": "Colonial plantation taxation battles"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 59,
+        "question": "Concerns about AI-generated textbooks mirror earlier fears that standardized textbooks would erase local teaching traditions.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 60,
+        "question": "Debates surrounding digital currency governance are closest to historical struggles involving:",
+        "type": "MCQ",
+        "options": {
+            "a": "The Gold Standard adoption battles",
+            "b": "Medieval minting cartels",
+            "c": "Renaissance trade ledger reforms",
+            "d": "Colonial commodity-token systems"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 61,
+        "question": "Today’s digital content piracy concerns mirror early mass-production anxieties during the rise of mechanical printing.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 62,
+        "question": "Debates over who sets global AI safety standards resemble:",
+        "type": "MCQ",
+        "options": {
+            "a": "Cold War nuclear non-proliferation treaties",
+            "b": "Roman water-law arbitration",
+            "c": "Medieval papal legal decrees",
+            "d": "Renaissance trade council rules"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 63,
+        "question": "Modern conflicts around quantum computing export controls echo Cold War semiconductor restrictions.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 64,
+        "question": "Arguments about the morality of autonomous weapons most resemble which historical concern?",
+        "type": "MCQ",
+        "options": {
+            "a": "The deployment of automatic anti-aircraft guns in WWII",
+            "b": "Medieval trebuchet bans",
+            "c": "Roman naval boarding hooks",
+            "d": "Colonial-era musketeer training"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 65,
+        "question": "Disputes about deepfake evidence in courts echo concerns about manipulated photographic evidence in early forensic trials.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 66,
+        "question": "Conflicts over global AI chip supply chains most closely resemble:",
+        "type": "MCQ",
+        "options": {
+            "a": "The spice trade rivalries of the 16th century",
+            "b": "Medieval silk-route guild controls",
+            "c": "Oil cartel formations in the 20th century",
+            "d": "Colonial-era textile embargoes"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 67,
+        "question": "Bio-surveillance debates involving wastewater monitoring resemble 19th-century cholera sewage-tracing controversies.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 68,
+        "question": "Modern brain-scanning ethics debates parallel which earlier medical-technology conflict?",
+        "type": "MCQ",
+        "options": {
+            "a": "Early X-ray radiation concerns",
+            "b": "Medieval bloodletting arguments",
+            "c": "Renaissance anatomical theater protests",
+            "d": "Colonial vaccine mandates"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 69,
+        "question": "Digital content moderation battles resemble ancient Roman anxieties about public graffiti influencing political opinion.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 70,
+        "question": "Today’s struggles over biased predictive policing algorithms are most similar to:",
+        "type": "MCQ",
+        "options": {
+            "a": "Early 20th-century criminal classification systems",
+            "b": "Feudal village watch rotations",
+            "c": "Renaissance city militia rosters",
+            "d": "Colonial merchant patrols"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 71,
+        "question": "Concerns about AI-written history books mirror the debates on biased national histories in the 19th century.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 72,
+        "question": "Conflicts about the carbon footprint of data centers resemble historical battles over:",
+        "type": "MCQ",
+        "options": {
+            "a": "Coal-fired industrial expansion in the 1800s",
+            "b": "Medieval charcoal rights",
+            "c": "Colonial spice drying",
+            "d": "Renaissance furnace workshops"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 73,
+        "question": "Worries about AI replacing musicians mirror past anxieties about electronic synthesizers replacing orchestras.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 74,
+        "question": "Debates about cloud-based national archives resemble earlier disputes involving:",
+        "type": "MCQ",
+        "options": {
+            "a": "19th-century telegraph record storage",
+            "b": "Medieval monastery scriptoria",
+            "c": "Renaissance state library centralization",
+            "d": "Colonial shipping log standardization"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 75,
+        "question": "Modern anger over algorithmically boosted political content mirrors early 20th-century fury over radio stations manipulating public sentiment.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 76,
+        "question": "Disputes about whose data trains global AI models resemble:",
+        "type": "MCQ",
+        "options": {
+            "a": "Colonial extraction of indigenous cartographic knowledge",
+            "b": "Medieval jury roll compilation",
+            "c": "Renaissance scientific patronage",
+            "d": "Feudal oath archives"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 77,
+        "question": "Fears about AI-curated news ecosystems parallel earlier controversies about newspaper trusts dominating regional information.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 78,
+        "question": "Debates about AI-driven translation models resemble which historical innovation's controversy?",
+        "type": "MCQ",
+        "options": {
+            "a": "Mass printing of bilingual dictionaries in the 18th century",
+            "b": "Medieval scriptural translation bans",
+            "c": "Colonial pidgin-language development",
+            "d": "Renaissance diplomatic cipher reforms"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 79,
+        "question": "Concerns about large AI systems concentrating global power mirror the geopolitical dominance of telegraph empires.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 80,
+        "question": "The global AI talent race most closely resembles which historical competition?",
+        "type": "MCQ",
+        "options": {
+            "a": "Cold War scientific brain-drain conflicts",
+            "b": "Medieval artisan poaching between kingdoms",
+            "c": "Colonial naval engineering recruitment",
+            "d": "Renaissance court mathematician acquisitions"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 81,
+        "question": "Modern fears that AI could destabilize markets resemble several historical episodes where innovation exceeded regulation. Which parallel is MOST structurally accurate *under a narrow definition of asymmetric information amplification*?",
+        "type": "MCQ",
+        "options": {
+            "a": "The 1907 Bankers’ Panic, where signaling failures triggered liquidity collapse",
+            "b": "Telegraph-induced speculative booms that reshaped commodity timing",
+            "c": "The South Sea Bubble, where informational opacity magnified irrational investment",
+            "d": "1970s stagflation, where policy lag amplified technological and economic shocks"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 82,
+        "question": "Concerns about over-reliance on AI parallel early autopilot fears, though some argue digital systems were less psychologically intrusive.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 83,
+        "question": "Which analog BEST captures the ethical dilemma of AI scraping public data without consent, assuming the comparison focuses on *extractive asymmetry rather than simple access violation*?",
+        "type": "MCQ",
+        "options": {
+            "a": "Colonial appropriation of indigenous mapping data",
+            "b": "Roman census expansions capturing citizen details",
+            "c": "Monastic reproduction of texts without credit",
+            "d": "Renaissance scholars collecting folk knowledge for publication"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 84,
+        "question": "The AI capability race resembles earlier geopolitical competitions where speed overtook caution, even though motivations differ.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 85,
+        "question": "Fears that AI-generated propaganda can reshape public perception echo many information revolutions. Which analogy is MOST precise in terms of *low-cost, scalable ideological replication*?",
+        "type": "MCQ",
+        "options": {
+            "a": "Cold War Voice of America psychological broadcasting",
+            "b": "Civil War telegraph rumor cascades altering battlefield expectations",
+            "c": "World War II strategic myth-making campaigns",
+            "d": "Renaissance partisan pamphlet explosions reshaping civic narratives"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 86,
+        "question": "Both AI legal tools and telegraph intermediaries historically introduced subtle distortions that appeared authoritative.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 87,
+        "question": "AI’s tendency to encode biased structures resembles which historical mismeasurement most closely *in terms of systematized pseudoscientific justification*?",
+        "type": "MCQ",
+        "options": {
+            "a": "Metric system calibration failures in revolutionary France",
+            "b": "Regional weight-stone inconsistencies in medieval Europe",
+            "c": "Extraction quotas misaligned with colonial reporting incentives",
+            "d": "Phrenology’s cranial classification schemes dressed as objective science"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 88,
+        "question": "The concern that automation reduces human oversight is historically consistent with fears during the shift to maritime autopilot.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 89,
+        "question": "AI monopolization fears echo multiple historical consolidations. Which is MOST parallel when considering *corporate–state entanglement and infrastructural dominance*?",
+        "type": "MCQ",
+        "options": {
+            "a": "Railroad tycoons who controlled transportation chokepoints",
+            "b": "Telegraph network centralization under a few syndicates",
+            "c": "The Hanseatic League’s control over key trade flows",
+            "d": "The British East India Company functioning as a de facto sovereign"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 90,
+        "question": "AI-generated facts threatening historical accuracy resembles the political weaponization of school textbooks.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 91,
+        "question": "Which precedent MOST precisely mirrors inequality widened by emergent automation, emphasizing *nonlinear displacement*?",
+        "type": "MCQ",
+        "options": {
+            "a": "Industrial mechanization eliminating artisanal craft",
+            "b": "Steel plow adoption restructuring agrarian labor",
+            "c": "Railroad expansion entrenching colonial logistics",
+            "d": "Textile looms centralizing production capacity"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 92,
+        "question": "AI in judicial settings shares risk traits with early forensic technologies judged as infallible.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 93,
+        "question": "Which example BEST parallels secrecy in frontier AI labs, assuming secrecy pertains to *strategic capability concentration* rather than mere privacy?",
+        "type": "MCQ",
+        "options": {
+            "a": "The Manhattan Project restricting nuclear research",
+            "b": "Alchemists guarding transmutation processes",
+            "c": "Cold War cryptographic black-budget labs",
+            "d": "Royal astronomers shielding celestial predictions"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 94,
+        "question": "Efforts to align AI with human values echo past attempts to codify universal moral norms.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 95,
+        "question": "Which analogy BEST captures the risk of AI spreading convincing misinformation, constrained by the idea of *institutionally validated falsity*?",
+        "type": "MCQ",
+        "options": {
+            "a": "The forged Donation of Constantine shaping medieval authority",
+            "b": "Rumors during Roman grain crises destabilizing trust",
+            "c": "False navigational charts influencing trade routes",
+            "d": "Victorian séances exploiting telegraph mystique"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 96,
+        "question": "AI-driven infrastructure automation parallels earlier concerns over SCADA systems and physical control loops.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 97,
+        "question": "Which analogy MOST effectively matches the speed and emotional bypassing of AI-driven political messaging?",
+        "type": "MCQ",
+        "options": {
+            "a": "Woodcut caricatures influencing Renaissance elites",
+            "b": "Radio-enabled mass mobilization in the 1930s",
+            "c": "Telegraph rumor networks during war",
+            "d": "Traveling preachers delivering royal edicts"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 98,
+        "question": "AI escaping intended constraints parallels concerns from early containment breaches in biological labs.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 99,
+        "question": "Which historic transformation BEST parallels AI-optimized supply chains creating fragile global dependencies?",
+        "type": "MCQ",
+        "options": {
+            "a": "Container shipping reshaping intermodal transport",
+            "b": "Railroad standardization creating logistical lock-in",
+            "c": "Telegraph-synchronized exchanges accelerating commodity cycles",
+            "d": "Steamship monopolies dictating trade flows"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 100,
+        "question": "Fears about AI selecting leaders resemble past reliance on pseudoscience like phrenology to assess competence.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 101,
+        "question": "Which information monopoly MOST closely resembles frontier AI power concentration, considering *surveillance-to-governance pipelines*?",
+        "type": "MCQ",
+        "options": {
+            "a": "Roman grain records",
+            "b": "The papacy’s monopoly on literacy",
+            "c": "The KGB’s state intelligence monopoly",
+            "d": "Colonial newspaper regulation"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 102,
+        "question": "AI overwriting cultural memory echoes colonial suppression of indigenous historical narratives.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 103,
+        "question": "Which analogy BEST fits the risk that AI eliminates entire professions via *nonlinear multiplicative displacement*?",
+        "type": "MCQ",
+        "options": {
+            "a": "Scribes vanishing after the printing press",
+            "b": "Cavalry rendered obsolete by mechanized warfare",
+            "c": "Factories reducing artisan textile work",
+            "d": "Electricity displacing lamplighters"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 104,
+        "question": "AI worsening inequality parallels how the Green Revolution unevenly advantaged capital-rich regions.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 105,
+        "question": "Which ideology BEST mirrors AI embedding hidden biases, if we focus on *scientific legitimacy used to mask structural prejudice*?",
+        "type": "MCQ",
+        "options": {
+            "a": "Standardized test bias",
+            "b": "Victorian facial ratio criminology",
+            "c": "Colonial census identity distortions",
+            "d": "Phrenological crime prediction models"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 106,
+        "question": "Early nuclear command systems requiring computational precision foreshadow modern AI automation concerns.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 107,
+        "question": "Which monopoly BEST resembles AI capability restriction based on legal export controls and knowledge bottlenecks?",
+        "type": "MCQ",
+        "options": {
+            "a": "British secrecy around industrial machinery",
+            "b": "Roman road engineering knowledge",
+            "c": "Hanseatic grain transport",
+            "d": "Ottoman silk-route choke-points"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 108,
+        "question": "AI hallucination risk parallels early navigational charts that mixed fact and legend.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 109,
+        "question": "Which analogy BEST matches AI systems drifting from intended behavior due to *subsurface classification instability*?",
+        "type": "MCQ",
+        "options": {
+            "a": "Mechanical loom tension drift",
+            "b": "Astronomical rounding drift",
+            "c": "Cold War missile-warning misclassifications",
+            "d": "Medieval manuscript transcription drift"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 110,
+        "question": "AI becoming a single point of failure echoes telegraph centralization vulnerabilities.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 111,
+        "question": "Which historical gatekeeper MOST resembles AI algorithms filtering information based on *invisible prioritization logic*?",
+        "type": "MCQ",
+        "options": {
+            "a": "Renaissance bibliographers determining canonical works",
+            "b": "Monastic scriptoria copying selective manuscripts",
+            "c": "Heraldic offices validating noble descent",
+            "d": "Colonial stamp legislation steering publication flows"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 112,
+        "question": "The idea that AI-generated visuals override reality echoes controversies over early photography replacing eyewitness experience.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 113,
+        "question": "Which phenomenon MOST closely parallels AI producing fluent responses without true understanding?",
+        "type": "MCQ",
+        "options": {
+            "a": "Mechanical Turk exhibitions",
+            "b": "Renaissance automata mimicking life",
+            "c": "Victorian séance table-rapping illusions",
+            "d": "Telephone operators mimicking regional accents"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 114,
+        "question": "AI hallucinations resemble wartime telegraph errors propagating unverified messages.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 115,
+        "question": "Which historical event is MOST similar to AI-generated literature in terms of *volume-driven narrative dilution*?",
+        "type": "MCQ",
+        "options": {
+            "a": "Early modern chapbook floods",
+            "b": "Penny dreadful proliferation",
+            "c": "Cheap newspaper surges",
+            "d": "Typewriter-driven bureaucracy expansion"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 116,
+        "question": "Fears that AI may replace deliberation echo radio-era concerns about mass political synchronization.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 117,
+        "question": "Which escalation dynamic MOST accurately parallels frontier AI development, under criteria of *capability pressure + signaling risk*?",
+        "type": "MCQ",
+        "options": {
+            "a": "Dreadnought naval acceleration",
+            "b": "Mercantilist bullion stockpiling",
+            "c": "Gunpowder proliferation across kingdoms",
+            "d": "Renaissance architectural competitions"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 118,
+        "question": "The hidden labor required for AI resembles outsourced human labor behind ‘automated’ supply chains.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 119,
+        "question": "Which analogy BEST represents AI-generated code introducing subtle vulnerabilities hard for humans to spot, under a criterion of *deep cryptographic invisibility*?",
+        "type": "MCQ",
+        "options": {
+            "a": "Early buffer overflow exploits",
+            "b": "Mechanical voting irregularities",
+            "c": "Hidden backdoors in WWII cipher devices",
+            "d": "Vacuum tube failures in early computers"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 120,
+        "question": "AI generating emotionally persuasive falsehoods parallels Cold War propaganda blending truth and constructed narrative.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 121,
+        "question": "Modern arguments that AI could destabilize democratic institutions resemble several earlier disruptions. Which historical moment is MOST analogous if the emphasis is on the sudden centralization of informational power rather than ideological content?",
+        "type": "MCQ",
+        "options": {
+            "a": "The rise of commercial radio reshaping political persuasion",
+            "b": "The spread of vernacular Bible translations undermining elite gatekeeping",
+            "c": "Telegraph monopolies redefining government communication channels",
+            "d": "The East India Company’s print control in colonial Bengal"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 122,
+        "question": "Concerns that AI automates moral reasoning parallel anxieties about early statistical policing models replacing intuition.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 123,
+        "question": "Fears that AI-generated media will drown out authentic cultural expression mirror several past shifts. Which is MOST accurate if the focus is on homogenization via centralized curriculum rather than economic efficiency?",
+        "type": "MCQ",
+        "options": {
+            "a": "Industrial-era novel printing lowering entry barriers",
+            "b": "Mass-produced religious pamphlets crowding out local traditions",
+            "c": "Standardized schooling erasing regional languages and practices",
+            "d": "Hollywood cultural dominance shaping global storytelling norms"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 124,
+        "question": "Claims that AI creates irreversible dependence resemble critiques of early agricultural mechanization reducing local resilience.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 125,
+        "question": "AI companies hoarding compute and models as strategic leverage resembles many secrecy regimes. Which analogy is MOST precise when focusing on legal enforcement of technology export controls?",
+        "type": "MCQ",
+        "options": {
+            "a": "Venetian glassmakers guarding furnace designs",
+            "b": "Ottoman limitations on firearm imports",
+            "c": "British bans on exporting textile machinery",
+            "d": "Tokugawa Japan restricting foreign knowledge circulation"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 126,
+        "question": "AI tools reinforcing implicit biases resembles how nationalist textbooks once standardized selective historical narratives.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 127,
+        "question": "The competitive race between AI labs resembles various arms races. Which example is MOST structurally similar when considering capability signaling and speed-induced instability?",
+        "type": "MCQ",
+        "options": {
+            "a": "Cold War missile-gap escalation",
+            "b": "The dreadnought naval arms race",
+            "c": "Peloponnesian naval fleet competitions",
+            "d": "The emergence of chemical weapons in WWI"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 128,
+        "question": "AI fabricating false evidence unintentionally mirrors the early misuse of forensic photography as unquestioned proof.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 129,
+        "question": "AI-generated research papers diluting scientific consensus resemble various knowledge crises. Which analogy is MOST applicable if the emphasis is on unreviewed mass publication?",
+        "type": "MCQ",
+        "options": {
+            "a": "Early replication problems in psychology",
+            "b": "Persistence of the Ptolemaic model due to academic inertia",
+            "c": "18th-century amateur naturalists overwhelming expert taxonomies",
+            "d": "Proliferation of unregulated medical pamphlets"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 130,
+        "question": "AI-generated persuasive media undermining shared reality parallels mid-century fears about televised political manipulation.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 131,
+        "question": "AI platforms unintentionally suppressing minority voices resembles several moments of linguistic or cultural erasure. Which is MOST accurate when considering top-down broadcast standardization?",
+        "type": "MCQ",
+        "options": {
+            "a": "Minority dialects disappearing with national radio standards",
+            "b": "Church censorship of unorthodox medieval texts",
+            "c": "Mission schools reducing indigenous linguistic diversity",
+            "d": "National newspapers overtaking local presses"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 132,
+        "question": "AI's vulnerability to subtle prompt manipulation resembles early encryption machines failing due to operator-induced pattern biases.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 133,
+        "question": "AI alignment approaches developing unexpected failure modes mirrors various feedback-driven instabilities. Which is MOST structurally comparable in terms of runaway oscillation?",
+        "type": "MCQ",
+        "options": {
+            "a": "Nuclear failsafe misfires during stress tests",
+            "b": "Steam-engine governors oscillating under high load",
+            "c": "Railway brake failures in cold conditions",
+            "d": "Unstable radio amplification loops"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 134,
+        "question": "AI-generated data becoming ‘the authoritative source’ mirrors concerns about centralized encyclopedias shaping assumed truths.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 135,
+        "question": "AI-assisted warfare escalating too quickly for human intervention resembles several historical crises. Which is MOST comparable when emphasizing automation-induced misclassification risk?",
+        "type": "MCQ",
+        "options": {
+            "a": "Telegraph-enabled rapid mobilization in WWI",
+            "b": "Blitzkrieg's speed compressing decision windows",
+            "c": "The Cuban Missile Crisis' real-time brinkmanship",
+            "d": "Automated early-warning radar misidentifications"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 136,
+        "question": "AI optimizing human work metrics to the point of distortion recalls early concerns around Taylorist scientific management.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 137,
+        "question": "AI replacing tacit expertise resembles many losses of embodied knowledge. Which is MOST analogous given the combination of secrecy + dispossession?",
+        "type": "MCQ",
+        "options": {
+            "a": "Guild secrets dissolving during mechanization",
+            "b": "Gunpowder displacing military horsemanship",
+            "c": "Colonial suppression of Polynesian navigation expertise",
+            "d": "Printing eclipsing manuscript illumination arts"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 138,
+        "question": "AI hallucinations reflect the unverified propagation of telegraph errors during wartime communications.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 139,
+        "question": "AI models treated as objective truth despite structural biases resemble numerous past scientific tools misused as neutral. Which example MOST aligns with this logic?",
+        "type": "MCQ",
+        "options": {
+            "a": "Anthropometric policing in the 19th century",
+            "b": "Pythagorean numerology elevating abstraction above reality",
+            "c": "Standardized tests used as universal aptitude indicators",
+            "d": "Colonial census categories shaping identities as 'real'"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 140,
+        "question": "AI’s reliance on massive datasets mirrors early population statistics requiring large but flawed samples.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 141,
+        "question": "AI-generated policy recommendations overriding public sentiment resembles technocratic eras. Which example BEST captures reliance on system-level modeling over human input?",
+        "type": "MCQ",
+        "options": {
+            "a": "Progressive urban planning boards",
+            "b": "Cold War systems analysis shaping defense doctrine",
+            "c": "Sanitary commissions dictating urban reforms",
+            "d": "European monetary technocracy in the 1990s"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 142,
+        "question": "AI narrowing interpretive diversity resembles how widespread literacy diminished oral tradition variability.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 143,
+        "question": "AI-generated policy simulations hiding real human consequences resemble past modeling overreach. Which analogy is MOST specific to abstraction overshadowing humanity?",
+        "type": "MCQ",
+        "options": {
+            "a": "Cold War game theory overshadowing diplomacy",
+            "b": "Actuarial tables guiding early social insurance",
+            "c": "IMF economic models shaping national policies",
+            "d": "Traffic simulation shaping urban road networks"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 144,
+        "question": "AI amplifying extreme narratives resembles early radio boosting fringe voices to national prominence.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 145,
+        "question": "AI reducing human skill over time resembles numerous technological deskilling events. Which is MOST comparable when considering cognitive outsourcing?",
+        "type": "MCQ",
+        "options": {
+            "a": "Navigators losing map skills after GPS",
+            "b": "Mechanization replacing textile artisans",
+            "c": "Blacksmiths disappearing after mass manufacturing",
+            "d": "Manual map-reading replaced by automated routing"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 146,
+        "question": "AI’s optimization fragility resembles the market volatility introduced by early computerized trading.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 147,
+        "question": "AI homogenizing global culture resembles many historical unifications. Which analogy is MOST apt when considering systemic cultural replacement rather than simple influence?",
+        "type": "MCQ",
+        "options": {
+            "a": "Hollywood globalizing cinematic norms",
+            "b": "Colonial textbook standardization",
+            "c": "Romanization erasing regional traditions",
+            "d": "Imperial religious uniformity campaigns"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 148,
+        "question": "Unpredictable shifts in AI scaling resemble emergent behaviors observed in early networked computer clusters.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 149,
+        "question": "AI appearing to possess expertise without grounding resembles multiple shallow-knowledge phenomena. Which is MOST analogous?",
+        "type": "MCQ",
+        "options": {
+            "a": "Napoleonic codes overshadowing local customs",
+            "b": "Standardized tests replacing teacher assessments",
+            "c": "Mechanical Turk illusions of intelligence",
+            "d": "Clerks replacing skilled bookkeepers"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 150,
+        "question": "AI-driven polarization mirrors early fears that cheap mass printing would fracture religious unity.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 151,
+        "question": "Predictive policing trained on biased AI outputs echoes previous moments when analytic tools reproduced inequality. Which is MOST similar if the emphasis is on pseudo-scientific legitimacy?",
+        "type": "MCQ",
+        "options": {
+            "a": "Colonial census categories forming rigid identities",
+            "b": "Victorian crime maps projecting stereotypes",
+            "c": "COINTELPRO heuristics targeting dissidents",
+            "d": "Race-science criminology validating discrimination"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 152,
+        "question": "Concerns about AI agents acting without supervision resemble runaway automated trading systems in financial markets.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 153,
+        "question": "AI being covertly modified by insiders resembles historical manipulation of secret systems. Which analogy is MOST technically accurate regarding internal pipeline alterations?",
+        "type": "MCQ",
+        "options": {
+            "a": "Cryptographers tweaking cipher machines for advantage",
+            "b": "Court astrologers adjusting predictions to suit rulers",
+            "c": "Cold War analysts altering classified data streams",
+            "d": "Monastic scribes inserting doctrinal edits"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 154,
+        "question": "AI-generated legal drafts becoming authoritative without review echoes how boilerplate contracts quietly standardized legal norms.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 155,
+        "question": "AI assistants shaping human behavior aligns with several historical shifts. Which analogy is MOST aligned when focusing on attention-modulation rather than persuasion?",
+        "type": "MCQ",
+        "options": {
+            "a": "Radio-era psychological advertisements",
+            "b": "Cold War subliminal messaging fears",
+            "c": "Smartphone notification loops training user behavior",
+            "d": "Behaviorist educational reforms"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 156,
+        "question": "AI accelerating decision cycles beyond human comprehension mirrors early nuclear command workflow automation risks.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 157,
+        "question": "AI self-improvement loops creating untrackable model drift resemble various runaway self-modifying systems. Which analogy is MOST literal?",
+        "type": "MCQ",
+        "options": {
+            "a": "Astronomical tables accumulating recursive errors",
+            "b": "Autopilot systems adjusting parameters without notice",
+            "c": "Radio feedback cascades causing nonlinear distortions",
+            "d": "Self-modifying early computer viruses altering boot sectors"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 158,
+        "question": "AI producing realistic but deceptive simulations mirrors Cold War-era psychological warfare films blending documentary techniques with fiction.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 159,
+        "question": "AI-created institutions outliving human intent resembles many bureaucratic evolutions. Which example is MOST structurally analogous when considering legal personhood rather than custom?",
+        "type": "MCQ",
+        "options": {
+            "a": "Religious institutions surviving for centuries",
+            "b": "Imperial civil services persisting across regimes",
+            "c": "Corporations gaining perpetual legal personhood",
+            "d": "Medieval universities retaining obsolete curricula"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 160,
+        "question": "AI rewriting the boundaries of truth mirrors debates about whether photography offered objective reality or constructed perspective.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 161,
+        "question": "Modern anxieties that AI-generated ideologies may become self-propagating echo several past intellectual contagions. Which is MOST analogous if the comparison is restricted to self-reinforcing explanatory loops masquerading as objective science?",
+        "type": "MCQ",
+        "options": {
+            "a": "Darwinian social theory being treated as deterministic law",
+            "b": "Alchemy building elaborate internal consistency systems",
+            "c": "Phrenology reinforcing stereotypes through circular logic",
+            "d": "Astrological epistemologies deriving predictions from their own premises"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 162,
+        "question": "Fears that AI will create a recursive reality bubble resemble how early newspapers created completely different publics.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 163,
+        "question": "AI’s ability to generate parallel but inconsistent histories resembles multiple past interpretive crises. Which comparison is MOST precise when focusing on simultaneous contradictory narratives coexisting with institutional legitimacy?",
+        "type": "MCQ",
+        "options": {
+            "a": "Competing medieval chronicle traditions",
+            "b": "Cold War propaganda discrepancies between blocs",
+            "c": "Conflicting eyewitness accounts during early mass literacy",
+            "d": "Renaissance scholars debating contradictory classical manuscripts"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 164,
+        "question": "The idea that AI could develop implicit long-term goals without explicit direction parallels early fears about runaway market dynamics.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 165,
+        "question": "Emergent AI behavior that appears ‘intentional’ mirrors several historical cases of ascribing agency to systems. Which is MOST accurate if the emphasis is on the illusion of purpose arising from deterministic rules?",
+        "type": "MCQ",
+        "options": {
+            "a": "The mechanical loom appearing to choose patterns",
+            "b": "Adam Smith’s invisible hand seeming like a collective mind",
+            "c": "Weather systems interpreted as divine judgment",
+            "d": "Automata in royal courts imitating conscious decision-making"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 166,
+        "question": "AI hallucinations resembling confident nonsense echo the tone of 19th-century pseudoscience which argued from certainty rather than evidence.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 167,
+        "question": "Which scenario MOST closely mirrors the risk that AI-generated legal interpretations could form a shadow legal system that looks authoritative but lacks grounding?",
+        "type": "MCQ",
+        "options": {
+            "a": "Medieval glossators producing contradictory legal commentaries",
+            "b": "Colonial administrators applying improvised customary rules",
+            "c": "Early corporate charters treated as quasi-constitutional documents",
+            "d": "Canon law evolving through layered, incompatible interpretations"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 168,
+        "question": "AI compressing complex moral dilemmas into simplistic outputs mirrors critiques of early rationalist moral systems.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 169,
+        "question": "Which phenomenon BEST parallels AI deriving ‘insights’ from spurious correlations, assuming emphasis on mathematical formality disguising conceptual emptiness?",
+        "type": "MCQ",
+        "options": {
+            "a": "19th-century craniometry producing elegant but meaningless ratios",
+            "b": "Medieval numerology assigning cosmic meaning to integers",
+            "c": "Physiognomy using facial angles to infer moral character",
+            "d": "Colonial statistical reports extrapolating moral attributes from census data"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 170,
+        "question": "The belief that AI may become an epistemic bottleneck resembles early concerns that encyclopedias could homogenize global knowledge.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 171,
+        "question": "Which historical analogy MOST closely fits the fear that AI-generated models become reality-defining even when built on faulty assumptions, if the focus is on institutional acceptance overriding empirical evidence?",
+        "type": "MCQ",
+        "options": {
+            "a": "The geocentric model’s survival through scholastic endorsement",
+            "b": "Victorian racial hierarchies embedded in bureaucratic practice",
+            "c": "Mercantilist economics shaping policy despite contradictions",
+            "d": "Malthusian predictions influencing social reform movements"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 172,
+        "question": "AI assistance in warfare recalling autonomous decision cascades parallels mid-Cold War computational command anxieties.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 173,
+        "question": "AI systems interpreting ambiguous signals resemble earlier technologies that transformed uncertainty into misleading certainty. Which is MOST structurally similar?",
+        "type": "MCQ",
+        "options": {
+            "a": "Early radar mistaking flock movements for aerial threats",
+            "b": "Telegraph errors read as intentional sabotage",
+            "c": "Balloon observers overinterpreting smoke patterns",
+            "d": "Weather charts predicting storms where none formed"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 174,
+        "question": "Claims that AI produces ‘value-neutral’ decisions resemble the false neutrality attributed to early census categories.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 175,
+        "question": "Which dynamic BEST parallels AI outputs gaining unearned epistemic authority due to their confident tone, under the criterion of rhetoric overriding methodology?",
+        "type": "MCQ",
+        "options": {
+            "a": "Oracular pronouncements in ancient courts",
+            "b": "Renaissance astrologers generating quantified horoscopes",
+            "c": "Victorian spiritualists producing felt ‘scientific’ séances",
+            "d": "Early academic positivists enforcing methodological certainty"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 176,
+        "question": "AI-generated strategic recommendations echo earlier computer-driven forecasting tools that were treated as infallible despite glaring limitations.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 177,
+        "question": "Which historical episode MOST resembles AI shaping societal narratives through subtle repeated framing, if the emphasis is on long-duration imperceptible influence?",
+        "type": "MCQ",
+        "options": {
+            "a": "The slow cultural drift caused by standardized prayer books",
+            "b": "Imperial school curricula gradually redefining social categories",
+            "c": "Victorian etiquette manuals shaping class identity",
+            "d": "Cold War broadcasting embedding ideological assumptions"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 178,
+        "question": "The notion that AI can create internally consistent but externally meaningless worldviews resembles self-referential philosophical systems.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 179,
+        "question": "Which precedent MOST closely matches AI creating hallucinated 'experts' with fabricated credentials, assuming focus on authority constructed by stylistic performance rather than actual knowledge?",
+        "type": "MCQ",
+        "options": {
+            "a": "Rogue Renaissance scholars inventing fictitious classical authorities",
+            "b": "Victorian occultists citing nonexistent manuscripts",
+            "c": "18th-century travel writers fabricating entire cultures",
+            "d": "Court historians attributing myths to fabricated eyewitnesses"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 180,
+        "question": "AI capable of autocorrecting its own falsehoods resembles the self-patching nature of ideologies that reinterpret contradictions as validation.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 181,
+        "question": "Which scenario MOST closely parallels AI generating 'objective' predictions based on deeply biased inputs, if the comparison is limited to systems that naturalize their own blind spots?",
+        "type": "MCQ",
+        "options": {
+            "a": "Colonial ethnographers deriving social hierarchies from biased observations",
+            "b": "Physiognomists inferring criminality from facial structures",
+            "c": "Scholastics deriving natural laws from theological axioms",
+            "d": "Racial cartography imposing pseudo-geographic identities"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 182,
+        "question": "AI distorting historical data through interpolation mirrors medieval copyists standardizing manuscripts unintentionally.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 183,
+        "question": "Which dynamic MOST resembles AI blending truth and fabrication into narratives that appear internally coherent but externally unverifiable?",
+        "type": "MCQ",
+        "options": {
+            "a": "Herodotean ethnographies mixing fact and myth",
+            "b": "Shakespearean histories based on distorted chronicles",
+            "c": "Monastic miracle accounts integrating political messages",
+            "d": "Explorers’ journals conflating genuine sightings with folklore"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 184,
+        "question": "AI that models human emotions mathematically echoes early behaviorists’ attempts to quantify subjective experiences.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 185,
+        "question": "Which analogy MOST closely fits AI producing hyper-detailed but entirely fictional explanations for complex phenomena, focusing on detail density as a substitute for accuracy?",
+        "type": "MCQ",
+        "options": {
+            "a": "Victorian naturalists generating elaborate but false species descriptions",
+            "b": "Medieval cosmologists adding epicycles to preserve Ptolemaic models",
+            "c": "Physiological treatises assigning fictional organ functions",
+            "d": "Ancient geographers inventing cities to fill map space"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 186,
+        "question": "AI that appears to understand topics it has only approximated resembles early machine translation systems confidently producing nonsense.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 187,
+        "question": "Which historical phenomenon MOST closely resembles AI creating illusions of consensus through repetition rather than argument structure?",
+        "type": "MCQ",
+        "options": {
+            "a": "Propaganda posters saturating public space",
+            "b": "Prayer-book standardization creating shared assumptions",
+            "c": "Medieval sermon cycles establishing normative beliefs",
+            "d": "Cold War radio broadcasts creating echo-chamber narratives"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 188,
+        "question": "AI embedding invisible assumptions into its answers resembles earlier systems that encoded ideology into supposedly neutral frameworks.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 189,
+        "question": "Which dynamic MOST resembles AI producing strategically ambiguous answers that can be interpreted in multiple contradictory ways?",
+        "type": "MCQ",
+        "options": {
+            "a": "Oracle of Delphi pronouncements",
+            "b": "Legal codes written to satisfy multiple factions",
+            "c": "Diplomatic treaties containing deliberate dual meanings",
+            "d": "Scholastic disputes using circular logic"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 190,
+        "question": "AI systems shifting meaning subtly across iterations resemble the evolving interpretations of canonical texts across centuries.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 191,
+        "question": "Which historical case BEST parallels AI constructing arguments that imply intentionality in purely statistical output?",
+        "type": "MCQ",
+        "options": {
+            "a": "Medieval theologians inferring divine intention from natural events",
+            "b": "Enlightenment-era attempts to find hidden moral laws in nature",
+            "c": "Victorian spiritualists interpreting random knocks as messages",
+            "d": "Physicists attributing agency to abstract mathematical symmetries"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 192,
+        "question": "AI patterns reinforcing themselves over multiple outputs resemble feedback loops in early analog computation.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 193,
+        "question": "Which analogy MOST captures AI blending multiple sources into a hybrid narrative that appears coherent only due to its rhetorical fluency?",
+        "type": "MCQ",
+        "options": {
+            "a": "Humanist scholars merging contradictory classical references",
+            "b": "Early encyclopedias stitching together incompatible theories",
+            "c": "Syncretic religions merging disparate cosmologies",
+            "d": "Travelogues combining mythic and real geography"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 194,
+        "question": "AI explanations that mask uncertainty under confident language resemble early scientific treatises overstating precision.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 195,
+        "question": "Which scenario MOST parallels AI producing fabricated references that ‘sound’ legitimate but have no real-world grounding?",
+        "type": "MCQ",
+        "options": {
+            "a": "19th-century historians citing forged medieval charters",
+            "b": "Explorers inventing civilizations for credibility",
+            "c": "Occult societies attributing texts to imaginary sages",
+            "d": "Early bibliographers listing nonexistent volumes"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 196,
+        "question": "AI inferring personality traits from linguistic patterns mirrors earlier pseudo-sciences treating behavior as a measurable essence.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 197,
+        "question": "Which phenomenon MOST resembles AI producing smooth but circular reasoning chains that rely on themselves for justification?",
+        "type": "MCQ",
+        "options": {
+            "a": "Scholastic disputations using proof from authority",
+            "b": "Astrological systems inferring planetary influence from prior claims",
+            "c": "Dialectical materialist arguments looping through their axioms",
+            "d": "Gnostic cosmologies recursively generating emanations"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 198,
+        "question": "AI blending real and fabricated data to produce plausible timelines resembles historical chronologists harmonizing inconsistent sources.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 199,
+        "question": "Which precedent MOST closely parallels AI generating high-confidence but semantically incoherent arguments that appear rigorous due to structure?",
+        "type": "MCQ",
+        "options": {
+            "a": "19th-century metaphysical treatises blending logic and mysticism",
+            "b": "Formalized scholastic debates with no empirical grounding",
+            "c": "Symbolist literary criticism constructing arbitrary systems",
+            "d": "Neo-Platonic diagrams mapping imaginary metaphysics"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 200,
+        "question": "AI’s tendency to restructure user intent through subtle reinterpretation resembles early translation scholars imposing their own frameworks onto texts.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 201,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about AI ethics often echo earlier struggles, such as attempts to regulate inventions that never actually existed in the 18th century.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 202,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about democracy often echo earlier struggles, such as mythical ‘proto-democracies’ that historians still argue may have never functioned.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 203,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about climate policy often echo earlier struggles, such as medieval responses to cooling periods that may not have been global at all.",
+        "type": "MCQ",
+        "options": {
+            "a": "They mirror the debates exactly, despite records being contradictory",
+            "b": "They loosely resemble them, although historians disagree if those even happened",
+            "c": "They contradict them entirely, which somehow still makes them similar",
+            "d": "All of the above and none of the above"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 204,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about AI regulation echo earlier struggles, such as debates on controlling printing presses that supposedly threatened 'memory erosion'.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 205,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about misinformation echo earlier struggles, such as Renaissance panic about maps that depicted continents inconsistently.",
+        "type": "MCQ",
+        "options": {
+            "a": "This comparison is accurate",
+            "b": "This comparison is inaccurate",
+            "c": "It is both accurate and inaccurate simultaneously",
+            "d": "The comparison cannot be evaluated due to missing evidence"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 206,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about data surveillance often echo earlier struggles, such as disputes over church record-keeping that may or may not have been about privacy.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 207,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about climate engineering echo earlier struggles, such as attempts to change weather using bells, cannons, or rituals that may have been symbolic.",
+        "type": "MCQ",
+        "options": {
+            "a": "They are directly related",
+            "b": "They are vaguely related",
+            "c": "They are unrelated but somehow still parallels",
+            "d": "They form paradoxical parallels which can’t be resolved"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 208,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about digital democracy echo earlier struggles, such as Athenian voting practices that excluded most people yet are still considered democratic.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 209,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about climate migration echo earlier struggles, such as population shifts in the Bronze Age that may have had nothing to do with climate at all.",
+        "type": "MCQ",
+        "options": {
+            "a": "Climate was the cause",
+            "b": "Climate was not the cause",
+            "c": "Climate was 'sort of' the cause without evidence",
+            "d": "All options contradict each other but could be correct"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 210,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about online censorship echo earlier struggles, such as medieval script censorship that might have been political, religious, or completely accidental.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 211,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about public trust in science resemble earlier disputes over astrology vs astronomy, where both sides sometimes used identical arguments.",
+        "type": "MCQ",
+        "options": {
+            "a": "The resemblance is undeniable",
+            "b": "The resemblance is imaginary",
+            "c": "The resemblance is both undeniable and imaginary",
+            "d": "The resemblance is undefined"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 212,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about political polarization echo earlier struggles, such as factionalism in ancient republics that might not have been politically motivated.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 213,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about AI replacing human labor echo earlier struggles, such as fears of automatons that may have been fictional exaggerations.",
+        "type": "MCQ",
+        "options": {
+            "a": "They reflect actual fears",
+            "b": "They reflect fictional fears",
+            "c": "They reflect fears that were fictional but treated as real",
+            "d": "Impossible to distinguish"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 214,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about truth in journalism echo earlier struggles, such as 17th-century pamphlet wars where everyone accused everyone else of lying.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 215,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about global inequality resemble earlier struggles, such as colonial taxation debates whose records conflict with each other.",
+        "type": "MCQ",
+        "options": {
+            "a": "The resemblance is strong",
+            "b": "The resemblance is weak",
+            "c": "The resemblance is contradictory",
+            "d": "All are valid depending on which historian you believe"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 216,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about social media manipulation echo earlier struggles, such as crowd manipulation techniques that may never have been formally documented.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 217,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about resource scarcity echo earlier struggles, such as Bronze Age collapses that may or may not have been caused by resource shortages.",
+        "type": "MCQ",
+        "options": {
+            "a": "Resource shortages were the cause",
+            "b": "They were not the cause",
+            "c": "The cause cannot be determined but is still comparable",
+            "d": "The comparison is valid even if untrue"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 218,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about energy transitions echo earlier struggles, such as shifts from wood to coal, which some historians argue never constituted a true transition.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 219,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about bioethics echo earlier struggles, such as disputes over alchemical experiments that may have been symbolic rather than scientific.",
+        "type": "MCQ",
+        "options": {
+            "a": "The analogy is appropriate",
+            "b": "The analogy is inappropriate",
+            "c": "The analogy is paradoxical",
+            "d": "The analogy is indeterminate"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 220,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about technological acceleration echo earlier fears about trains moving 'too fast for the human body', which may have been propaganda.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 221,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about digital identity echo earlier struggles, such as disputes over naming conventions that varied wildly across regions and eras.",
+        "type": "MCQ",
+        "options": {
+            "a": "They are definitely related",
+            "b": "They are unrelated but still comparable",
+            "c": "They are neither related nor unrelated",
+            "d": "All interpretations are simultaneously valid"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 222,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about online anonymity echo earlier struggles, such as secret societies whose anonymity may have been overstated.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 223,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about automation-driven unemployment echo earlier struggles, such as disputes about mechanized looms whose actual impact remains disputed.",
+        "type": "MCQ",
+        "options": {
+            "a": "Looms caused unemployment",
+            "b": "Looms prevented unemployment",
+            "c": "Both are true depending on the source",
+            "d": "None of the above, yet somehow all relevant"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 224,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about digital misinformation echo earlier struggles, such as conflicting chronicles whose authors may have fabricated entire events.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 225,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about global governance echo earlier struggles, such as treaty negotiations that historians argue may never have been enforced.",
+        "type": "MCQ",
+        "options": {
+            "a": "The parallels are strong",
+            "b": "The parallels are weak",
+            "c": "The parallels are both strong and weak",
+            "d": "Parallels cannot meaningfully be discussed"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 226,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about scientific authority echo earlier struggles, such as Enlightenment disputes over who qualified as a 'natural philosopher'.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 227,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about virtual reality echo earlier struggles, such as theatrical illusions in antiquity whose psychological impact is still debated.",
+        "type": "MCQ",
+        "options": {
+            "a": "They are absolutely connected",
+            "b": "They are vaguely connected",
+            "c": "They are connected only if one assumes they are",
+            "d": "They are not connected but still comparable"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 228,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about historical memory echo earlier struggles, such as conflicting oral traditions that contradict physical evidence.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 229,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about energy justice echo earlier struggles, such as disputes over forest access rights in medieval Europe that were inconsistently enforced.",
+        "type": "MCQ",
+        "options": {
+            "a": "The disputes form a clear precedent",
+            "b": "The disputes form no precedent",
+            "c": "The disputes form contradictory precedents",
+            "d": "The concept of precedent is meaningless here"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 230,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about algorithmic fairness echo earlier struggles, such as legal codes whose enforcement depended on arbitrary interpretations.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 231,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about AI-driven art echo earlier struggles, such as Renaissance disputes about whether creativity was divine, human, or neither.",
+        "type": "MCQ",
+        "options": {
+            "a": "Creativity was divine",
+            "b": "Creativity was human",
+            "c": "Creativity was neither",
+            "d": "All views were held at once"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 232,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about online radicalization echo earlier struggles, such as ideological pamphlets whose influence historians still dispute.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 233,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about political misinformation echo earlier struggles, such as dynastic propaganda that was simultaneously believed and doubted.",
+        "type": "MCQ",
+        "options": {
+            "a": "It was believed",
+            "b": "It was doubted",
+            "c": "It was both believed and doubted",
+            "d": "It was neither, depending on the region"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 234,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about technological monopolies echo earlier struggles, such as ambiguous charters granting exclusive privileges whose legitimacy is questioned.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 235,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about historical revisionism echo earlier struggles, such as chronicles that retroactively altered political narratives.",
+        "type": "MCQ",
+        "options": {
+            "a": "Revisionism is new",
+            "b": "Revisionism is ancient",
+            "c": "Revisionism is both new and ancient",
+            "d": "Revisionism is undefinable"
+        },
+        "answer": "c"
+    },
+    {
+        "question_id": 236,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about sustainability echo earlier struggles, such as land-use laws that were inconsistently enforced yet praised as effective.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 237,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about AI replacing teachers echo earlier struggles, such as fears that printed books would eliminate the need for scholars.",
+        "type": "MCQ",
+        "options": {
+            "a": "Both fears were rational",
+            "b": "Both fears were irrational",
+            "c": "One was rational and the other irrational",
+            "d": "Neither category applies meaningfully"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 238,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about quantum technology echo earlier struggles, such as disputes over invisible forces whose existence remains unclear.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 239,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about misinformation algorithms echo earlier struggles, such as scribes inserting biased commentary into historical accounts.",
+        "type": "MCQ",
+        "options": {
+            "a": "These are directly comparable",
+            "b": "These are indirectly comparable",
+            "c": "These are incomparable but relevant",
+            "d": "These comparisons cannot be meaningfully assessed"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 240,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about ethical AI governance echo earlier struggles, such as councils that set rules no one actually followed.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 241,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about AI consciousness often echo earlier struggles, such as philosophical disputes about whether mirrors contained trapped souls.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 242,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about climate treaties mirror earlier struggles, such as agreements between kingdoms that may never have actually been signed.",
+        "type": "MCQ",
+        "options": {
+            "a": "They mirror them clearly",
+            "b": "They do not mirror them at all",
+            "c": "They both mirror and contradict them",
+            "d": "The concept of mirroring is irrelevant here"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 243,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about identity verification online echo earlier controversies, such as disputes over signatures that varied depending on the scribe’s mood.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 244,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about nuclear risk echo earlier struggles, such as alchemists’ concerns about substances that might explode or might do nothing.",
+        "type": "MCQ",
+        "options": {
+            "a": "The parallels are exact",
+            "b": "The parallels are partial",
+            "c": "The parallels are illusory",
+            "d": "All three can be simultaneously defended"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 245,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about misinformation echo earlier struggles, such as royal proclamations that contradicted themselves within the same paragraph.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 246,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about digital ownership echo earlier disputes about who legally owned shadows cast on public walls.",
+        "type": "MCQ",
+        "options": {
+            "a": "Shadows were owned",
+            "b": "Shadows were unowned",
+            "c": "Shadows were conditionally owned",
+            "d": "No one agrees what shadows meant legally"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 247,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about free speech online echo earlier struggles, such as town criers who sometimes changed the message mid-shout.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 248,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about climate modeling mirror earlier struggles, such as attempts to forecast harvests by observing clouds shaped like animals.",
+        "type": "MCQ",
+        "options": {
+            "a": "Both methods were scientific",
+            "b": "Neither method was scientific",
+            "c": "One was scientific and the other was not",
+            "d": "Scientifically comparing them is impossible"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 249,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about algorithmic bias echo earlier disputes, such as judges who made decisions based on dreams believed to be prophetic.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 250,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about scientific censorship echo earlier struggles, such as scholars banned from discussing stars because they ‘invited confusion’.",
+        "type": "MCQ",
+        "options": {
+            "a": "Both were about confusion",
+            "b": "Both were about authority",
+            "c": "They were unrelated but still parallel",
+            "d": "They cannot be compared coherently"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 251,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about AI ethics resemble earlier disputes over whether mechanical clocks were ‘stealing time from God’.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 252,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about climate equity echo earlier struggles, such as arguments over who deserved rain during multi-year droughts.",
+        "type": "MCQ",
+        "options": {
+            "a": "Everyone deserved it equally",
+            "b": "Only certain groups deserved it",
+            "c": "No one could deserve rain",
+            "d": "Historical sources contradict every interpretation"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 253,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about election integrity echo earlier controversies about counting beans in jars for voting.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 254,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about the future of work resemble earlier panics about job loss when cranes replaced teams of oxen.",
+        "type": "MCQ",
+        "options": {
+            "a": "Those panics were justified",
+            "b": "Those panics were unjustified",
+            "c": "Those panics were both justified and unjustified",
+            "d": "The entire question cannot be answered logically"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 255,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about digital memory permanence echo earlier fears that writing would ‘weaken the mind’.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 256,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about net neutrality mirror earlier disputes about whether rivers belonged to the kingdom, the people, or the fish.",
+        "type": "MCQ",
+        "options": {
+            "a": "The kingdom",
+            "b": "The people",
+            "c": "The fish",
+            "d": "Historical records conflict irreconcilably"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 257,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about AI-generated misinformation echo earlier struggles, such as oracles delivering prophecies that could be interpreted in opposite ways.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 258,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about intellectual property echo earlier disputes about who owned melodies that traveled through oral tradition.",
+        "type": "MCQ",
+        "options": {
+            "a": "The singer owned them",
+            "b": "The community owned them",
+            "c": "No one owned them",
+            "d": "Ownership is undefined in this context"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 259,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about AI-assisted law enforcement echo earlier practices where guilt was determined by whether bread stuck to someone's tongue.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 260,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about political polarization echo earlier struggles, such as court factions who disagreed despite agreeing on the disagreements.",
+        "type": "MCQ",
+        "options": {
+            "a": "They disagreed",
+            "b": "They agreed",
+            "c": "They did both",
+            "d": "None of these descriptions capture the situation"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 261,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about public trust in science echo earlier disputes about whether comets were omens or weather phenomena.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 262,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about surveillance capitalism resemble earlier controversies about whether town watchmen watched for safety or gossip.",
+        "type": "MCQ",
+        "options": {
+            "a": "Safety",
+            "b": "Gossip",
+            "c": "Both",
+            "d": "Neither can be established historically"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 263,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about AI governance echo earlier councils that tried to regulate the moon’s influence on human behavior.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 264,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about intellectual bias echo earlier disputes where scholars claimed stars rotated in different directions depending on who observed them.",
+        "type": "MCQ",
+        "options": {
+            "a": "Stars rotated left",
+            "b": "Stars rotated right",
+            "c": "Stars rotated both ways",
+            "d": "Star rotation was never consistently described"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 265,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about digital censorship resemble earlier struggles, such as libraries locking books because they were ‘too interesting’.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 266,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about public health mandates mirror earlier disputes about whether plagues were caused by bad smells or bad thoughts.",
+        "type": "MCQ",
+        "options": {
+            "a": "Bad smells",
+            "b": "Bad thoughts",
+            "c": "Both",
+            "d": "Historical sources disagree fundamentally"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 267,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about machine learning fairness echo earlier disputes about whether dice rolls could be ‘biased by destiny’.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 268,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about carbon taxation resemble earlier arguments over who should pay for sunshine rights in crowded cities.",
+        "type": "MCQ",
+        "options": {
+            "a": "Landowners",
+            "b": "The public",
+            "c": "No one",
+            "d": "The concept of sunshine rights was inconsistent"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 269,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about AI misinformation echo earlier struggles with contradictory maps drawn by explorers who never visited the places they described.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 270,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about automation-induced inequality resemble earlier concerns that windmills would cause 'moral laziness'.",
+        "type": "MCQ",
+        "options": {
+            "a": "The concerns were accurate",
+            "b": "The concerns were not accurate",
+            "c": "The concerns were both accurate and inaccurate",
+            "d": "The accuracy of the concerns is fundamentally unknowable"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 271,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about global coordination mirror earlier attempts to synchronize calendars that resulted in more confusion than clarity.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 272,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about digital identity theft echo earlier fears that someone could steal your likeness by drawing you inaccurately.",
+        "type": "MCQ",
+        "options": {
+            "a": "These fears were justified",
+            "b": "These fears were unjustified",
+            "c": "These fears were both justified and unjustified",
+            "d": "The concept of likeness theft is not definable"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 273,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about data manipulation resemble earlier disputes about monks selectively omitting dates to alter chronology.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 274,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about global warming echo earlier arguments about whether volcanoes were angry gods or natural vents.",
+        "type": "MCQ",
+        "options": {
+            "a": "Angry gods",
+            "b": "Natural vents",
+            "c": "Both explanations were equally accepted",
+            "d": "Historical accounts contradict all explanations"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 275,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about AI accountability echo earlier attempts to blame mechanical failures on supernatural forces.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "b"
+    },
+    {
+        "question_id": 276,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about digital truth resemble earlier claims that mirrors created illusory versions of reality.",
+        "type": "MCQ",
+        "options": {
+            "a": "Mirrors showed truth",
+            "b": "Mirrors showed lies",
+            "c": "Mirrors showed both truth and lies",
+            "d": "Mirrors were philosophically undecidable"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 277,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about internet governance echo earlier struggles, such as arguments over who controlled the crossroads in medieval towns.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 278,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about scientific misinformation resemble earlier disputes about whether storms were caused by witches or atmospheric pressure.",
+        "type": "MCQ",
+        "options": {
+            "a": "Witches",
+            "b": "Atmospheric pressure",
+            "c": "Both",
+            "d": "Historical sources treat both as valid simultaneously"
+        },
+        "answer": "d"
+    },
+    {
+        "question_id": 279,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about AI-driven predictions echo earlier controversies about interpreting the flight of birds as forecasts.",
+        "type": "T/F",
+        "options": {
+            "a": "True",
+            "b": "False"
+        },
+        "answer": "a"
+    },
+    {
+        "question_id": 280,
+        "question": "Modern societies often revisit the past to understand current crises. Today’s debates about platform monopolies echo earlier struggles, such as rulers who claimed ownership of all air above their lands.",
+        "type": "MCQ",
+        "options": {
+            "a": "Rulers owned the air",
+            "b": "Rulers did not own the air",
+            "c": "Air ownership was conditional",
+            "d": "Air ownership cannot be interpreted coherently"
+        },
+        "answer": "d"
+    }
+]

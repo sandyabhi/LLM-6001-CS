@@ -1,0 +1,5502 @@
+[
+  {
+    "question_id": 1,
+    "question": "It is possible that Vadim Mass played Scythe.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 2,
+    "question": "It is possible that Marcel Cerdan played Ticket to Ride.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 3,
+    "question": "It is possible that Hans Jensen played Guitar Hero.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 4,
+    "question": "It is possible that Georges Le Bail played Portal.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 5,
+    "question": "It is possible that Teresa de Alonso played Fencing.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 6,
+    "question": "It is possible that György Káldy played Sumo Wrestling.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 7,
+    "question": "It is possible that Gianfranco Baldazzi played Dominoes.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 8,
+    "question": "It is possible that Jean Neuberth played Snooker.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 9,
+    "question": "It is possible that Clelia Vannucchi Pedani played Portal.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 10,
+    "question": "It is possible that Frederik s'Jacob played Counter-Strike.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 11,
+    "question": "It is possible that Henry Sampson played Bowling.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 12,
+    "question": "It is possible that Jocelyn Rickards played Dota.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 13,
+    "question": "It is possible that Pieter Groeneveldt played Archery.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 14,
+    "question": "It is possible that Henri Vidon played Mass Effect.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 15,
+    "question": "It is possible that Atanazy played Catan.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 16,
+    "question": "It is possible that Juan Martínez de Peralta played Gloomhaven.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 17,
+    "question": "It is possible that Stefania Ciesielska-Borkowska played Clue.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 18,
+    "question": "It is possible that José Victor Toledo played Badminton.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 19,
+    "question": "It is possible that Cesare Filippi played Pinball.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 20,
+    "question": "It is possible that Jerzy Syrokomla-Syrokomski played Archery.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 21,
+    "question": "It is possible that Louis de Guiscard-Magny played Red Dead Redemption.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 22,
+    "question": "It is possible that Ray Pierce played Mass Effect.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 23,
+    "question": "It is possible that Teresa Krassowska played The Game of Life.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 24,
+    "question": "It is possible that Aḥmad Albas played Chess Boxing.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 25,
+    "question": "It is possible that Alexandre Cullerre played Star Wars: X-Wing Miniatures.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 26,
+    "question": "It is possible that William Augustus Rixon played Tennis.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 27,
+    "question": "It is possible that Alfred Hudson Guernsey played Blood Rage.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 28,
+    "question": "It is possible that Edward Stephens played Cornhole.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 29,
+    "question": "It is possible that Lew Holder played Pandemic.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 30,
+    "question": "It is possible that Blanche Clough played Badminton.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 31,
+    "question": "It is possible that Jean, Antoine, Martin Rodière played Archery.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 32,
+    "question": "It is possible that Daniel James Mahony played Exploding Kittens.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 33,
+    "question": "It is possible that Georg Ebeling played The Sims.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 34,
+    "question": "It is possible that Czesław Stradowski played Go.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 35,
+    "question": "It is possible that Joe Godefrin played Duck Hunt.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 36,
+    "question": "It is possible that Walter T. Skallerup, Jr. played Elden Ring.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 37,
+    "question": "It is possible that Louis Noiret played Sonic the Hedgehog.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 38,
+    "question": "It is possible that Roderick Braithwaite played Ticket to Ride.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 39,
+    "question": "It is possible that Willem van den Berg played Minecraft.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 40,
+    "question": "It is possible that Norman DePoe played Karate.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 41,
+    "question": "It is possible that Hugh Gaisford played Guitar Hero.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 42,
+    "question": "It is possible that Georges Paul-Manceau played Fencing.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 43,
+    "question": "It is possible that Nicolás Fasolino played Pinball.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 44,
+    "question": "It is possible that Jack McAuliffe played Guitar Hero.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 45,
+    "question": "It is possible that Milan Kučera played Catan.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 46,
+    "question": "It is possible that William Webb played Valorant.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 47,
+    "question": "It is possible that Johannes Piger played Monopoly.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 48,
+    "question": "It is possible that Burton K. Farnsworth played Chess Boxing.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 49,
+    "question": "It is possible that Herbert Weidner played Roblox.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 50,
+    "question": "It is possible that Andrew Both de Bajna played Halo: Combat Evolved.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 51,
+    "question": "It is possible that John Osborne, 11th Duke of Leeds played Judo.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 52,
+    "question": "It is possible that Iwan Bloch played Dominoes.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 53,
+    "question": "It is possible that Bob Mainwaring played Descent: Journeys in the Dark.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 54,
+    "question": "It is possible that Jean-Baptiste Mathias played Age of Empires.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 55,
+    "question": "It is possible that Walter Hannam played Magic: The Gathering.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 56,
+    "question": "It is possible that Cesare Canevari played World of Warcraft.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 57,
+    "question": "It is possible that David Scott-Barrett played Doom.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 58,
+    "question": "It is possible that Charles Howard played Battleship.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 59,
+    "question": "It is possible that Thomas-Jacques Taschereau played Ticket to Ride.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 60,
+    "question": "It is possible that Thomas White played Sumo Wrestling.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 61,
+    "question": "It is possible that Pietro Busenello played Dungeons & Dragons.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 62,
+    "question": "It is possible that Karel Michal played Billiards.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 63,
+    "question": "It is possible that Frank Johnson played The Sims.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 64,
+    "question": "It is possible that Edward Lysaght played Judo.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 65,
+    "question": "It is possible that Josef Stöber played Red Dead Redemption.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 66,
+    "question": "It is possible that Ruth Burns played Star Wars: Knights of the Old Republic.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 67,
+    "question": "It is possible that Rudolf Ismayr played Taekwondo.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 68,
+    "question": "It is possible that J. Léo Gagnon played Frogger.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 69,
+    "question": "It is possible that Arkady Nesterov played Crosswords.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 70,
+    "question": "It is possible that Pierre Antoine Marie Bénard-Lagrave played Team Fortress 2.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 71,
+    "question": "It is possible that Juan Félix Sánchez played Cornhole.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 72,
+    "question": "It is possible that Raymond Troye played Star Wars: X-Wing Miniatures.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 73,
+    "question": "It is possible that Aate Olkkonen played Elden Ring.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 74,
+    "question": "It is possible that Doug Adams played World of Warcraft.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 75,
+    "question": "It is possible that Johann Christoph Berens played Connect Four.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 76,
+    "question": "It is possible that Jan Jacobsz. Schipper played Scrabble.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 77,
+    "question": "It is possible that William Eugene Evans played Uno.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 78,
+    "question": "It is possible that Louis Alexis de Valon played Tetris.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 79,
+    "question": "It is possible that Sándor Rádai played Arkham Horror.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 80,
+    "question": "It is possible that Friedrich Gottlob Kunz played Scrabble.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 81,
+    "question": "It is possible that Edward Strutt played Pinball.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 82,
+    "question": "It is possible that Kim Byung-rin played Fortnite.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 83,
+    "question": "It is possible that John W. Pehle played Badminton.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 84,
+    "question": "It is possible that Dmytro Hrytsyna played Clue.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 85,
+    "question": "It is possible that Edward M. Glick played Age of Empires.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 86,
+    "question": "It is possible that Robert Wikman played Duck Hunt.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 87,
+    "question": "It is possible that Józef Kubicki played Red Dead Redemption.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 88,
+    "question": "It is possible that František Cink played Cards Against Humanity.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 89,
+    "question": "It is possible that Rolando Illa played American Football.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 90,
+    "question": "It is possible that Antonio Belloni played Sumo Wrestling.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 91,
+    "question": "It is possible that Henry Gamble played Billiards.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 92,
+    "question": "It is possible that Hendrick Snyers played Water Polo.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 93,
+    "question": "It is possible that Ralph Boulton played Valorant.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 94,
+    "question": "It is possible that George Raab played Baseball.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 95,
+    "question": "It is possible that Peter Fogg played Civilization.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 96,
+    "question": "It is possible that Marcel Leineweber played Age of Empires.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 97,
+    "question": "It is possible that Karl Ramseger-Mühle played Archery.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 98,
+    "question": "It is possible that E. Cobham Brewer played Table Tennis.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 99,
+    "question": "It is possible that Pablo Alfonso Rosas Guarín played Jenga.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 100,
+    "question": "It is possible that Pietro Axerio Piazza played Table Tennis.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 101,
+    "question": "It is possible that Liang Shuquan played Guitar Hero.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 102,
+    "question": "It is possible that Francis Hopkinson Smith played Karate.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 103,
+    "question": "It is possible that Donald Davis played Badminton.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 104,
+    "question": "It is possible that Gerhard Reuschel played Fencing.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 105,
+    "question": "It is possible that Pierre Le Grandais played Valorant.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 106,
+    "question": "It is possible that Juan de Hoyos played Karate.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 107,
+    "question": "It is possible that Ponie van der Westhuizen played Dominoes.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 108,
+    "question": "It is possible that Guido Kisch played Paintball.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 109,
+    "question": "It is possible that Otto Doppelfeld played Civilization.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 110,
+    "question": "It is possible that Henryk Poddębski played Candy Land.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 111,
+    "question": "It is possible that Zhengmin Yang played Air Hockey.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 112,
+    "question": "It is possible that Cecil Gordon Lawson played Roblox.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 113,
+    "question": "It is possible that Robert Cross Smith played Pac-Man.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 114,
+    "question": "It is possible that William Stack played Arkham Horror.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 115,
+    "question": "It is possible that Giambattista Febei played Scythe.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 116,
+    "question": "It is possible that Jean-Baptiste Demay played Catan.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 117,
+    "question": "It is possible that Victor Melcior i Farré played Team Fortress 2.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 118,
+    "question": "It is possible that Florence Wald played Descent: Journeys in the Dark.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 119,
+    "question": "It is possible that Francis Badgley played Arkham Horror.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 120,
+    "question": "It is possible that Peter Nicolai Frost played Badminton.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 121,
+    "question": "It is possible that William C. Redfield played Connect Four.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 122,
+    "question": "It is possible that Heinrich Seitz von Treffen played League of Legends.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 123,
+    "question": "It is possible that Leandro Konder played Roblox.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 124,
+    "question": "It is possible that Germaine Tailleferre played Yu-Gi-Oh!.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 125,
+    "question": "It is possible that Christian August Bohlsmann played Archery.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 126,
+    "question": "It is possible that William Braden played Billiards.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 127,
+    "question": "It is possible that John Hinton played Descent: Journeys in the Dark.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 128,
+    "question": "It is possible that Louis-Désiré Marcou played Yu-Gi-Oh!.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 129,
+    "question": "It is possible that Lois M. Berney played The Legend of Zelda.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 130,
+    "question": "It is possible that Hugh R. O'Connell played Billiards.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 131,
+    "question": "It is possible that Бобринской, Алексей Алексеевич played Dungeons & Dragons.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 132,
+    "question": "It is possible that Robert A. Johnson played Table Tennis.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 133,
+    "question": "It is possible that Charles Anthony Shiels played Fencing.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 134,
+    "question": "It is possible that Luis Moure-Mariño played The Game of Life.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 135,
+    "question": "It is possible that Frederick Eccleston played Tafl.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 136,
+    "question": "It is possible that Bodil Panild played Metroid.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 137,
+    "question": "It is possible that John A. Moaney played Checkers.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 138,
+    "question": "It is possible that John V Dodge played Volleyball.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 139,
+    "question": "It is possible that Josef Wastl played Civilization.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 140,
+    "question": "It is possible that William S. Harney played Valorant.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 141,
+    "question": "It is possible that Zbyněk Brynych played Go.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 142,
+    "question": "It is possible that Ernst Grabbe played Tennis.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 143,
+    "question": "It is possible that Lucy Faulkner Orrinsmith played Metroid.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 144,
+    "question": "It is possible that Jean-François Jacqueminot played Pac-Man.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 145,
+    "question": "It is possible that Friedrich Drews played Gloomhaven.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 146,
+    "question": "It is possible that Daniel Oliver Guion played Checkers.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 147,
+    "question": "It is possible that René Riboulet played Badminton.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 148,
+    "question": "It is possible that Nancy Carline played Dota.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 149,
+    "question": "It is possible that Charles Fleetwood played Connect Four.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 150,
+    "question": "It is possible that Vittorio Crucillà played Descent: Journeys in the Dark.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 151,
+    "question": "It is possible that Ivan Jakovlevitsj Oleynik played Tetris.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 152,
+    "question": "It is possible that Stan McRae played Pac-Man.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 153,
+    "question": "It is possible that Barry Connolly played Star Wars: X-Wing Miniatures.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 154,
+    "question": "It is possible that Henry Robinson Palmer played Basketball.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 155,
+    "question": "It is possible that Pedro Balmaceda played Star Wars: X-Wing Miniatures.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 156,
+    "question": "It is possible that Franz Joseph Schwarz played Scythe.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 157,
+    "question": "It is possible that Víctor Martínez Jiménez played Overwatch.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 158,
+    "question": "It is possible that Jean Ogé played Yu-Gi-Oh!.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 159,
+    "question": "It is possible that Johann Friedrich Fleischberger played Pandemic.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 160,
+    "question": "It is possible that Honoratus Bonnevie played Arkham Horror.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 161,
+    "question": "It is possible that Tadao Natsume played Guitar Hero.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 162,
+    "question": "It is possible that Johann Heinrich von Carmer played Table Tennis.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 163,
+    "question": "It is possible that Caspar Wasmund played Mass Effect.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 164,
+    "question": "It is possible that Henry Burden played Chess.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 165,
+    "question": "It is possible that Clement V. Rogers played Baseball.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 166,
+    "question": "It is possible that Käthe Brinkmann played Cornhole.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 167,
+    "question": "It is possible that Johann Evangelist Schmidt played Volleyball.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 168,
+    "question": "It is possible that Karol Zagórski played Billiards.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 169,
+    "question": "It is possible that Bella Subbotovskaya played Star Wars: Knights of the Old Republic.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 170,
+    "question": "It is possible that Giulio Rossi played Quake.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 171,
+    "question": "It is possible that Anton Ernst Richter von Binnenthal played Clue.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 172,
+    "question": "It is possible that Thomas J. Watson played Chess Boxing.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 173,
+    "question": "It is possible that Kees ten Hagen played Doom.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 174,
+    "question": "It is possible that John Garth played Counter-Strike.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 175,
+    "question": "It is possible that Huib Orizand played Table Tennis.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 176,
+    "question": "It is possible that Georges Friedmann played Magic: The Gathering.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 177,
+    "question": "It is possible that Anthony Lambert played Cricket.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 178,
+    "question": "It is possible that Juan Francisco Reyes López played Age of Empires.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 179,
+    "question": "It is possible that Charles U. Gravatt played Warcraft.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 180,
+    "question": "It is possible that Johann von Appel played Civilization.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 181,
+    "question": "It is possible that Arthur Rich played Tafl.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 182,
+    "question": "It is possible that Jim Wacker played Monopoly.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 183,
+    "question": "It is possible that Christine Wasa played Jenga.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 184,
+    "question": "It is possible that Lauro Toneatto played Dota.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 185,
+    "question": "It is possible that Aegidius Gelenius played Cards Against Humanity.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 186,
+    "question": "It is possible that Marie Henri Andoyer played Dominoes.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 187,
+    "question": "It is possible that Charles Hamilton Hughes played Sumo Wrestling.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 188,
+    "question": "It is possible that Henry Percy, 9th Duke of Northumberland played Monopoly.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 189,
+    "question": "It is possible that Nicolas-Christiern de Thy de Milly played Checkers.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 190,
+    "question": "It is possible that William Lyle played Metroid.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 191,
+    "question": "It is possible that Raymond Brown played Star Wars: X-Wing Miniatures.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 192,
+    "question": "It is possible that Fritz Vietor played Fortnite.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 193,
+    "question": "It is possible that Hans Wagner played American Football.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 194,
+    "question": "It is possible that Nils Hylen played Red Dead Redemption.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 195,
+    "question": "It is possible that François de Salignac de La Mothe-Fénelon played Overwatch.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 196,
+    "question": "It is possible that Aleksandr Bely played Halo: Combat Evolved.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 197,
+    "question": "It is possible that Johann Dientzenhofer played Tetris.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 198,
+    "question": "It is possible that Charlie Biederman played Team Fortress 2.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 199,
+    "question": "It is possible that Dinorah Bolandi played Bowling.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 200,
+    "question": "It is possible that Mary Emma Thompson played Final Fantasy.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 201,
+    "question": "It is possible that Chuck Pandolph played Carcassonne.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 202,
+    "question": "It is possible that Billy Mullen played Donkey Kong.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 203,
+    "question": "It is possible that Massey Bromley played World of Warcraft.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 204,
+    "question": "It is possible that Oliver Parks played Dota.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 205,
+    "question": "It is possible that Henk Weggelaar played Archery.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 206,
+    "question": "It is possible that Margaret Russell of Manchester played Chess Boxing.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 207,
+    "question": "It is possible that Włodzimierz Zagórski played Guitar Hero.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 208,
+    "question": "It is possible that Napoléon Séguin played Fortnite.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 209,
+    "question": "It is possible that Louis Ledoux played Pokémon Red and Blue.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 210,
+    "question": "It is possible that Hjalmar Nehrman played Dungeons & Dragons.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 211,
+    "question": "It is possible that Yoshiyuki Noda played Cricket.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 212,
+    "question": "It is possible that Frederic Llansó i Seguí played Chess Boxing.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 213,
+    "question": "It is possible that Sam Levene played Dungeons & Dragons.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 214,
+    "question": "It is possible that José Manuel da Conceição played Karate.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 215,
+    "question": "It is possible that Gabrielle Duchêne played Civilization.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 216,
+    "question": "It is possible that William Puffer played Frogger.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 217,
+    "question": "It is possible that Edna Wallace Hopper played Basketball.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 218,
+    "question": "It is possible that Alejandro Matias Gil played Quake.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 219,
+    "question": "It is possible that Łeonid Oriechow played Pac-Man.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 220,
+    "question": "It is possible that Adolf Höper played The Sims.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 221,
+    "question": "It is possible that Franz Johann Guilleaume played Clue.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 222,
+    "question": "It is possible that Agnes Hungerford, Lady Hungerford played Air Hockey.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 223,
+    "question": "It is possible that Alma Rogge played Doom.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 224,
+    "question": "It is possible that Belle Mitchell played SimCity.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 225,
+    "question": "It is possible that Benjamin Hind played Civilization.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 226,
+    "question": "It is possible that Pedro Fernández Pecha played Tetris.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 227,
+    "question": "It is possible that Josef Östlihn played Blood Rage.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 228,
+    "question": "It is possible that Mariano Rocchi played Carcassonne.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 229,
+    "question": "It is possible that Giuseppe Serembe played Checkers.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 230,
+    "question": "It is possible that Magnus Felix Ennodius played Tafl.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 231,
+    "question": "It is possible that Christian Alfred Fahlcrantz played Jenga.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 232,
+    "question": "It is possible that Deborah Pullen played Water Polo.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 233,
+    "question": "It is possible that Paul-Joseph Vallet played Roblox.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 234,
+    "question": "It is possible that Grigory Lishin played Risk.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 235,
+    "question": "It is possible that Ernst Frisch played Paintball.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 236,
+    "question": "It is possible that I.  Mansvetov played Pokémon Red and Blue.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 237,
+    "question": "It is possible that Luther Rabb played Catan.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 238,
+    "question": "It is possible that Aleksandr Aleksandrov played League of Legends.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 239,
+    "question": "It is possible that Gonzalo Dávila de Ágreda played Judo.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 240,
+    "question": "It is possible that Daniel Hayward played Checkers.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 241,
+    "question": "It is possible that Gabriel Grotti played Pac-Man.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 242,
+    "question": "It is possible that Ted Reed played Archery.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 243,
+    "question": "It is possible that William Bonville, 6th Baron Harington played Duck Hunt.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 244,
+    "question": "It is possible that Darko Marušič played Red Dead Redemption.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 245,
+    "question": "It is possible that William Charles McNulty played American Football.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 246,
+    "question": "It is possible that Erik Gustaf William Nording played Minecraft.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 247,
+    "question": "It is possible that Cesare Sighinolfi played Uno.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 248,
+    "question": "It is possible that Ján Mitrovčák played Gloomhaven.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 249,
+    "question": "It is possible that Leslie Banks played Halo: Combat Evolved.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 250,
+    "question": "It is possible that Auguste Charlois played Exploding Kittens.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 251,
+    "question": "Which of the following people could have played World of Warcraft?",
+    "type": "MCQ",
+    "options": {
+      "a": "Dorothe Engelbretsdatter",
+      "b": "Karl von Althann",
+      "c": "Eberhard Harnoncourt",
+      "d": "Heinz Krejci"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 252,
+    "question": "Which of the following people could have played Gloomhaven?",
+    "type": "MCQ",
+    "options": {
+      "a": "Dmitry Nikolayevich Gusev",
+      "b": "Amos Perley",
+      "c": "Kathleen Karr",
+      "d": "George Closse"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 253,
+    "question": "Which of the following people could have played Dominoes?",
+    "type": "MCQ",
+    "options": {
+      "a": "Gabriel Morón",
+      "b": "Osvaldo Svanascini",
+      "c": "Stan Freberg",
+      "d": "Bertha, Duchess of Brittany"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 254,
+    "question": "Which of the following people could have played Sumo Wrestling?",
+    "type": "MCQ",
+    "options": {
+      "a": "Hugo Hadwiger",
+      "b": "Pierre Bourdin",
+      "c": "Ivan Gavrilovitsj Sjamanov",
+      "d": "Juhani Kattelus"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 255,
+    "question": "Which of the following people could have played Valorant?",
+    "type": "MCQ",
+    "options": {
+      "a": "Moses Holden",
+      "b": "Max Doria",
+      "c": "Albert Longdon",
+      "d": "Lida Barrett"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 256,
+    "question": "Which of the following people could have played Chess?",
+    "type": "MCQ",
+    "options": {
+      "a": "Luis Arias",
+      "b": "Myron Donovan Crocker",
+      "c": "Liang Shidu",
+      "d": "James H. Walker"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 257,
+    "question": "Which of the following people could have played Scythe?",
+    "type": "MCQ",
+    "options": {
+      "a": "Theo Loosli",
+      "b": "Paul William Thomson",
+      "c": "Franz Weiling",
+      "d": "Hugo Friedrich von Boetticher"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 258,
+    "question": "Which of the following people could have played Pandemic?",
+    "type": "MCQ",
+    "options": {
+      "a": "Max Kratochwill",
+      "b": "Piet Geelhoed",
+      "c": "Maurice Dujardin",
+      "d": "Jean Dufour"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 259,
+    "question": "Which of the following people could have played Tennis?",
+    "type": "MCQ",
+    "options": {
+      "a": "Jacques Rolland",
+      "b": "Herbert Halpert",
+      "c": "Henry James Raby",
+      "d": "Roman Breitenwald"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 260,
+    "question": "Which of the following people could have played Pokémon Red and Blue?",
+    "type": "MCQ",
+    "options": {
+      "a": "Paul Chastel",
+      "b": "Alexandru Cișman",
+      "c": "Leopold H. Haimson",
+      "d": "Boniface Paradis"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 261,
+    "question": "Which of the following people could have played Crosswords?",
+    "type": "MCQ",
+    "options": {
+      "a": "Guan Ping",
+      "b": "Alexander More",
+      "c": "Don Bradley",
+      "d": "José Fabella"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 262,
+    "question": "Which of the following people could have played Risk?",
+    "type": "MCQ",
+    "options": {
+      "a": "František Korbel",
+      "b": "Ernst Carl Wieland",
+      "c": "Jacob Nieweg",
+      "d": "Andrew Nowell Walls"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 263,
+    "question": "Which of the following people could have played League of Legends?",
+    "type": "MCQ",
+    "options": {
+      "a": "Louis Nerz",
+      "b": "Walter Scott Campbell",
+      "c": "Harry Nordén",
+      "d": "Heinrich Nägeli"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 264,
+    "question": "Which of the following people could have played The Sims?",
+    "type": "MCQ",
+    "options": {
+      "a": "Austin Pardue",
+      "b": "George Wood",
+      "c": "Luigi Mussini",
+      "d": "Willy Kamm"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 265,
+    "question": "Which of the following people could have played Warcraft?",
+    "type": "MCQ",
+    "options": {
+      "a": "Nathaniel Moore",
+      "b": "James Taylor",
+      "c": "Gerald Summers",
+      "d": "Егоров Павел Иванович"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 266,
+    "question": "Which of the following people could have played Guitar Hero?",
+    "type": "MCQ",
+    "options": {
+      "a": "Janusz Koniusz",
+      "b": "Alice Randall Marsh",
+      "c": "Charles Stuart, 6th Earl of Moray",
+      "d": "Fred M. Ahern"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 267,
+    "question": "Which of the following people could have played Final Fantasy?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yasuo Shigematsu",
+      "b": "Hieronim Łopaciński",
+      "c": "Jang Nok-su",
+      "d": "Edward Grainger"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 268,
+    "question": "Which of the following people could have played Tennis?",
+    "type": "MCQ",
+    "options": {
+      "a": "Horace Austerberry",
+      "b": "Arne Nielsen",
+      "c": "Charlie Shepard",
+      "d": "Mary Speer"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 269,
+    "question": "Which of the following people could have played Blood Rage?",
+    "type": "MCQ",
+    "options": {
+      "a": "Сентюрев, Павел Александрович",
+      "b": "Abdulreman ibn Khalid",
+      "c": "Al Martino",
+      "d": "Anne-Marie Boudaliez"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 270,
+    "question": "Which of the following people could have played Overwatch?",
+    "type": "MCQ",
+    "options": {
+      "a": "Billy Kirton",
+      "b": "Gerald Fridman",
+      "c": "Walter Beach Humphrey",
+      "d": "Gunhild Ziener"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 271,
+    "question": "Which of the following people could have played Civilization?",
+    "type": "MCQ",
+    "options": {
+      "a": "Clímaco Barbosa",
+      "b": "Alexander White",
+      "c": "María Dolores Gispert Guart",
+      "d": "Rolf Apreck"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 272,
+    "question": "Which of the following people could have played Red Dead Redemption?",
+    "type": "MCQ",
+    "options": {
+      "a": "Diane de Poitiers",
+      "b": "Evgeniy Anatolevitsj Kolesnikov",
+      "c": "Ernst Preissmann",
+      "d": "Barnabas Kelet Henagan"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 273,
+    "question": "Which of the following people could have played Taekwondo?",
+    "type": "MCQ",
+    "options": {
+      "a": "Philipp Schweitzer",
+      "b": "Ferdinand Martinengo",
+      "c": "Bob Hepburn",
+      "d": "James Wodrow"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 274,
+    "question": "Which of the following people could have played Crosswords?",
+    "type": "MCQ",
+    "options": {
+      "a": "Clinton Thomas Dent",
+      "b": "Birger Homén",
+      "c": "Yasuo Kōzu",
+      "d": "William Floyd"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 275,
+    "question": "Which of the following people could have played Connect Four?",
+    "type": "MCQ",
+    "options": {
+      "a": "Lukas Schaa",
+      "b": "Alexandre-Joseph-Séraphin d'Haubersart",
+      "c": "Henrik Heintz",
+      "d": "Finis J. Garrett"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 276,
+    "question": "Which of the following people could have played Cards Against Humanity?",
+    "type": "MCQ",
+    "options": {
+      "a": "Cecil Burgess",
+      "b": "Walther Amelung",
+      "c": "Charles de Challant",
+      "d": "Nic Tummers"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 277,
+    "question": "Which of the following people could have played Pong?",
+    "type": "MCQ",
+    "options": {
+      "a": "Walter Spöttel",
+      "b": "Jean Louis Marie Eugène Durieu",
+      "c": "Hatice Sabiha Görkey",
+      "d": "Matthew McLeod"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 278,
+    "question": "Which of the following people could have played Arkham Horror?",
+    "type": "MCQ",
+    "options": {
+      "a": "Celestine Kapsner",
+      "b": "Hasan Hourani",
+      "c": "John Charles Thomson",
+      "d": "James McBride"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 279,
+    "question": "Which of the following people could have played Doom?",
+    "type": "MCQ",
+    "options": {
+      "a": "Wilhelm Heuer",
+      "b": "Gianni Asti",
+      "c": "Lajos Tisza",
+      "d": "John Gordon"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 280,
+    "question": "Which of the following people could have played Star Wars: Knights of the Old Republic?",
+    "type": "MCQ",
+    "options": {
+      "a": "Paul Brandenberg",
+      "b": "Frances Gulick",
+      "c": "Alexandre Lebrun de Plaisance",
+      "d": "Sven Hoflund"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 281,
+    "question": "Which of the following people could have played Portal?",
+    "type": "MCQ",
+    "options": {
+      "a": "Joachim Kormann",
+      "b": "Oskar Schreiber",
+      "c": "Paul Jourdy",
+      "d": "Ralph William Hay"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 282,
+    "question": "Which of the following people could have played StarCraft?",
+    "type": "MCQ",
+    "options": {
+      "a": "Camille Mauclair",
+      "b": "Thomas Nuttall",
+      "c": "Margot Lang",
+      "d": "Remus Răduleț"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 283,
+    "question": "Which of the following people could have played Sonic the Hedgehog?",
+    "type": "MCQ",
+    "options": {
+      "a": "Alexis Adolphi",
+      "b": "Louis Lombard",
+      "c": "Kevin Herbert",
+      "d": "Heinrich Gißel"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 284,
+    "question": "Which of the following people could have played Handball?",
+    "type": "MCQ",
+    "options": {
+      "a": "Paul Achatius Pfizer",
+      "b": "Edward W. Carter",
+      "c": "Leoncio González de Granda",
+      "d": "Dairoku Harada"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 285,
+    "question": "Which of the following people could have played Carcassonne?",
+    "type": "MCQ",
+    "options": {
+      "a": "Herbert Denicolò",
+      "b": "Fritz von Holzhausen",
+      "c": "Charlie Rich",
+      "d": "Roberto Tyrrel"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 286,
+    "question": "Which of the following people could have played Descent: Journeys in the Dark?",
+    "type": "MCQ",
+    "options": {
+      "a": "Henry Johnston",
+      "b": "Juozas Keliuotis",
+      "c": "Tommy Lowne",
+      "d": "Fritz von Kapff"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 287,
+    "question": "Which of the following people could have played Handball?",
+    "type": "MCQ",
+    "options": {
+      "a": "Otto Fischer",
+      "b": "Simone Duvalier",
+      "c": "John MacGregor, 8th of Glengyle",
+      "d": "Enrique Linés Escardó"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 288,
+    "question": "Which of the following people could have played Baseball?",
+    "type": "MCQ",
+    "options": {
+      "a": "Charles Joseph Heitz",
+      "b": "Phineas Fowke",
+      "c": "Henry G. Worthington",
+      "d": "Gunnar Ekman"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 289,
+    "question": "Which of the following people could have played Halo: Combat Evolved?",
+    "type": "MCQ",
+    "options": {
+      "a": "Teresa Icaza",
+      "b": "V. Dharmalingam",
+      "c": "Ira Clifton Copley",
+      "d": "Christoph Peutinger"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 290,
+    "question": "Which of the following people could have played Crosswords?",
+    "type": "MCQ",
+    "options": {
+      "a": "Zheng Tian",
+      "b": "Eugenio Zampighi",
+      "c": "Thomas Gipps",
+      "d": "Otto Husserl"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 291,
+    "question": "Which of the following people could have played Tetris?",
+    "type": "MCQ",
+    "options": {
+      "a": "Hong Shen",
+      "b": "Jan Rypka",
+      "c": "Sir Alexander Jardine, 8th Baronet",
+      "d": "István Nagy"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 292,
+    "question": "Which of the following people could have played Roblox?",
+    "type": "MCQ",
+    "options": {
+      "a": "Henri Van Cutsem",
+      "b": "Joseph Loth",
+      "c": "Antoni Wereszczyński",
+      "d": "Tillmann Uhrmacher"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 293,
+    "question": "Which of the following people could have played Red Dead Redemption?",
+    "type": "MCQ",
+    "options": {
+      "a": "Svein Hauan",
+      "b": "Claes Munck af Rosenschöld",
+      "c": "John Johnson",
+      "d": "Maria von Wedemeyer"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 294,
+    "question": "Which of the following people could have played Pandemic?",
+    "type": "MCQ",
+    "options": {
+      "a": "Paul Ronald Lambers",
+      "b": "Mona Winberg",
+      "c": "Jacques Dumoustier de La Fond",
+      "d": "Bruce Shanks"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 295,
+    "question": "Which of the following people could have played Dominoes?",
+    "type": "MCQ",
+    "options": {
+      "a": "Alanus Plumlovský",
+      "b": "Otto Ritschl",
+      "c": "Walter de Clifford",
+      "d": "Dave Blake"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 296,
+    "question": "Which of the following people could have played Tafl?",
+    "type": "MCQ",
+    "options": {
+      "a": "Angelo Volpato",
+      "b": "Onuphrius",
+      "c": "Hans Peter Edvind Johannesen",
+      "d": "Carl Gustaf Strandberg"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 297,
+    "question": "Which of the following people could have played Call of Duty?",
+    "type": "MCQ",
+    "options": {
+      "a": "Frédéric Joseph de Francqueville",
+      "b": "John Forgeham",
+      "c": "Joseph Adélard Dubeau",
+      "d": "Ralph Arthur James"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 298,
+    "question": "Which of the following people could have played Descent: Journeys in the Dark?",
+    "type": "MCQ",
+    "options": {
+      "a": "Tomas Ernvik",
+      "b": "Hans-Joachim Pochstein",
+      "c": "A. P. T. James",
+      "d": "George Hamilton"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 299,
+    "question": "Which of the following people could have played SimCity?",
+    "type": "MCQ",
+    "options": {
+      "a": "Johann Christian Senckenberg",
+      "b": "Fernand Mysor",
+      "c": "Karl Wohnlich",
+      "d": "Hans W. Liepmann"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 300,
+    "question": "Which of the following people could have played Air Hockey?",
+    "type": "MCQ",
+    "options": {
+      "a": "Xue Ju",
+      "b": "Harry Andreas",
+      "c": "Franz Nagy von Somlyó",
+      "d": "Оохаси, Рёити"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 301,
+    "question": "Which of the following people could have played Risk?",
+    "type": "MCQ",
+    "options": {
+      "a": "Thaddeus Dod",
+      "b": "Samuel E. Goldfarb",
+      "c": "Samuel Booth",
+      "d": "Allen Brodrick"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 302,
+    "question": "Which of the following people could have played Yu-Gi-Oh!?",
+    "type": "MCQ",
+    "options": {
+      "a": "Jacques van de Walle",
+      "b": "Francis Henry Keefer",
+      "c": "Starr J. Murphy",
+      "d": "Brian Fitzpatrick"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 303,
+    "question": "Which of the following people could have played Age of Empires?",
+    "type": "MCQ",
+    "options": {
+      "a": "Jack Scales",
+      "b": "Thomas Denis Daly",
+      "c": "Sheila Ward",
+      "d": "John Davenport"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 304,
+    "question": "Which of the following people could have played Descent: Journeys in the Dark?",
+    "type": "MCQ",
+    "options": {
+      "a": "Lucy Ackerknecht",
+      "b": "John S. A. Green",
+      "c": "Gerardo Estellés Gadea",
+      "d": "Gaetano Cappiello"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 305,
+    "question": "Which of the following people could have played Minecraft?",
+    "type": "MCQ",
+    "options": {
+      "a": "Jacobus Dirk Verlinde",
+      "b": "Julia Wilson-Dickson",
+      "c": "Juliusz Florkowski",
+      "d": "Taichirō Nishida"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 306,
+    "question": "Which of the following people could have played Air Hockey?",
+    "type": "MCQ",
+    "options": {
+      "a": "Enrico Tirabassi",
+      "b": "James Hewson",
+      "c": "Thomas Reed",
+      "d": "Carlos Guerrico"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 307,
+    "question": "Which of the following people could have played Roblox?",
+    "type": "MCQ",
+    "options": {
+      "a": "Charlie Householder",
+      "b": "Edythe Kirchmaier",
+      "c": "Fidelia Bridges",
+      "d": "Ernest C. Giffen"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 308,
+    "question": "Which of the following people could have played The Sims?",
+    "type": "MCQ",
+    "options": {
+      "a": "Verne Reynolds",
+      "b": "Frederic René Coudert, Sr.",
+      "c": "John Mills",
+      "d": "Edward Fearnley (Ted) Rowntree"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 309,
+    "question": "Which of the following people could have played American Football?",
+    "type": "MCQ",
+    "options": {
+      "a": "Eduardo Simian",
+      "b": "Caroline Quarlls",
+      "c": "Teófilo Guimarães",
+      "d": "Harry Bell"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 310,
+    "question": "Which of the following people could have played Ticket to Ride?",
+    "type": "MCQ",
+    "options": {
+      "a": "Mickey Cafagna",
+      "b": "Cecil Wanliss",
+      "c": "Frank Huggard",
+      "d": "Opal Irene Whiteley"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 311,
+    "question": "Which of the following people could have played Dungeons & Dragons?",
+    "type": "MCQ",
+    "options": {
+      "a": "Otto Reichsgraf von Spee",
+      "b": "Josef Panholzer",
+      "c": "Aziz Vrioni",
+      "d": "Giancarlo Palanti"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 312,
+    "question": "Which of the following people could have played Golf?",
+    "type": "MCQ",
+    "options": {
+      "a": "Hugh Courtenay",
+      "b": "Eric Christiansen",
+      "c": "Anastasios Diomidis Kyriakos",
+      "d": "Pavel Romer"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 313,
+    "question": "Which of the following people could have played Call of Duty?",
+    "type": "MCQ",
+    "options": {
+      "a": "Josep Erasme de Janer i de Gironella",
+      "b": "Sven Martinsen",
+      "c": "Li Guangnian",
+      "d": "Helmut Wildt"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 314,
+    "question": "Which of the following people could have played Dota?",
+    "type": "MCQ",
+    "options": {
+      "a": "Joachim Wenzel",
+      "b": "Oscar Soldati",
+      "c": "Annie Pothuis",
+      "d": "Johannes Becker"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 315,
+    "question": "Which of the following people could have played The Last of Us?",
+    "type": "MCQ",
+    "options": {
+      "a": "Leonard Benedict Loeb",
+      "b": "Nels Johnson",
+      "c": "Charles Constantine Pise",
+      "d": "Joaquín Varela"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 316,
+    "question": "Which of the following people could have played Age of Empires?",
+    "type": "MCQ",
+    "options": {
+      "a": "Charlotte Riddell",
+      "b": "Frederick David Schaeffer",
+      "c": "Bernhard Engelbert Christian von Beverförde-Werries",
+      "d": "Liz Jackson"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 317,
+    "question": "Which of the following people could have played Fencing?",
+    "type": "MCQ",
+    "options": {
+      "a": "Leopold VI, Duke of Austria",
+      "b": "Sean Liddy",
+      "c": "Friedrich Ludwig Gunckel",
+      "d": "Tony Russell"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 318,
+    "question": "Which of the following people could have played Pokémon Red and Blue?",
+    "type": "MCQ",
+    "options": {
+      "a": "Ignaz Russ",
+      "b": "Bernhard Pohlschmidt",
+      "c": "William Bateman, 1st Viscount Bateman",
+      "d": "Pierre Brunerie"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 319,
+    "question": "Which of the following people could have played Cards Against Humanity?",
+    "type": "MCQ",
+    "options": {
+      "a": "Sven Dahl",
+      "b": "Arina Rodionovna Yakovleva",
+      "c": "Tony Troxler",
+      "d": "Alan Campbell, Baron Campbell of Alloway"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 320,
+    "question": "Which of the following people could have played Pong?",
+    "type": "MCQ",
+    "options": {
+      "a": "Aleksandyr Gerow",
+      "b": "Philip Mitchell",
+      "c": "Henri de Saint-Ignace",
+      "d": "Sir Philip Hales, 5th Baronet"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 321,
+    "question": "Which of the following people could have played The Legend of Zelda?",
+    "type": "MCQ",
+    "options": {
+      "a": "Ed Fleming",
+      "b": "John Westley",
+      "c": "Arthur Williams",
+      "d": "Franjo Žebot"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 322,
+    "question": "Which of the following people could have played Dominoes?",
+    "type": "MCQ",
+    "options": {
+      "a": "Josef Lies",
+      "b": "Magnus I of Sweden",
+      "c": "Joan Balzar",
+      "d": "Vidor Pál"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 323,
+    "question": "Which of the following people could have played Clue?",
+    "type": "MCQ",
+    "options": {
+      "a": "Juozas Kazys Beleckas",
+      "b": "Aleksei Peterson",
+      "c": "Louis-Gabriel Suchet",
+      "d": "Richard Maybery"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 324,
+    "question": "Which of the following people could have played Fortnite?",
+    "type": "MCQ",
+    "options": {
+      "a": "Fernando Pais Teles de Utra Machado",
+      "b": "Mary Edwards Walker",
+      "c": "Luigi Braschi Onesti",
+      "d": "Alexandre Skirda"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 325,
+    "question": "Which of the following people could have played Pong?",
+    "type": "MCQ",
+    "options": {
+      "a": "Marc Sieber",
+      "b": "James Salmond",
+      "c": "Долгоруков, Юрий Алексеевич (1807—1882)",
+      "d": "Friedrich von Marées"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 326,
+    "question": "Which of the following people could have played Frogger?",
+    "type": "MCQ",
+    "options": {
+      "a": "Alejandro del Río Soto Aguilar",
+      "b": "William Foster",
+      "c": "Skeeter Werner Walker",
+      "d": "Anne Lutton"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 327,
+    "question": "Which of the following people could have played Checkers?",
+    "type": "MCQ",
+    "options": {
+      "a": "Florent Mols",
+      "b": "Roger I Trencavel",
+      "c": "Petrus Redanus",
+      "d": "Grace Julia Parker Drummond"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 328,
+    "question": "Which of the following people could have played Table Tennis?",
+    "type": "MCQ",
+    "options": {
+      "a": "Gabriel Gravier",
+      "b": "Benny Peled",
+      "c": "Alfred Horsford Bingley",
+      "d": "Zoltán Veress"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 329,
+    "question": "Which of the following people could have played Checkers?",
+    "type": "MCQ",
+    "options": {
+      "a": "Johan Friedrich Tuchsen",
+      "b": "Sylvain Salières",
+      "c": "William VII of Montpellier",
+      "d": "Friedrich Leopold Wilhelm Krauss"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 330,
+    "question": "Which of the following people could have played Judo?",
+    "type": "MCQ",
+    "options": {
+      "a": "Arthur Cobain",
+      "b": "Georg Eduard Dohlhoff",
+      "c": "Cornelis Jacobus Gorter",
+      "d": "Otto La Bourde"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 331,
+    "question": "Which of the following people could have played Counter-Strike?",
+    "type": "MCQ",
+    "options": {
+      "a": "Joseph Billot",
+      "b": "John Bulteel",
+      "c": "Francesc Adell i Ferré",
+      "d": "Djoko Santoso"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 332,
+    "question": "Which of the following people could have played Crosswords?",
+    "type": "MCQ",
+    "options": {
+      "a": "John C. Quinn",
+      "b": "Johannes Kehrli",
+      "c": "Stjepan Radić",
+      "d": "Heinrich Schlüter"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 333,
+    "question": "Which of the following people could have played Sumo Wrestling?",
+    "type": "MCQ",
+    "options": {
+      "a": "Wilhelm Graf zu Sayn-Wittgenstein-Sayn",
+      "b": "Karl Michel",
+      "c": "Michel Foucault",
+      "d": "Nelson Williams"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 334,
+    "question": "Which of the following people could have played Minecraft?",
+    "type": "MCQ",
+    "options": {
+      "a": "Gaston Migeon",
+      "b": "Lee Hak-bong",
+      "c": "Charles Lotin Hildreth",
+      "d": "Osip Ivanovich Komissarov"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 335,
+    "question": "Which of the following people could have played Pong?",
+    "type": "MCQ",
+    "options": {
+      "a": "Johann Adam Hanf",
+      "b": "Enrique López Albújar",
+      "c": "Morrill Cody",
+      "d": "Paul Courmont"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 336,
+    "question": "Which of the following people could have played Karate?",
+    "type": "MCQ",
+    "options": {
+      "a": "Ivan Göthner",
+      "b": "Shin'ichi Yonekawa",
+      "c": "Harry Yount",
+      "d": "Enda of Aran"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 337,
+    "question": "Which of the following people could have played Air Hockey?",
+    "type": "MCQ",
+    "options": {
+      "a": "Christian Skov",
+      "b": "Adelheid Prinzessin Reuss zu Ebersdorff",
+      "c": "Essex Finch, Countess of Nottingham",
+      "d": "Ludwig Plattner"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 338,
+    "question": "Which of the following people could have played The Last of Us?",
+    "type": "MCQ",
+    "options": {
+      "a": "René Grosdidier",
+      "b": "Stepan Chervonenko",
+      "c": "Luigi Lucchini",
+      "d": "Liu Tonghua"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 339,
+    "question": "Which of the following people could have played Dominoes?",
+    "type": "MCQ",
+    "options": {
+      "a": "Anton Rojina",
+      "b": "Hartwig I. von Spanheim",
+      "c": "Antoine Barthélemy Jean Guillemot",
+      "d": "Jan van der Noot"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 340,
+    "question": "Which of the following people could have played Basketball?",
+    "type": "MCQ",
+    "options": {
+      "a": "Frank Newton Tribe",
+      "b": "Al Van Dam",
+      "c": "Maurice-Marie Dantand",
+      "d": "Robert S. Frost"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 341,
+    "question": "Which of the following people could have played Archery?",
+    "type": "MCQ",
+    "options": {
+      "a": "Willem Pieter Landzaat",
+      "b": "Fritz Lubrich",
+      "c": "Lionel Price",
+      "d": "Johann Crotus"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 342,
+    "question": "Which of the following people could have played Archery?",
+    "type": "MCQ",
+    "options": {
+      "a": "Richard Mangelsdorf",
+      "b": "Francisco de Osona",
+      "c": "John Edward Campbell",
+      "d": "Johann Nepomuk Schelble"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 343,
+    "question": "Which of the following people could have played Exploding Kittens?",
+    "type": "MCQ",
+    "options": {
+      "a": "Enrique Guiloche Y Bonet",
+      "b": "Hazen A. Dean",
+      "c": "Charles Edward Wilson",
+      "d": "Arsen Lis"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 344,
+    "question": "Which of the following people could have played Scythe?",
+    "type": "MCQ",
+    "options": {
+      "a": "Бутаков, Геннадий Михайлович",
+      "b": "Sir John Shuckburgh",
+      "c": "Joachim Meyer-Quade",
+      "d": "John Mills"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 345,
+    "question": "Which of the following people could have played Chess Boxing?",
+    "type": "MCQ",
+    "options": {
+      "a": "Humphrey Butler, 1st Earl of Lanesborough",
+      "b": "Anna Maria Grey",
+      "c": "Bernard G. Weiss",
+      "d": "Erich Kamke"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 346,
+    "question": "Which of the following people could have played League of Legends?",
+    "type": "MCQ",
+    "options": {
+      "a": "Vincenzo Colucci",
+      "b": "Red McManus",
+      "c": "James Marvin",
+      "d": "Lady Mary Elizabeth Windeyer"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 347,
+    "question": "Which of the following people could have played Pokémon Red and Blue?",
+    "type": "MCQ",
+    "options": {
+      "a": "Franz Anton Arnold Raitz von Frentz",
+      "b": "Leon Gemmell",
+      "c": "Imants Krenbergs",
+      "d": "Wesley Howard Sanford"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 348,
+    "question": "Which of the following people could have played Dungeons & Dragons?",
+    "type": "MCQ",
+    "options": {
+      "a": "Gary Rippingale",
+      "b": "Paul Wilhelm Schmidt",
+      "c": "洪火煉",
+      "d": "Nick Louvel"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 349,
+    "question": "Which of the following people could have played Overwatch?",
+    "type": "MCQ",
+    "options": {
+      "a": "Daweli Reinhardt",
+      "b": "Edward Potęga",
+      "c": "Frank Curto",
+      "d": "Larry Adams"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 350,
+    "question": "Which of the following people could have played SimCity?",
+    "type": "MCQ",
+    "options": {
+      "a": "Earl Swisher",
+      "b": "Aslan Usoyan",
+      "c": "George Sutherland-Leveson-Gower, 2nd Duke of Sutherland",
+      "d": "Paolo Cerrati"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 351,
+    "question": "Which of the following people could have played Tafl?",
+    "type": "MCQ",
+    "options": {
+      "a": "Juan Francés y Mexía",
+      "b": "Zenon Gajewski",
+      "c": "Charles Reiffers",
+      "d": "Moses the Black"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 352,
+    "question": "Which of the following people could have played The Game of Life?",
+    "type": "MCQ",
+    "options": {
+      "a": "Keith Albert McEvoy",
+      "b": "C. A. Stephens",
+      "c": "Bronisław Dembowski",
+      "d": "Franz Anton von Leydensdorff"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 353,
+    "question": "Which of the following people could have played Crosswords?",
+    "type": "MCQ",
+    "options": {
+      "a": "Lita Landi",
+      "b": "David Wood",
+      "c": "Alfred Brinckmann",
+      "d": "Bolesław III Wrymouth"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 354,
+    "question": "Which of the following people could have played Ticket to Ride?",
+    "type": "MCQ",
+    "options": {
+      "a": "Robert Eyer",
+      "b": "John Dean",
+      "c": "Hugo Garnich",
+      "d": "Louis Le Laboureur"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 355,
+    "question": "Which of the following people could have played Chess?",
+    "type": "MCQ",
+    "options": {
+      "a": "Bruce Reid, Sr.",
+      "b": "Kim Yushin",
+      "c": "Faustino Fernández Álvarez",
+      "d": "Ivan Lukačević"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 356,
+    "question": "Which of the following people could have played Ticket to Ride?",
+    "type": "MCQ",
+    "options": {
+      "a": "John Tiptoft, 2nd Baron Tibetot",
+      "b": "Petrus Willebeeck",
+      "c": "Miquel Capllonch Rotger",
+      "d": "Theodor Schübel"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 357,
+    "question": "Which of the following people could have played The Legend of Zelda?",
+    "type": "MCQ",
+    "options": {
+      "a": "François Moreuil",
+      "b": "Ernst Caspar Stoltz",
+      "c": "Domenico Casablanca",
+      "d": "Paul Heidemann"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 358,
+    "question": "Which of the following people could have played Risk?",
+    "type": "MCQ",
+    "options": {
+      "a": "Edmund Burke Wood",
+      "b": "Фоменко, Дмитрий Иванович",
+      "c": "Babak Ghorbani",
+      "d": "Takatarō Kimura"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 359,
+    "question": "Which of the following people could have played Descent: Journeys in the Dark?",
+    "type": "MCQ",
+    "options": {
+      "a": "Daryl",
+      "b": "Giuseppe Gorni",
+      "c": "Maciej Krakowski",
+      "d": "Pieter Swart"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 360,
+    "question": "Which of the following people could have played Water Polo?",
+    "type": "MCQ",
+    "options": {
+      "a": "Richard Walter Franke",
+      "b": "John Kinross",
+      "c": "Adam Gadomski",
+      "d": "Margaret L. Curry"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 361,
+    "question": "Which of the following people could have played Table Tennis?",
+    "type": "MCQ",
+    "options": {
+      "a": "Alexandre Sébastien Gérard",
+      "b": "Pieter van Alphen",
+      "c": "Garry Abelev",
+      "d": "David B. MacKay"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 362,
+    "question": "Which of the following people could have played Metroid?",
+    "type": "MCQ",
+    "options": {
+      "a": "Eleanora Ehrenbergů",
+      "b": "Paul Mann",
+      "c": "Jonathan Bardon",
+      "d": "Diarmait Mac Murchada"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 363,
+    "question": "Which of the following people could have played Snooker?",
+    "type": "MCQ",
+    "options": {
+      "a": "Adam Sroka",
+      "b": "Peter Kilian",
+      "c": "Fritz Haber",
+      "d": "Geng Yan"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 364,
+    "question": "Which of the following people could have played Catan?",
+    "type": "MCQ",
+    "options": {
+      "a": "Mihai Antonescu",
+      "b": "Ferenc Lehr",
+      "c": "Károly Keresztes",
+      "d": "Patrick Simson"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 365,
+    "question": "Which of the following people could have played The Last of Us?",
+    "type": "MCQ",
+    "options": {
+      "a": "Joe Hogan",
+      "b": "Robert Gentleman",
+      "c": "Norma MacMillan",
+      "d": "Jack Green"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 366,
+    "question": "Which of the following people could have played Halo: Combat Evolved?",
+    "type": "MCQ",
+    "options": {
+      "a": "Félix Díaz",
+      "b": "Sir Jacob Downing, 4th Baronet",
+      "c": "Jeanne Gervais",
+      "d": "Adriaen Adriaensz Roothaes"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 367,
+    "question": "Which of the following people could have played Frogger?",
+    "type": "MCQ",
+    "options": {
+      "a": "John T. Rice",
+      "b": "Virgil E. Bottom",
+      "c": "Henriette Méric-Lalande",
+      "d": "Hendrik Prins"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 368,
+    "question": "Which of the following people could have played Crosswords?",
+    "type": "MCQ",
+    "options": {
+      "a": "Raoul Sunday Bell",
+      "b": "Dennis Herrold",
+      "c": "Heiner Link",
+      "d": "Duncan Johnstone"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 369,
+    "question": "Which of the following people could have played Blood Rage?",
+    "type": "MCQ",
+    "options": {
+      "a": "Osamu Toyoda",
+      "b": "Anna Loginova",
+      "c": "Juan Giménez",
+      "d": "Gertrudis Couterel"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 370,
+    "question": "Which of the following people could have played Roblox?",
+    "type": "MCQ",
+    "options": {
+      "a": "Oliver Crawford",
+      "b": "Bartolomeo Bona",
+      "c": "Marianne Müller",
+      "d": "Rudi Peters"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 371,
+    "question": "Which of the following people could have played Gloomhaven?",
+    "type": "MCQ",
+    "options": {
+      "a": "Hassan Sharif",
+      "b": "Sir Arthur Bannerman, 12th Baronet",
+      "c": "Chinua Achebe",
+      "d": "Vladimir Komarov"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 372,
+    "question": "Which of the following people could have played Archery?",
+    "type": "MCQ",
+    "options": {
+      "a": "Alfred Åkerman",
+      "b": "Maria of Baden",
+      "c": "Katharina Magdalena Brückner",
+      "d": "Charles Warren Callister"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 373,
+    "question": "Which of the following people could have played Battleship?",
+    "type": "MCQ",
+    "options": {
+      "a": "Wolfgang Ferdinand von Doernberg",
+      "b": "Mikhail Evgenievich Masson",
+      "c": "Simeon Butler Marsh",
+      "d": "Nicolaas Wieringa"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 374,
+    "question": "Which of the following people could have played Guitar Hero?",
+    "type": "MCQ",
+    "options": {
+      "a": "Matthias Alexander Castrén",
+      "b": "Franz Uhle-Wettler",
+      "c": "James Augustus Caley",
+      "d": "Simon Hermann Schott"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 375,
+    "question": "Which of the following people could have played Golf?",
+    "type": "MCQ",
+    "options": {
+      "a": "Jacques Millet",
+      "b": "Haskell L. Nichols",
+      "c": "Ayao Inagaki",
+      "d": "Jean Guiter"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 376,
+    "question": "Which of the following people could have played Chess Boxing?",
+    "type": "MCQ",
+    "options": {
+      "a": "José María Francisco de Borja Acevedo y Pola",
+      "b": "Jenő Ernst",
+      "c": "Juriy Alfredovitsj Knopmoes",
+      "d": "Juan Tuñas"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 377,
+    "question": "Which of the following people could have played Water Polo?",
+    "type": "MCQ",
+    "options": {
+      "a": "Otto Pirang",
+      "b": "Johannes Dahl",
+      "c": "Gerard Brassin",
+      "d": "Walter Musshoff"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 378,
+    "question": "Which of the following people could have played Counter-Strike?",
+    "type": "MCQ",
+    "options": {
+      "a": "Richard H. Leir",
+      "b": "Paul Erickson",
+      "c": "Tom Brennan",
+      "d": "Nehemiah Grew"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 379,
+    "question": "Which of the following people could have played Star Wars: Knights of the Old Republic?",
+    "type": "MCQ",
+    "options": {
+      "a": "Arnold Diestel",
+      "b": "Andrea Jaffe",
+      "c": "J. Mandor Matson",
+      "d": "William Harding Jackson"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 380,
+    "question": "Which of the following people could have played Pac-Man?",
+    "type": "MCQ",
+    "options": {
+      "a": "Johann Kayser",
+      "b": "Alexandra Gripenberg",
+      "c": "Edward Lytton Wheeler",
+      "d": "Robert Merritt"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 381,
+    "question": "Which of the following people could have played Guitar Hero?",
+    "type": "MCQ",
+    "options": {
+      "a": "Antonio Toselli",
+      "b": "Chris Serino",
+      "c": "Harold Davenport",
+      "d": "Walcot Gibson"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 382,
+    "question": "Which of the following people could have played Archery?",
+    "type": "MCQ",
+    "options": {
+      "a": "U. S. Guyer",
+      "b": "Gerd Briese",
+      "c": "Arthur Douglas Magnay",
+      "d": "Innocenzo Cybo"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 383,
+    "question": "Which of the following people could have played Portal?",
+    "type": "MCQ",
+    "options": {
+      "a": "Ellison Kelly",
+      "b": "Henry L. Nichols",
+      "c": "David Burnford",
+      "d": "陈宽沆"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 384,
+    "question": "Which of the following people could have played Warcraft?",
+    "type": "MCQ",
+    "options": {
+      "a": "Nicholas Curwen",
+      "b": "Douglas Miller Reid",
+      "c": "Irena Obuchowska",
+      "d": "Evelina Cattermole"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 385,
+    "question": "Which of the following people could have played Dominoes?",
+    "type": "MCQ",
+    "options": {
+      "a": "Gonzalo Osorio",
+      "b": "George Byrne",
+      "c": "Heinz Eichler",
+      "d": "George Calleson"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 386,
+    "question": "Which of the following people could have played Portal?",
+    "type": "MCQ",
+    "options": {
+      "a": "August Hörschelmann",
+      "b": "Shaukat Kaifi",
+      "c": "Harold Bunger",
+      "d": "August Rupert von Vietinghoff"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 387,
+    "question": "Which of the following people could have played Guitar Hero?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yevgeny Nechayev",
+      "b": "Vilhelms Kaspars",
+      "c": "Derek Taylor",
+      "d": "Géza Simó"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 388,
+    "question": "Which of the following people could have played Billiards?",
+    "type": "MCQ",
+    "options": {
+      "a": "Johannes von Kastl",
+      "b": "Owen Maddock",
+      "c": "Will Osborne",
+      "d": "Božena Studničková"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 389,
+    "question": "Which of the following people could have played Cornhole?",
+    "type": "MCQ",
+    "options": {
+      "a": "Walter Raleigh Kibbe",
+      "b": "Wilhelm Durchdenwald",
+      "c": "Andreas Pfützner",
+      "d": "François Edmond Rattier"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 390,
+    "question": "Which of the following people could have played Fortnite?",
+    "type": "MCQ",
+    "options": {
+      "a": "Alan B. Gaylor",
+      "b": "Като, Ясуёси",
+      "c": "Jules-Aristide Bourdes-Ogouliguende",
+      "d": "Wilkinson Bird"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 391,
+    "question": "Which of the following people could have played Metroid?",
+    "type": "MCQ",
+    "options": {
+      "a": "Adolphe Gagnon",
+      "b": "Bertram Cubitt",
+      "c": "Tom Keith",
+      "d": "Carol Scrob"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 392,
+    "question": "Which of the following people could have played Minecraft?",
+    "type": "MCQ",
+    "options": {
+      "a": "Christoph Etzel",
+      "b": "Ali Sriti",
+      "c": "Peter Daniel Anthonisz",
+      "d": "Marina Coffa"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 393,
+    "question": "Which of the following people could have played Civilization?",
+    "type": "MCQ",
+    "options": {
+      "a": "John Westdahl",
+      "b": "Norman Charles Roettger, Jr.",
+      "c": "Henry L'Estrange Styleman Le Strange",
+      "d": "Paul Hainzel"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 394,
+    "question": "Which of the following people could have played Pinball?",
+    "type": "MCQ",
+    "options": {
+      "a": "Jean-Baptiste Daoust",
+      "b": "Dave Dunaway",
+      "c": "William Wayte",
+      "d": "Liliana Ragusa Gilli"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 395,
+    "question": "Which of the following people could have played Guitar Hero?",
+    "type": "MCQ",
+    "options": {
+      "a": "織田信高 (旗本)",
+      "b": "Marie Janson",
+      "c": "Redmond A. Simonsen",
+      "d": "Achille Splendore"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 396,
+    "question": "Which of the following people could have played Warcraft?",
+    "type": "MCQ",
+    "options": {
+      "a": "Jean Collet",
+      "b": "Siegfried von Forstner",
+      "c": "Herman Veldhuis",
+      "d": "Ralph Wickiser"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 397,
+    "question": "Which of the following people could have played StarCraft?",
+    "type": "MCQ",
+    "options": {
+      "a": "John Wyatt",
+      "b": "Jerry Adair",
+      "c": "John Harris",
+      "d": "Felix Dahn"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 398,
+    "question": "Which of the following people could have played Arkham Horror?",
+    "type": "MCQ",
+    "options": {
+      "a": "Shoshichi Kobayashi",
+      "b": "Birger Beckman",
+      "c": "Юрий Дмитриевич (посадник новгородский)",
+      "d": "Abby Rockefeller Mauzé"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 399,
+    "question": "Which of the following people could have played Golf?",
+    "type": "MCQ",
+    "options": {
+      "a": "Douglas Nicholls",
+      "b": "David Meiklejohn",
+      "c": "Edna O. Simpson",
+      "d": "Adolf of Nassau-Wiesbaden-Idstein"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 400,
+    "question": "Which of the following people could have played Super Mario Bros.?",
+    "type": "MCQ",
+    "options": {
+      "a": "Hans Knapp",
+      "b": "Eduard Böhl",
+      "c": "Oei Tiong Ham",
+      "d": "Tekla Ignat'evna Valentinovich"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 401,
+    "question": "Which of the following people could have played Clue?",
+    "type": "MCQ",
+    "options": {
+      "a": "Lilli Jahn",
+      "b": "Thomas Brocklebank",
+      "c": "Alfred Baldey",
+      "d": "Justin Gensoul"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 402,
+    "question": "Which of the following people could have played Duck Hunt?",
+    "type": "MCQ",
+    "options": {
+      "a": "Vincent Glinsky",
+      "b": "Bobby Black",
+      "c": "Ken Shapiro",
+      "d": "Arnold I. von Scheyern"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 403,
+    "question": "Which of the following people could have played Catan?",
+    "type": "MCQ",
+    "options": {
+      "a": "Simon Henry, Count of Lippe",
+      "b": "Edgar Björkman",
+      "c": "Louis Stark",
+      "d": "Sims Ellison"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 404,
+    "question": "Which of the following people could have played Descent: Journeys in the Dark?",
+    "type": "MCQ",
+    "options": {
+      "a": "Marvin Traub",
+      "b": "Johan Herman Kloos",
+      "c": "Leigh C. Turner",
+      "d": "Friedrich August Christian Mörlin"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 405,
+    "question": "Which of the following people could have played Tennis?",
+    "type": "MCQ",
+    "options": {
+      "a": "Joseph Samaha",
+      "b": "Ludovico Jacobilli",
+      "c": "Louis-Zéphirin Joncas",
+      "d": "Helene Benndorf"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 406,
+    "question": "Which of the following people could have played Doom?",
+    "type": "MCQ",
+    "options": {
+      "a": "Beatrice of Silesia",
+      "b": "Binglin Zhou",
+      "c": "E. P. Busygin",
+      "d": "Filip Johansson"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 407,
+    "question": "Which of the following people could have played Exploding Kittens?",
+    "type": "MCQ",
+    "options": {
+      "a": "Benito Venturini",
+      "b": "Jana Rečková",
+      "c": "Francis Vielé-Griffin",
+      "d": "Hieronymus Sillem"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 408,
+    "question": "Which of the following people could have played Chess Boxing?",
+    "type": "MCQ",
+    "options": {
+      "a": "David Samuel, 3rd Viscount Samuel",
+      "b": "Božidar Knežević",
+      "c": "Ray Keech",
+      "d": "Knud Knudsen"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 409,
+    "question": "Which of the following people could have played Billiards?",
+    "type": "MCQ",
+    "options": {
+      "a": "Jonah of Hankou",
+      "b": "Johan Vreeken",
+      "c": "Theobald Schweinpeck",
+      "d": "Paul Fischel"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 410,
+    "question": "Which of the following people could have played Pandemic?",
+    "type": "MCQ",
+    "options": {
+      "a": "Gabriele Parolari",
+      "b": "Carlos Castrodeza",
+      "c": "Leonard Hutchinson",
+      "d": "Colette Brosset"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 411,
+    "question": "Which of the following people could have played Cards Against Humanity?",
+    "type": "MCQ",
+    "options": {
+      "a": "Francesco Bascone",
+      "b": "Агафонов Яков Михайлович",
+      "c": "Johann Friedrich Carl Rath",
+      "d": "Krzysztof Gedroyć"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 412,
+    "question": "Which of the following people could have played Blood Rage?",
+    "type": "MCQ",
+    "options": {
+      "a": "Davide",
+      "b": "Giovanni Maria Filippi",
+      "c": "Anneliese Poppinga",
+      "d": "Joseph C. Baldwin"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 413,
+    "question": "Which of the following people could have played Connect Four?",
+    "type": "MCQ",
+    "options": {
+      "a": "Heinrich Nikolaus Börm",
+      "b": "Sherman Denison",
+      "c": "James Jameson",
+      "d": "Frank Davenport"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 414,
+    "question": "Which of the following people could have played Arkham Horror?",
+    "type": "MCQ",
+    "options": {
+      "a": "Louis Beketov Nielsen",
+      "b": "Bernardo Bembo",
+      "c": "Otto Aufleger",
+      "d": "Carl Kempe"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 415,
+    "question": "Which of the following people could have played Magic: The Gathering?",
+    "type": "MCQ",
+    "options": {
+      "a": "Leif G. Orvan",
+      "b": "Věra Růžičková",
+      "c": "Ellen Nordenstreng",
+      "d": "John Lingshaw"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 416,
+    "question": "Which of the following people could have played Frogger?",
+    "type": "MCQ",
+    "options": {
+      "a": "William L. Dayton",
+      "b": "Jim Reed",
+      "c": "Karl Nikolaus Sawicki",
+      "d": "Cornelius Bryan"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 417,
+    "question": "Which of the following people could have played Cornhole?",
+    "type": "MCQ",
+    "options": {
+      "a": "Jimmy Nakkuridjdilmi Nganjmirra",
+      "b": "Steve Ett",
+      "c": "Vicary Gibbs",
+      "d": "Johann Sylvius von Rothkirch"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 418,
+    "question": "Which of the following people could have played Tetris?",
+    "type": "MCQ",
+    "options": {
+      "a": "F. Orlin Tremaine",
+      "b": "Viktor Pavlovitsj Koeznetsov",
+      "c": "Robert Raphael Geis",
+      "d": "Abraham Lorenzon Westman"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 419,
+    "question": "Which of the following people could have played Quake?",
+    "type": "MCQ",
+    "options": {
+      "a": "Pierre Robert",
+      "b": "Mary Luke Tobin",
+      "c": "Michał Działoszyński",
+      "d": "William Orville Moore"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 420,
+    "question": "Which of the following people could have played The Game of Life?",
+    "type": "MCQ",
+    "options": {
+      "a": "Francis Molard",
+      "b": "Max Ellmer",
+      "c": "Joaquín Pérez Villanueva",
+      "d": "Adolf Heuken"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 421,
+    "question": "Which of the following people could have played Cards Against Humanity?",
+    "type": "MCQ",
+    "options": {
+      "a": "John O. Henes",
+      "b": "Harry South",
+      "c": "Frank Freytag von Loringhoven",
+      "d": "Anatoliy Ivanovitsj Safronov"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 422,
+    "question": "Which of the following people could have played Go?",
+    "type": "MCQ",
+    "options": {
+      "a": "Heinrich Jordan von Wuthenau",
+      "b": "Đậu Thái",
+      "c": "Harry Darbyshire",
+      "d": "Alexandre Lemoine"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 423,
+    "question": "Which of the following people could have played Crosswords?",
+    "type": "MCQ",
+    "options": {
+      "a": "Jacques Maria Cornelis Douze",
+      "b": "Christian Henrik Brasch",
+      "c": "Christoph Friedrich Sangerhausen",
+      "d": "Thomas Jordan Jarvis"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 424,
+    "question": "Which of the following people could have played Jenga?",
+    "type": "MCQ",
+    "options": {
+      "a": "Abram Rabinovich",
+      "b": "Vladimir Druzhynin",
+      "c": "Pierre Claveau",
+      "d": "Charles Vuillermet"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 425,
+    "question": "Which of the following people could have played Overwatch?",
+    "type": "MCQ",
+    "options": {
+      "a": "Don White",
+      "b": "George Schonswar",
+      "c": "Raimundo Aguiar",
+      "d": "Mats B"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 426,
+    "question": "Which of the following people could have played Minecraft?",
+    "type": "MCQ",
+    "options": {
+      "a": "Joseph Wilson Lowry",
+      "b": "Карбышева, Елена Дмитриевна",
+      "c": "John Roberts",
+      "d": "Niels Dybeck"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 427,
+    "question": "Which of the following people could have played Donkey Kong?",
+    "type": "MCQ",
+    "options": {
+      "a": "朝井景命",
+      "b": "Montague Dundas Cockburn",
+      "c": "Прокопенко, Василий Фёдорович",
+      "d": "Nicolaas van 't Wout"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 428,
+    "question": "Which of the following people could have played Portal?",
+    "type": "MCQ",
+    "options": {
+      "a": "Jerry Ahern",
+      "b": "Louis Willems",
+      "c": "Anna of Stolberg-Wernigerode",
+      "d": "Roger de Saint-Lary de Termes"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 429,
+    "question": "Which of the following people could have played Sumo Wrestling?",
+    "type": "MCQ",
+    "options": {
+      "a": "Liu Ming-chao",
+      "b": "Otto Pflugk",
+      "c": "Patrick Mynhardt",
+      "d": "Johann Georg von Lieven"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 430,
+    "question": "Which of the following people could have played Jenga?",
+    "type": "MCQ",
+    "options": {
+      "a": "Frederick William Sievers",
+      "b": "John Miller",
+      "c": "Paul Garcin",
+      "d": "Leszek Zuchowski"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 431,
+    "question": "Which of the following people could have played Mass Effect?",
+    "type": "MCQ",
+    "options": {
+      "a": "Giovanni di Francesco",
+      "b": "Heinz Friedrich Wendt",
+      "c": "Theodor Escherich",
+      "d": "Edmund V. Ludwig"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 432,
+    "question": "Which of the following people could have played Fortnite?",
+    "type": "MCQ",
+    "options": {
+      "a": "Bernhard Bergmann",
+      "b": "Pedro Larghero",
+      "c": "Franz Seghers",
+      "d": "Richard Guy Walton"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 433,
+    "question": "Which of the following people could have played Air Hockey?",
+    "type": "MCQ",
+    "options": {
+      "a": "Gene Bartow",
+      "b": "Rasmus R. Bogstad",
+      "c": "Lewis William Klinker",
+      "d": "Burchard von Meißen"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 434,
+    "question": "Which of the following people could have played Badminton?",
+    "type": "MCQ",
+    "options": {
+      "a": "Einar Sanden",
+      "b": "Ernst Wichert",
+      "c": "Johann Lucius von Salis-Haldenstein",
+      "d": "Pavol Paška"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 435,
+    "question": "Which of the following people could have played Metroid?",
+    "type": "MCQ",
+    "options": {
+      "a": "Joseph Szász",
+      "b": "Giacomo Colli",
+      "c": "Frank Slade",
+      "d": "August Wilhelm von Pletz"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 436,
+    "question": "Which of the following people could have played Roblox?",
+    "type": "MCQ",
+    "options": {
+      "a": "Nikolai Sukhozanet",
+      "b": "Inger Hanmann",
+      "c": "Stanisław Janowski",
+      "d": "Friedrich Wilhelm Tafinger"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 437,
+    "question": "Which of the following people could have played Mass Effect?",
+    "type": "MCQ",
+    "options": {
+      "a": "Amalia Wilhelmina Königsmarck",
+      "b": "August Sigl",
+      "c": "Otto Fritz Jickeli",
+      "d": "Alan Hacker"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 438,
+    "question": "Which of the following people could have played Monopoly?",
+    "type": "MCQ",
+    "options": {
+      "a": "Francis Boggs",
+      "b": "Matsudaira Tsuneo",
+      "c": "Jacob Ennis",
+      "d": "Pierre-Imbert Drevet"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 439,
+    "question": "Which of the following people could have played Paintball?",
+    "type": "MCQ",
+    "options": {
+      "a": "Stefan Gembicki",
+      "b": "Ernst Christoph Burghard Magen",
+      "c": "Les Thomas",
+      "d": "Anthony Joseph Drexel Biddle, Sr."
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 440,
+    "question": "Which of the following people could have played Doom?",
+    "type": "MCQ",
+    "options": {
+      "a": "William Swayne",
+      "b": "Henri Laborit",
+      "c": "Norman Campbell",
+      "d": "Wilhelm Hejda"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 441,
+    "question": "Which of the following people could have played Dota?",
+    "type": "MCQ",
+    "options": {
+      "a": "Wincenty Zając",
+      "b": "Helmut Schmidt",
+      "c": "Hugues Lancelot de Lusignan",
+      "d": "Henri Maillard"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 442,
+    "question": "Which of the following people could have played The Legend of Zelda?",
+    "type": "MCQ",
+    "options": {
+      "a": "Yoshiko Yamaguchi",
+      "b": "Henry Stuart",
+      "c": "Lorenzo Gigli",
+      "d": "Wilhelm Krumsiek"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 443,
+    "question": "Which of the following people could have played Air Hockey?",
+    "type": "MCQ",
+    "options": {
+      "a": "Antonín Doležálek",
+      "b": "Erich Kloss",
+      "c": "Samuel Gifford Slocum",
+      "d": "Graham Robert Allan"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 444,
+    "question": "Which of the following people could have played Pinball?",
+    "type": "MCQ",
+    "options": {
+      "a": "Eberhard Anhäuser",
+      "b": "Juozapas Paliakas",
+      "c": "Guillaume Balestrié",
+      "d": "Arrigo Poz"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 445,
+    "question": "Which of the following people could have played Candy Land?",
+    "type": "MCQ",
+    "options": {
+      "a": "Dorothy Jeakins",
+      "b": "Francisco Ruiz Estévez",
+      "c": "Johann Wolfgang Künstel",
+      "d": "Paul Trömel"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 446,
+    "question": "Which of the following people could have played Volleyball?",
+    "type": "MCQ",
+    "options": {
+      "a": "Antonio Salas",
+      "b": "Nikola Spasov",
+      "c": "Charles Conrad Abbott",
+      "d": "Paddy Anglim"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 447,
+    "question": "Which of the following people could have played Magic: The Gathering?",
+    "type": "MCQ",
+    "options": {
+      "a": "John Orr Young",
+      "b": "Dennis Eadie",
+      "c": "Percy Brooke",
+      "d": "Chuck Lumsden"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 448,
+    "question": "Which of the following people could have played Handball?",
+    "type": "MCQ",
+    "options": {
+      "a": "Jonathan Toup",
+      "b": "Timothy Taylor Merwin",
+      "c": "Jack Crayston",
+      "d": "Keith Watson"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 449,
+    "question": "Which of the following people could have played SimCity?",
+    "type": "MCQ",
+    "options": {
+      "a": "Ernesto Civardi",
+      "b": "Kurt Mattick",
+      "c": "Grant Jackson",
+      "d": "John Thornton"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 450,
+    "question": "Which of the following people could have played Gloomhaven?",
+    "type": "MCQ",
+    "options": {
+      "a": "Robert G. Rayburn",
+      "b": "Karl Bachler",
+      "c": "Julio Etchegoyen",
+      "d": "Jaroslav Vajda"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 451,
+    "question": "Which of the following people could have played Checkers?",
+    "type": "MCQ",
+    "options": {
+      "a": "Zacharias Sørensen",
+      "b": "Christopher Vincent Stanich",
+      "c": "Bertrade de Montfort",
+      "d": "Mariano De Nicolò"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 452,
+    "question": "Which of the following people could have played Minecraft?",
+    "type": "MCQ",
+    "options": {
+      "a": "Evgeniy Grigorevitsj Ledin",
+      "b": "Roy Hartsfield",
+      "c": "Elizabeth Bowdoin Temple",
+      "d": "Mikhail Bernshtein"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 453,
+    "question": "Which of the following people could have played Warcraft?",
+    "type": "MCQ",
+    "options": {
+      "a": "Peter Huels",
+      "b": "Marie Simon",
+      "c": "James Leatham",
+      "d": "Kurt Zimmermann"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 454,
+    "question": "Which of the following people could have played Mass Effect?",
+    "type": "MCQ",
+    "options": {
+      "a": "Chayo Uriarte de Atilano",
+      "b": "Kiyoshi Kobayakawa",
+      "c": "Heinrich Ludwig Lattermann",
+      "d": "Andreas Berg"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 455,
+    "question": "Which of the following people could have played Water Polo?",
+    "type": "MCQ",
+    "options": {
+      "a": "Eduardo Serrano",
+      "b": "Michael Field",
+      "c": "Basil Dowling",
+      "d": "Daniel Linn Gooch"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 456,
+    "question": "Which of the following people could have played Roblox?",
+    "type": "MCQ",
+    "options": {
+      "a": "Anna Maria Dietrich",
+      "b": "Willa Baum",
+      "c": "Fred Antoine Angermayer",
+      "d": "Gerrit T. Thorn"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 457,
+    "question": "Which of the following people could have played Handball?",
+    "type": "MCQ",
+    "options": {
+      "a": "Friedrich Christian von Edelsheim",
+      "b": "Sebastián Ágreda",
+      "c": "Pierre Anfosso",
+      "d": "Enrico Mazzolani"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 458,
+    "question": "Which of the following people could have played Volleyball?",
+    "type": "MCQ",
+    "options": {
+      "a": "Hermann Leopoldi",
+      "b": "Jonathan Magbie",
+      "c": "Gennadiy Dmitrievitsj Tsokolaev",
+      "d": "Anne Sheepshanks"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 459,
+    "question": "Which of the following people could have played Pokémon Red and Blue?",
+    "type": "MCQ",
+    "options": {
+      "a": "Sarah Frances Smiley",
+      "b": "Nemo Gaines",
+      "c": "Adrian V. Stokes",
+      "d": "John Smith Athelstane"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 460,
+    "question": "Which of the following people could have played Exploding Kittens?",
+    "type": "MCQ",
+    "options": {
+      "a": "Giuseppe Merlin",
+      "b": "Marília Pêra",
+      "c": "Ángel Guimerà",
+      "d": "Alfred Ekstam"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 461,
+    "question": "Which of the following people could have played Pinball?",
+    "type": "MCQ",
+    "options": {
+      "a": "James Fuller",
+      "b": "Ivan Milčetić",
+      "c": "Bill Jennings",
+      "d": "Domenico Romano"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 462,
+    "question": "Which of the following people could have played Chess?",
+    "type": "MCQ",
+    "options": {
+      "a": "Frank Crowther Roberts",
+      "b": "William-Jordan",
+      "c": "Cecil Aylmer Cameron",
+      "d": "Saint Fursey"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 463,
+    "question": "Which of the following people could have played Halo: Combat Evolved?",
+    "type": "MCQ",
+    "options": {
+      "a": "Roger G. DeKok",
+      "b": "Sophie Below",
+      "c": "Johann Christoph Pfaff",
+      "d": "William Danvers"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 464,
+    "question": "Which of the following people could have played Soccer?",
+    "type": "MCQ",
+    "options": {
+      "a": "Otto Zytphen-Adeler",
+      "b": "Helmut Schwindt",
+      "c": "Richard Weyl",
+      "d": "Elton Engstrom, Jr."
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 465,
+    "question": "Which of the following people could have played Risk?",
+    "type": "MCQ",
+    "options": {
+      "a": "Rajmundo Kunić",
+      "b": "Sir John Lowther, 1st Baronet, of Lowther",
+      "c": "Helmut Leicht",
+      "d": "Luc Van Hoyweghen"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 466,
+    "question": "Which of the following people could have played Chess Boxing?",
+    "type": "MCQ",
+    "options": {
+      "a": "Aarón Castellanos",
+      "b": "Katherine A. Towle",
+      "c": "Walter John Mathams",
+      "d": "Geoffrey Squire"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 467,
+    "question": "Which of the following people could have played Gloomhaven?",
+    "type": "MCQ",
+    "options": {
+      "a": "Wilhelm Kewenig",
+      "b": "Philip Osondu",
+      "c": "John Calcraft",
+      "d": "Mireille Louis"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 468,
+    "question": "Which of the following people could have played Blood Rage?",
+    "type": "MCQ",
+    "options": {
+      "a": "Manuel da Costa Braz",
+      "b": "Francis Yao Asare",
+      "c": "Christian Ernst Gehrich",
+      "d": "Nicolaus Michael Oppel"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 469,
+    "question": "Which of the following people could have played Gloomhaven?",
+    "type": "MCQ",
+    "options": {
+      "a": "John C. Buechner",
+      "b": "Daniel Hoffman",
+      "c": "Carel Wouter Visscher",
+      "d": "Александр Сухов"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 470,
+    "question": "Which of the following people could have played Baseball?",
+    "type": "MCQ",
+    "options": {
+      "a": "Ken Doraty",
+      "b": "Vitale II Michele",
+      "c": "Franz Bernhöft",
+      "d": "Robert Reyher"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 471,
+    "question": "Which of the following people could have played Pandemic?",
+    "type": "MCQ",
+    "options": {
+      "a": "Francesco Antonio Punzi",
+      "b": "Trinle Gyatso",
+      "c": "Langdon Cheves",
+      "d": "Jean-Jacques Pauvert"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 472,
+    "question": "Which of the following people could have played Air Hockey?",
+    "type": "MCQ",
+    "options": {
+      "a": "Augustus Lunn",
+      "b": "Princess Charlotte Amalie Wilhelmine of Schleswig-Holstein-Sonderburg-Plön",
+      "c": "Mathilde de Morny",
+      "d": "Leo Kokle"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 473,
+    "question": "Which of the following people could have played Final Fantasy?",
+    "type": "MCQ",
+    "options": {
+      "a": "Joe Willie Wilkins",
+      "b": "Philippus Brietius",
+      "c": "John Michael Manos",
+      "d": "Claude Rostollant"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 474,
+    "question": "Which of the following people could have played Tafl?",
+    "type": "MCQ",
+    "options": {
+      "a": "Eduard Morian",
+      "b": "Michiko Yamaoka",
+      "c": "Aleksy Antkiewicz",
+      "d": "沈田子"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 475,
+    "question": "Which of the following people could have played The Last of Us?",
+    "type": "MCQ",
+    "options": {
+      "a": "Józef Balicki",
+      "b": "Ladislav z Boskovic",
+      "c": "Zoran Antonijević",
+      "d": "Irena Nowak"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 476,
+    "question": "Which of the following people could have played Roblox?",
+    "type": "MCQ",
+    "options": {
+      "a": "Hisayoshi Uwai",
+      "b": "Sir Edward Vaughan Colt, 5th Bt.",
+      "c": "Jerzy Ziomek",
+      "d": "Lorenzo Lippi"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 477,
+    "question": "Which of the following people could have played Monopoly?",
+    "type": "MCQ",
+    "options": {
+      "a": "Richard Corbett",
+      "b": "Nugent Welch",
+      "c": "Ian Tomlinson",
+      "d": "André Siméon Olivier Dupin de Beaumont"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 478,
+    "question": "Which of the following people could have played Dominoes?",
+    "type": "MCQ",
+    "options": {
+      "a": "Franz Albrecht Medicus",
+      "b": "Joshua Mathiot",
+      "c": "Werner von Ellerbach",
+      "d": "Gladys Rankin"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 479,
+    "question": "Which of the following people could have played Pokémon Red and Blue?",
+    "type": "MCQ",
+    "options": {
+      "a": "Kanae Hatano",
+      "b": "Amédée Baumgartner",
+      "c": "Don Paquette",
+      "d": "Cölestin Josef Ganglbauer"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 480,
+    "question": "Which of the following people could have played Ticket to Ride?",
+    "type": "MCQ",
+    "options": {
+      "a": "Denis D'Amour",
+      "b": "Колосов, Леонид Викторович",
+      "c": "François Salson",
+      "d": "John Cochrane"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 481,
+    "question": "Which of the following people could have played Uno?",
+    "type": "MCQ",
+    "options": {
+      "a": "Ben Davidson",
+      "b": "William Mackey Cruikshank",
+      "c": "Rafal Wloczewski",
+      "d": "Johannes Loew"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 482,
+    "question": "Which of the following people could have played Air Hockey?",
+    "type": "MCQ",
+    "options": {
+      "a": "John Robinson Lytton",
+      "b": "Roman Maksimovich Volkov",
+      "c": "Gale Sondergaard",
+      "d": "Hilda Cowham"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 483,
+    "question": "Which of the following people could have played Golf?",
+    "type": "MCQ",
+    "options": {
+      "a": "Rudolf Brun",
+      "b": "Xavier de Mérode",
+      "c": "Gerard Leeu",
+      "d": "William B. Todd"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 484,
+    "question": "Which of the following people could have played Battleship?",
+    "type": "MCQ",
+    "options": {
+      "a": "John Chamberlain Ward",
+      "b": "René Guilly",
+      "c": "Johann Wilhelm Deel",
+      "d": "Josiah Barber"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 485,
+    "question": "Which of the following people could have played Scrabble?",
+    "type": "MCQ",
+    "options": {
+      "a": "Arthur Watson",
+      "b": "Andrew Fisher Bunner",
+      "c": "Jean François Gaspard Fornier de Clauselles",
+      "d": "Jaroslav Šťastný"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 486,
+    "question": "Which of the following people could have played Volleyball?",
+    "type": "MCQ",
+    "options": {
+      "a": "Gregory Possehl",
+      "b": "Jean Dumont",
+      "c": "Evelyn Lina Beckles",
+      "d": "Božo Lazarević"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 487,
+    "question": "Which of the following people could have played Soccer?",
+    "type": "MCQ",
+    "options": {
+      "a": "Alejandro Valencia Joo",
+      "b": "Erik Waaler",
+      "c": "Eddie Reed",
+      "d": "Adolf Rzepko"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 488,
+    "question": "Which of the following people could have played Tetris?",
+    "type": "MCQ",
+    "options": {
+      "a": "Chlodwig, 7th Prince of Hohenlohe-Schillingsfürst",
+      "b": "Juan Martín Leguizamón",
+      "c": "Matthew Mead",
+      "d": "José Palomino y Quintana"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 489,
+    "question": "Which of the following people could have played Laser Tag?",
+    "type": "MCQ",
+    "options": {
+      "a": "Alf Jefferies",
+      "b": "Henry A. R. Pollock",
+      "c": "Кондратьев Евгений Владимирович",
+      "d": "Otto Rosset"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 490,
+    "question": "Which of the following people could have played Metroid?",
+    "type": "MCQ",
+    "options": {
+      "a": "Louis Rock",
+      "b": "Frederick William Godfrey",
+      "c": "Josephine Theresia Fallscheer",
+      "d": "Pierre della Faille de Leverghem"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 491,
+    "question": "Which of the following people could have played Judo?",
+    "type": "MCQ",
+    "options": {
+      "a": "Joaquim Tomás Lobo de Ávila",
+      "b": "Jim Stiger",
+      "c": "Johannes Christian Nattermann",
+      "d": "Johnny Jordan"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 492,
+    "question": "Which of the following people could have played Scythe?",
+    "type": "MCQ",
+    "options": {
+      "a": "Reg Arnold",
+      "b": "Tony Vos",
+      "c": "Григорий Мануилович Навроцкий",
+      "d": "Henry Wansey"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 493,
+    "question": "Which of the following people could have played Paintball?",
+    "type": "MCQ",
+    "options": {
+      "a": "Pat Dealy",
+      "b": "Théodore Jung",
+      "c": "Don Sharpe",
+      "d": "Sven Rosman"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 494,
+    "question": "Which of the following people could have played Age of Empires?",
+    "type": "MCQ",
+    "options": {
+      "a": "Guy Palmer",
+      "b": "Boris Hambourg",
+      "c": "Vasyl Bilozersky",
+      "d": "Peter J. Huggins"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 495,
+    "question": "Which of the following people could have played Minecraft?",
+    "type": "MCQ",
+    "options": {
+      "a": "Christopher Morris",
+      "b": "Andrzej Kopczyński",
+      "c": "Jie Liu",
+      "d": "Queen Kapiolani"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 496,
+    "question": "Which of the following people could have played Star Wars: X-Wing Miniatures?",
+    "type": "MCQ",
+    "options": {
+      "a": "John Fox Watson",
+      "b": "Sir Charles Warde, 1st Baronet",
+      "c": "Noel Mkandawire",
+      "d": "Harvey Fergusson"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 497,
+    "question": "Which of the following people could have played Exploding Kittens?",
+    "type": "MCQ",
+    "options": {
+      "a": "Jacob P. Leese",
+      "b": "Zhao Meng",
+      "c": "Fernando Ureña Rib",
+      "d": "Roger Henrard"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 498,
+    "question": "Which of the following people could have played Laser Tag?",
+    "type": "MCQ",
+    "options": {
+      "a": "Hubert Schiffer",
+      "b": "Anthony de Haen",
+      "c": "Enzo Vecchiè",
+      "d": "Te Rangi Hīroa"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 499,
+    "question": "Which of the following people could have played Snooker?",
+    "type": "MCQ",
+    "options": {
+      "a": "Christian Adam Fries",
+      "b": "Ole Christophersen Blom",
+      "c": "Giovanni Angelo Altemps",
+      "d": "Anna Feldhusen"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 500,
+    "question": "Which of the following people could have played Overwatch?",
+    "type": "MCQ",
+    "options": {
+      "a": "Luigi Novarese",
+      "b": "David Rittenhouse",
+      "c": "Prince August of Saxe-Gotha-Altenburg",
+      "d": "Patricia Goldsmith"
+    },
+    "answer": "d"
+  }
+]

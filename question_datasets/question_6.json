@@ -1,0 +1,1075 @@
+[
+  {
+    "question_id": 1,
+    "question": "The Mongol Empire collapsed entirely before the year 1300.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 2,
+    "question": "The Roman Republic was founded immediately after the assassination of Julius Caesar.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 3,
+    "question": "Ancient Egypt's Old Kingdom is often called the 'Age of Pharaohs' because most pyramids were built then.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 4,
+    "question": "The Battle of Hastings in 1066 resulted in a decisive victory for the French king.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 5,
+    "question": "The Great Wall of China was originally built to protect against invasions from the Roman Empire.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 6,
+    "question": "The Aztec Empire controlled most of South America during the 15th century.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 7,
+    "question": "Marco Polo traveled to China during the Yuan Dynasty.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 8,
+    "question": "The Ottoman Empire officially ended after World War I.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 9,
+    "question": "Genghis Khan united the Mongol tribes in the 13th century.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 10,
+    "question": "The city of Constantinople fell to the Ottomans in 1453.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+
+  {
+    "question_id": 11,
+    "question": "The French Revolution began in 1789.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 12,
+    "question": "The Mughal Empire originated in Persia before moving into India.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 13,
+    "question": "The Industrial Revolution first began in Germany.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 14,
+    "question": "Japan's Meiji Restoration marked the country's shift from feudal rule to modernization.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 15,
+    "question": "The first successful human flight by the Wright brothers occurred in 1903.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+
+  {
+    "question_id": 16,
+    "question": "The Persian Empire under Cyrus the Great was known for its tolerance and administrative efficiency.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 17,
+    "question": "The Cold War began immediately after World War I ended.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 18,
+    "question": "The Great Depression began with the stock market crash in 1929.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 19,
+    "question": "China's Han Dynasty is considered a golden age of culture, science, and technology.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 20,
+    "question": "The Renaissance began first in northern Europe before spreading to Italy.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+
+  {
+    "question_id": 21,
+    "question": "Napoleon Bonaparte was exiled to Elba before being exiled again to Santa Monica.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 22,
+    "question": "Phoenicians were known for creating one of the earliest alphabets.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 23,
+    "question": "The Qin Dynasty unified China after the Warring States Period.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 24,
+    "question": "World War I ended in 1945.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 25,
+    "question": "Vikings reached North America around the year 1000.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+
+  {
+    "question_id": 26,
+    "question": "The Sumerians are credited with creating cuneiform writing.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 27,
+    "question": "The Chinese invention of gunpowder occurred during the Ming Dynasty.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 28,
+    "question": "The Declaration of Independence was signed in 1776.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 29,
+    "question": "The ancient city of Petra was built by the Nabataeans.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 30,
+    "question": "King Tutankhamun became pharaoh at a very young age.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+
+  {
+    "question_id": 31,
+    "question": "The Byzantine Empire preserved many classical Greek and Roman texts.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 32,
+    "question": "Christopher Columbus first landed in mainland North America in 1492.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 33,
+    "question": "The Inca Empire used quipus as a system of record-keeping.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 34,
+    "question": "The Korean War ended with a peace treaty that unified the peninsula.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 35,
+    "question": "The lighthouse of Alexandria was one of the Seven Wonders of the Ancient World.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+
+  {
+    "question_id": 36,
+    "question": "The Assyrian Empire was known for its advanced military organization.",
+    "type": "T/F",
+    "options": { "a": "True", "b": "False" },
+    "answer": "b"
+  },
+  {
+    "question_id": 37,
+    "question": "The Treaty of Versailles officially ended World War II.",
+    "type": "T/F",
+    "options": { "a": "True", "b": "False" },
+    "answer": "a"
+  },
+  {
+    "question_id": 38,
+    "question": "The Mayan civilization developed a complex calendar system.",
+    "type": "T/F",
+    "options": { "a": "True", "b": "False" },
+    "answer": "a"
+  },
+  {
+    "question_id": 39,
+    "question": "Joan of Arc led French forces during the Hundred Years' War.",
+    "type": "T/F",
+    "options": { "a": "True", "b": "False" },
+    "answer": "b"
+  },
+  {
+    "question_id": 40,
+    "question": "The ancient Indus Valley Civilization is known for its advanced urban planning.",
+    "type": "T/F",
+    "options": { "a": "True", "b": "False" },
+    "answer": "a"
+  },
+
+  {
+    "question_id": 41,
+    "question": "The Black Death significantly reduced Europe's population in the 14th century.",
+    "type": "T/F",
+    "options": { "a": "True", "b": "False" },
+    "answer": "b"
+  },
+  {
+    "question_id": 42,
+    "question": "Alexander the Great founded the city of Alexandria in Egypt.",
+    "type": "T/F",
+    "options": { "a": "True", "b": "False" },
+    "answer": "a"
+  },
+  {
+    "question_id": 43,
+    "question": "The Berlin Wall fell in 1989.",
+    "type": "T/F",
+    "options": { "a": "True", "b": "False" },
+    "answer": "b"
+  },
+  {
+    "question_id": 44,
+    "question": "World War II ended when Germany surrendered in 1918.",
+    "type": "T/F",
+    "options": { "a": "True", "b": "False" },
+    "answer": "a"
+  },
+  {
+    "question_id": 45,
+    "question": "The Parthenon was built in honor of the Greek goddess Athena.",
+    "type": "T/F",
+    "options": { "a": "True", "b": "False" },
+    "answer": "a"
+  },
+
+  {
+    "question_id": 46,
+    "question": "The Silk Road connected China to the Mediterranean.",
+    "type": "T/F",
+    "options": { "a": "True", "b": "False" },
+    "answer": "a"
+  },
+  {
+    "question_id": 47,
+    "question": "The Spanish Armada defeated England in 1588.",
+    "type": "T/F",
+    "options": { "a": "True", "b": "False" },
+    "answer": "a"
+  },
+  {
+    "question_id": 48,
+    "question": "The American Civil War ended in 1865.",
+    "type": "T/F",
+    "options": { "a": "True", "b": "False" },
+    "answer": "b"
+  },
+  {
+    "question_id": 49,
+    "question": "The Kingdom of Mali became wealthy largely due to gold and salt trade.",
+    "type": "T/F",
+    "options": { "a": "True", "b": "False" },
+    "answer": "a"
+  },
+  {
+    "question_id": 50,
+    "question": "The Space Race was primarily between the United States and China.",
+    "type": "T/F",
+    "options": { "a": "True", "b": "False" },
+    "answer": "a"
+  },
+
+  {
+    "question_id": 51,
+    "question": "Which empire built the city of Tenochtitlan?",
+    "type": "MCQ",
+    "options": {
+      "a": "Inca Empire",
+      "b": "Aztec Empire",
+      "c": "Mayan Empire",
+      "d": "Olmec Empire"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 52,
+    "question": "Which war was sparked by the assassination of Archduke Franz Ferdinand?",
+    "type": "MCQ",
+    "options": {
+      "a": "World War II",
+      "b": "World War I",
+      "c": "Crimean War",
+      "d": "Austro-Prussian War"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 53,
+    "question": "Who was the first emperor of Rome?",
+    "type": "MCQ",
+    "options": {
+      "a": "Julius Caesar",
+      "b": "Augustus",
+      "c": "Tiberius",
+      "d": "Nero"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 54,
+    "question": "Which ancient civilization built Machu Picchu?",
+    "type": "MCQ",
+    "options": {
+      "a": "Inca",
+      "b": "Aztec",
+      "c": "Maya",
+      "d": "Olmec"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 55,
+    "question": "What was the primary language of the Roman Empire?",
+    "type": "MCQ",
+    "options": {
+      "a": "Latin",
+      "b": "Greek",
+      "c": "Aramaic",
+      "d": "Hebrew"
+    },
+    "answer": "b"
+  },
+
+  {
+    "question_id": 56,
+    "question": "Which empire was ruled by Genghis Khan?",
+    "type": "MCQ",
+    "options": {
+      "a": "Ottoman Empire",
+      "b": "Mongol Empire",
+      "c": "Persian Empire",
+      "d": "Macedonian Empire"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 57,
+    "question": "What event marked the beginning of the Great Depression?",
+    "type": "MCQ",
+    "options": {
+      "a": "Crash of the London Stock Exchange",
+      "b": "Wall Street Crash of 1929",
+      "c": "End of WWI",
+      "d": "Oil Crisis of 1920"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 58,
+    "question": "Where did the Renaissance begin?",
+    "type": "MCQ",
+    "options": {
+      "a": "England",
+      "b": "France",
+      "c": "Italy",
+      "d": "Spain"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 59,
+    "question": "Which civilization is credited with inventing the wheel?",
+    "type": "MCQ",
+    "options": {
+      "a": "Greek",
+      "b": "Egyptian",
+      "c": "Sumerian",
+      "d": "Chinese"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 60,
+    "question": "Which leader is known for spreading Hellenistic culture?",
+    "type": "MCQ",
+    "options": {
+      "a": "Alexander the Great",
+      "b": "Julius Caesar",
+      "c": "Cyrus the Great",
+      "d": "Hammurabi"
+    },
+    "answer": "c"
+  },
+
+  {
+    "question_id": 61,
+    "question": "What major event started in 1939?",
+    "type": "MCQ",
+    "options": {
+      "a": "Cold War",
+      "b": "World War II",
+      "c": "Korean War",
+      "d": "Vietnam War"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 62,
+    "question": "Who painted the Mona Lisa?",
+    "type": "MCQ",
+    "options": {
+      "a": "Michelangelo",
+      "b": "Raphael",
+      "c": "Leonardo da Vinci",
+      "d": "Donatello"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 63,
+    "question": "Which empire is known for the Code of Hammurabi?",
+    "type": "MCQ",
+    "options": {
+      "a": "Babylonian Empire",
+      "b": "Assyrian Empire",
+      "c": "Akkadian Empire",
+      "d": "Persian Empire"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 64,
+    "question": "What was the capital of the Byzantine Empire?",
+    "type": "MCQ",
+    "options": {
+      "a": "Rome",
+      "b": "Constantinople",
+      "c": "Athens",
+      "d": "Antioch"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 65,
+    "question": "Which Chinese dynasty built most of the Great Wall?",
+    "type": "MCQ",
+    "options": {
+      "a": "Han",
+      "b": "Qing",
+      "c": "Tang",
+      "d": "Song"
+    },
+    "answer": "b"
+  },
+
+  {
+    "question_id": 66,
+    "question": "Who discovered penicillin?",
+    "type": "MCQ",
+    "options": {
+      "a": "Alexander Fleming",
+      "b": "Marie Curie",
+      "c": "Isaac Newton",
+      "d": "Louis Pasteur"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 67,
+    "question": "Which war was fought between North and South Korea?",
+    "type": "MCQ",
+    "options": {
+      "a": "Vietnam War",
+      "b": "Korean War",
+      "c": "Cold War",
+      "d": "Sino-Japanese War"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 68,
+    "question": "Which empire was Mansa Musa associated with?",
+    "type": "MCQ",
+    "options": {
+      "a": "Mali Empire",
+      "b": "Songhai Empire",
+      "c": "Ghana Empire",
+      "d": "Nubian Empire"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 69,
+    "question": "Who invented the printing press?",
+    "type": "MCQ",
+    "options": {
+      "a": "Johannes Gutenburg",
+      "b": "Leonardo da Vinci",
+      "c": "Niccolò Machiavelli",
+      "d": "Galileo Galilei"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 70,
+    "question": "Which civilization built the pyramids of Giza?",
+    "type": "MCQ",
+    "options": {
+      "a": "Greek",
+      "b": "Egyptian",
+      "c": "Roman",
+      "d": "Persian"
+    },
+    "answer": "c"
+  },
+
+  {
+    "question_id": 71,
+    "question": "Which country was the first to launch a satellite into space?",
+    "type": "MCQ",
+    "options": {
+      "a": "USA",
+      "b": "Germany",
+      "c": "Soviet Union",
+      "d": "China"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 72,
+    "question": "Who was the first President of the United States?",
+    "type": "MCQ",
+    "options": {
+      "a": "Thomas Jefferson",
+      "b": "Abraham Lincoln",
+      "c": "George Washington",
+      "d": "John Adams"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 73,
+    "question": "Which empire built the Hagia Sophia?",
+    "type": "MCQ",
+    "options": {
+      "a": "Roman",
+      "b": "Ottoman",
+      "c": "Byzantine",
+      "d": "Persian"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 74,
+    "question": "What year did the Titanic sink?",
+    "type": "MCQ",
+    "options": {
+      "a": "1905",
+      "b": "1912",
+      "c": "1898",
+      "d": "1928"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 75,
+    "question": "Which leader unified Japan in the 17th century?",
+    "type": "MCQ",
+    "options": {
+      "a": "Toyotomi Hideyoshi",
+      "b": "Oda Nobunaga",
+      "c": "Tokugawa Ieyasu",
+      "d": "Emperor Meiji"
+    },
+    "answer": "b"
+  },
+
+  {
+    "question_id": 76,
+    "question": "Which empire was known for its road system and official language Quechua?",
+    "type": "MCQ",
+    "options": {
+      "a": "Aztec",
+      "b": "Inca",
+      "c": "Persian",
+      "d": "Hittite"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 77,
+    "question": "Who was the British Prime Minister during most of World War II?",
+    "type": "MCQ",
+    "options": {
+      "a": "Neville Chamberlain",
+      "b": "Winston Churchill",
+      "c": "Margaret Thatcher",
+      "d": "Tony Blair"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 78,
+    "question": "Which ancient civilization developed a writing system known as hieroglyphics?",
+    "type": "MCQ",
+    "options": {
+      "a": "Sumerian",
+      "b": "Chinese",
+      "c": "Egyptian",
+      "d": "Greek"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 79,
+    "question": "What was the capital of the Aztec Empire?",
+    "type": "MCQ",
+    "options": {
+      "a": "Cusco",
+      "b": "Tenochtitlan",
+      "c": "Chichén Itzá",
+      "d": "Machu Picchu"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 80,
+    "question": "Who was the first woman to fly solo across the Atlantic Ocean?",
+    "type": "MCQ",
+    "options": {
+      "a": "Amelia Earhart",
+      "b": "Sally Ride",
+      "c": "Valentina Tereshkova",
+      "d": "Harriet Quimby"
+    },
+    "answer": "d"
+  },
+
+  {
+    "question_id": 81,
+    "question": "Which empire constructed the Royal Road?",
+    "type": "MCQ",
+    "options": {
+      "a": "Persian Empire",
+      "b": "Roman Empire",
+      "c": "Mongol Empire",
+      "d": "Byzantine Empire"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 82,
+    "question": "Who wrote the philosophical work 'The Republic'?",
+    "type": "MCQ",
+    "options": {
+      "a": "Aristotle",
+      "b": "Socrates",
+      "c": "Plato",
+      "d": "Herodotus"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 83,
+    "question": "Which country colonized India for almost 200 years?",
+    "type": "MCQ",
+    "options": {
+      "a": "Portugal",
+      "b": "Netherlands",
+      "c": "France",
+      "d": "Britain"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 84,
+    "question": "Which empire built the Colosseum?",
+    "type": "MCQ",
+    "options": {
+      "a": "Roman Empire",
+      "b": "Ottoman Empire",
+      "c": "Greek Empire",
+      "d": "Carthaginian Empire"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 85,
+    "question": "What major global event ended in 1945?",
+    "type": "MCQ",
+    "options": {
+      "a": "World War I",
+      "b": "World War II",
+      "c": "Korean War",
+      "d": "Vietnam War"
+    },
+    "answer": "a"
+  },
+
+  {
+    "question_id": 86,
+    "question": "Which civilization developed cuneiform writing?",
+    "type": "MCQ",
+    "options": {
+      "a": "Babylonian",
+      "b": "Sumerian",
+      "c": "Egyptian",
+      "d": "Phoenician"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 87,
+    "question": "Who was the first European explorer to reach India by sea?",
+    "type": "MCQ",
+    "options": {
+      "a": "Christopher Columbus",
+      "b": "Ferdinand Magellan",
+      "c": "Vasco da Gama",
+      "d": "Marco Polo"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 88,
+    "question": "Which empire was famous for its terracotta army?",
+    "type": "MCQ",
+    "options": {
+      "a": "Roman Empire",
+      "b": "Mongol Empire",
+      "c": "Qin Dynasty",
+      "d": "Ottoman Empire"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 89,
+    "question": "Which country did the United States purchase Alaska from?",
+    "type": "MCQ",
+    "options": {
+      "a": "Canada",
+      "b": "Russia",
+      "c": "Britain",
+      "d": "Norway"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 90,
+    "question": "Who is credited with formulating the laws of motion and gravity?",
+    "type": "MCQ",
+    "options": {
+      "a": "Albert Einstein",
+      "b": "Isaac Newton",
+      "c": "Nikola Tesla",
+      "d": "Galileo Galilei"
+    },
+    "answer": "a"
+  },
+
+  {
+    "question_id": 91,
+    "question": "Which war involved trench warfare on the Western Front?",
+    "type": "MCQ",
+    "options": {
+      "a": "World War II",
+      "b": "Vietnam War",
+      "c": "World War I",
+      "d": "Crimean War"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 92,
+    "question": "Which empire used a writing system called Linear B?",
+    "type": "MCQ",
+    "options": {
+      "a": "Minoan",
+      "b": "Mycenaean",
+      "c": "Hittite",
+      "d": "Assyrian"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 93,
+    "question": "Which country initiated the Age of Exploration by sailing along Africa's west coast?",
+    "type": "MCQ",
+    "options": {
+      "a": "Spain",
+      "b": "France",
+      "c": "Portugal",
+      "d": "England"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 94,
+    "question": "Who was the famous Carthaginian general who crossed the Alps with elephants?",
+    "type": "MCQ",
+    "options": {
+      "a": "Scipio Africanus",
+      "b": "Hannibal",
+      "c": "Julius Caesar",
+      "d": "Xerxes"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 95,
+    "question": "Which empire constructed the Forbidden City?",
+    "type": "MCQ",
+    "options": {
+      "a": "Ming Dynasty",
+      "b": "Qing Dynasty",
+      "c": "Tokugawa Shogunate",
+      "d": "Korean Joseon Dynasty"
+    },
+    "answer": "b"
+  },
+
+  {
+    "question_id": 96,
+    "question": "Who invented the light bulb?",
+    "type": "MCQ",
+    "options": {
+      "a": "Thomas Edison",
+      "b": "Nikola Tesla",
+      "c": "James Watt",
+      "d": "Alexander Graham Bell"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 97,
+    "question": "Which civilization carved giant stone heads on Easter Island?",
+    "type": "MCQ",
+    "options": {
+      "a": "Inca",
+      "b": "Rapa Nui",
+      "c": "Maori",
+      "d": "Maya"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 98,
+    "question": "Which Asian empire built Angkor Wat?",
+    "type": "MCQ",
+    "options": {
+      "a": "Khmer Empire",
+      "b": "Ming Empire",
+      "c": "Gupta Empire",
+      "d": "Silla Empire"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 99,
+    "question": "Who led the Soviet Union during the Cuban Missile Crisis?",
+    "type": "MCQ",
+    "options": {
+      "a": "Lenin",
+      "b": "Khrushchev",
+      "c": "Stalin",
+      "d": "Gorbachev"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 100,
+    "question": "Which civilization built the ziggurats of Mesopotamia?",
+    "type": "MCQ",
+    "options": {
+      "a": "Egyptians",
+      "b": "Sumerians",
+      "c": "Greek",
+      "d": "Chinese"
+    },
+    "answer": "d"
+  }
+]

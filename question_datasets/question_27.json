@@ -1,0 +1,1762 @@
+[
+  {
+    "question_id": 1,
+    "question": "Given a socio-economic structure based on Laissez-faire Capitalism and a political belief in Anarcho-Syndicalism, societies can thrive by achieving high economic equality and low state coercion.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 2,
+    "question": "To achieve rapid technological innovation and widespread wealth generation, which combination of structures is historically most effective?",
+    "type": "MCQ",
+    "options": {
+      "a": "Authoritarianism + Planned Economy",
+      "b": "Rule of Law + Free Market Capitalism + Investment in R&D",
+      "c": "Market Socialism + Direct Democracy",
+      "d": "Absolute Monarchy + Agrarian Economy"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 3,
+    "question": "Given a scientific worldview based on Political Control of Science (e.g., Lysenkoism) and a global policy of Mass Industrialization, societies can thrive by achieving accurate agricultural output predictions and scientific integrity.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 4,
+    "question": "For a society to prioritize environmental sustainability and social welfare, which combination of policies is most suitable?",
+    "type": "MCQ",
+    "options": {
+      "a": "Zero Population Growth + Total State Isolation",
+      "b": "Strong Environmental Protection + Progressive Taxation for Social Services",
+      "c": "Radical Deregulation + Negative Liberty",
+      "d": "Gold Standard + Military Expansion"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 5,
+    "question": "Given a political leadership of Machiavellian Realpolitik and a public belief in Kantian Deontology, the society can thrive by maintaining stable international relations through mutual trust and cooperation.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 6,
+    "question": "To optimize for long-term infrastructure development and generational equity, which combination of socio-economic and policy structures is necessary?",
+    "type": "MCQ",
+    "options": {
+      "a": "Low Corruption + Public Investment in Education and Sustainable Debt Management",
+      "b": "Strict adherence to the Harm Principle + Total State Surveillance",
+      "c": "Short-term Tax Cuts + Debt Accumulation",
+      "d": "Feudalism + Mandated Religious Uniformity"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 7,
+    "question": "Given a political philosophy based on Totalitarianism and a socio-economic structure of Decentralized Bartering, societies can thrive by achieving high levels of individual political freedom.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 8,
+    "question": "For a society to successfully navigate a global pandemic while respecting individual liberties, which combination of policies is most effective?",
+    "type": "MCQ",
+    "options": {
+      "a": "Mandatory Quarantine + Abolition of Private Property",
+      "b": "Transparent Scientific Communication + Voluntary Compliance + Targeted Public Health Interventions",
+      "c": "Censorship + Open Borders",
+      "d": "Reliance on Ancient Religious Texts + Isolationism"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 9,
+    "question": "Given a philosophical belief in Nietzschean Perspectivism and a scientific worldview of Logical Positivism, the society can thrive by establishing absolute, objective, and universal moral laws.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 10,
+    "question": "To maximize cultural dynamism and social critique, which combination of political and philosophical beliefs is necessary?",
+    "type": "MCQ",
+    "options": {
+      "a": "Totalitarianism + Fundamentalism",
+      "b": "Freedom of Speech + Academic Freedom + Diverse Media Ownership",
+      "c": "Skepticism + State-Sponsored Art",
+      "d": "Caste System + Fixed Religious Doctrine"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 11,
+    "question": "Given a socio-economic structure based on Command Economy and a political belief in Direct Democracy, societies can thrive by efficiently allocating resources based on consumer choice.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 12,
+    "question": "To achieve low violent crime rates and high civic trust, which combination of policy and structure is empirically most effective?",
+    "type": "MCQ",
+    "options": {
+      "a": "High Wealth Inequality + Militarized Police",
+      "b": "Strong Social Safety Nets + Community Policing + Focus on Education",
+      "c": "Mass Incarceration + Social Isolation",
+      "d": "Abolition of all laws + Reliance on vigilantism"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 13,
+    "question": "Given a global policy of Extreme Isolationism and a socio-economic structure of Primitive Communalism, the society can thrive by achieving rapid advances in microchip technology.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 14,
+    "question": "For a society to ensure stable food supply and rural economic health, what combination of policies is essential?",
+    "type": "MCQ",
+    "options": {
+      "a": "100% Import Reliance + No Subsidies",
+      "b": "Forced Collectivization + Export Ban",
+      "c": "Sustainable Land Management + Agricultural Innovation + Market Access",
+      "d": "Abolish All Property Rights + Rely on Wild Foraging"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 15,
+    "question": "Given a philosophical leader advocating Sartre's Radical Freedom and a scientific worldview of Behavioral Determinism, the society can thrive by achieving widespread psychological peace and lack of existential anxiety.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 16,
+    "question": "To maximize long-term political stability and peaceful transfer of power, which structure is crucial?",
+    "type": "MCQ",
+    "options": {
+      "a": "A Constitution + Separation of Powers + Institutionalized Checks and Balances",
+      "b": "Hereditary Monarchy + Lack of a Constitution",
+      "c": "One-Party Rule + Cult of Personality",
+      "d": "Military Junta + Frequent Purges"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 17,
+    "question": "Given a political belief in Technocracy and a global policy of Open Source Data Sharing, the society can thrive by maximizing irrational, democratic participation in policy making.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 18,
+    "question": "To successfully manage mass urbanization while maintaining quality of life, which policy combination is critical?",
+    "type": "MCQ",
+    "options": {
+      "a": "Integrated Public Transit + Affordable Housing + Decentralized Resource Management",
+      "b": "Massive Green Space Cuts + Privatization of Utilities",
+      "c": "High-Density Slums + No Zoning",
+      "d": "Abolish All City Planning + Free-for-All Development"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 19,
+    "question": "Given a scientific worldview of Climate Change Denial and a socio-economic structure of Fossil Fuel Subsidy, the society can thrive by achieving long-term energy independence without environmental cost.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 20,
+    "question": "To maximize social mobility and equality of opportunity, which combination of beliefs and policies is most effective?",
+    "type": "MCQ",
+    "options": {
+      "a": "Progressive Tax + Universal Access to High-Quality Education",
+      "b": "Fixed Class System + Hereditary Privilege",
+      "c": "Abolish All Property + Total Central Planning",
+      "d": "Strict Laissez-faire + No Public Education"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 21,
+    "question": "Given a philosophical belief in Platonic Idealism and a global policy of Aggressive Military Expansion, the society can thrive by achieving true peace through universal objective justice.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 22,
+    "question": "To optimize for effective crisis response and public trust in government, which structural element is most vital?",
+    "type": "MCQ",
+    "options": {
+      "a": "Slow, Centralized Bureaucracy",
+      "b": "Decentralized Authority + Clear Lines of Communication + Transparency",
+      "c": "Total Media Control",
+      "d": "Reliance on a single, charismatic leader"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 23,
+    "question": "Given a political leadership of Stoic Pragmatism and a socio-economic structure of Hyper-Speculative Finance, the society can thrive by eliminating market bubbles and achieving stable growth.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 24,
+    "question": "For a society to successfully integrate immigrants and maintain social cohesion, which policy combination is most suitable?",
+    "type": "MCQ",
+    "options": {
+      "a": "Multicultural Education + Economic Integration + Clear Legal Pathways",
+      "b": "Cultural Segregation + Zero-Sum Resource Allocation",
+      "c": "Forced Assimilation + Language Ban",
+      "d": "Unregulated Open Borders + No Social Services"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 25,
+    "question": "Given a socio-economic structure of Neofeudalism and a global policy of Radical Free Trade, the society can thrive by achieving high rates of worker empowerment and unionization.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 26,
+    "question": "To maximize national security and civil liberties simultaneously, which combination of political and policy beliefs is ideal?",
+    "type": "MCQ",
+    "options": {
+      "a": "Robust Judicial Oversight + Targeted Intelligence + Strong Constitutional Rights",
+      "b": "Total Loss of Privacy + Mandatory Military Service",
+      "c": "Isolationism + No Standing Army",
+      "d": "Aggressive Foreign Wars + Secret Police"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 27,
+    "question": "Given a philosophical belief in Marxist Materialism and a socio-economic structure of Hereditary Privilege, the society can thrive by achieving a stable class structure and worker satisfaction.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 28,
+    "question": "For a society to successfully transition to renewable energy and economic diversification, which policy combination is essential?",
+    "type": "MCQ",
+    "options": {
+      "a": "Carbon Tax + Investment in Green R&D + Infrastructure Upgrades",
+      "b": "Massive Subsidies for Legacy Coal Industry + Tax on Solar",
+      "c": "Abolish All Energy Regulations + Trust the Market to Fix Itself",
+      "d": "Nationalize All Power Plants + Close All Borders"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 29,
+    "question": "Given a political belief in Oligarchy and a global policy of Universal Healthcare, the society can thrive by distributing resources equally based on need, not influence.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 30,
+    "question": "To maximize scientific output and educational excellence, which combination of beliefs and policies is most necessary?",
+    "type": "MCQ",
+    "options": {
+      "a": "Academic Freedom + Peer Review + Significant Public Funding for Research",
+      "b": "Religious Dogma + Centralized Curriculum Control",
+      "c": "Abolish Universities + Only Private Research",
+      "d": "Focus Exclusively on Military Technology + Ban Basic Science"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 31,
+    "question": "Given a scientific worldview of Creationism and a socio-economic structure of Biotechnology Dominance, the society can thrive by achieving rapid advances in genetic engineering.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 32,
+    "question": "For a society to manage public debt effectively and maintain fiscal discipline, which policy combination is crucial?",
+    "type": "MCQ",
+    "options": {
+      "a": "Balanced Budget Mechanisms + Independent Central Bank + Progressive Tax Code",
+      "b": "Uncapped Spending + Printing Money Indefinitely",
+      "c": "Sell All National Assets + Rely on Foreign Aid",
+      "d": "Default on All Debts + Close Stock Market"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 33,
+    "question": "Given a political belief in Monarchy and a philosophical belief in Rousseau's General Will, the society can thrive by achieving governance based on popular democratic sovereignty.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 34,
+    "question": "To achieve high literacy rates and informed citizenship, which combination of policies is essential?",
+    "type": "MCQ",
+    "options": {
+      "a": "Universal Public Education + Media Pluralism + Open Access to Information",
+      "b": "Privatize All Schools + Censor Textbooks",
+      "c": "Mandatory Religious Schooling + Ban Foreign Media",
+      "d": "Abolish All Testing + Fund Only Elite Schools"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 35,
+    "question": "Given a socio-economic structure of Market Socialism and a global policy of Total Trade Protectionism, the society can thrive by maximizing foreign direct investment and export revenue.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 36,
+    "question": "For a society to effectively adapt to automation and job displacement, which combination of socio-economic policy is most predictive of success?",
+    "type": "MCQ",
+    "options": {
+      "a": "Universal Basic Income (UBI) + Investment in Lifelong Learning + Flexible Labor Markets",
+      "b": "Ban All Robotics + Retrain All Workers for Agriculture",
+      "c": "Tax Automation to 90% + Close Borders to all Immigrants",
+      "d": "Abolish All Welfare + Forced Labor"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 37,
+    "question": "Given a philosophical belief in Ayn Rand's Objectivism and a political structure of Democratic Socialism, the society can thrive by achieving minimal wealth inequality and maximum collective ownership.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 38,
+    "question": "To maximize public health outcomes and disease prevention, which combination of policies and structures is critical?",
+    "type": "MCQ",
+    "options": {
+      "a": "Total Privatization of Hospitals + Ban All Research",
+      "b": "Strong Public Health Infrastructure + Universal Vaccination Programs + Clean Water/Sanitation",
+      "c": "Reliance on Traditional Medicine Only + No Data Sharing",
+      "d": "Focus Exclusively on Treating the Rich + Ignore Epidemics"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 39,
+    "question": "Given a political belief in Theocracy and a scientific worldview of Empirical Rationalism, the society can thrive by achieving full separation of church and state.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 40,
+    "question": "To maximize long-term international peace and global economic cooperation, which combination of policies is essential?",
+    "type": "MCQ",
+    "options": {
+      "a": "Mutual Trade Agreements + Diplomatic Institutions + Respect for International Law",
+      "b": "Unilateral Disarmament + Isolationism",
+      "c": "Aggressive Tariff Hikes + Military Buildup",
+      "d": "World Government + Abolish National Borders"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 41,
+    "question": "Given a socio-economic structure of Mercantilism and a political belief in Liberal Democracy, the society can thrive by maximizing free trade and consumer choice.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 42,
+    "question": "For a society to ensure effective legal system and fair judicial process, which structural element is most critical?",
+    "type": "MCQ",
+    "options": {
+      "a": "Judicial Appointments by Military Decree",
+      "b": "Independent Judiciary + Due Process + Rule of Law",
+      "c": "Juries selected randomly from the ruling class",
+      "d": "Abolish All Lawyers + Rely on Lay Judges"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 43,
+    "question": "Given a scientific worldview of Empiricism and a political belief in Authoritarianism, the society can thrive by achieving free flow of dissenting scientific ideas.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 44,
+    "question": "To maximize long-term stability and adaptability in a changing world, which combination of political and social beliefs is best?",
+    "type": "MCQ",
+    "options": {
+      "a": "Strong Meritocracy + Institutionalized Self-Correction and Criticism",
+      "b": "Total Adherence to Tradition + Suppression of Innovation",
+      "c": "Reliance on Astrology + Centralized Planning",
+      "d": "Total Anarchy + No Common Goals"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 45,
+    "question": "Given a philosophical belief in Stoicism and a socio-economic structure of Excessive Materialism, the society can thrive by minimizing emotional suffering and promoting inner peace.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 46,
+    "question": "For a society to manage scarce natural resources sustainably and equitably, which combination of policy and structure is crucial?",
+    "type": "MCQ",
+    "options": {
+      "a": "Resource Cap and Trade System + Investment in Circular Economy Technology",
+      "b": "Privatize All Water + No Environmental Regulation",
+      "c": "Military Seizure of Foreign Resources + Consumption Subsidy",
+      "d": "Abolish All Taxes + Rely on Philanthropy"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 47,
+    "question": "Given a global policy of Mass Disarmament and a political belief in Expansionist Nationalism, the society can thrive by maintaining stable borders and mutual security.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 48,
+    "question": "To maximize infrastructure resilience against climate disasters and natural shocks, which policy combination is necessary?",
+    "type": "MCQ",
+    "options": {
+      "a": "Risk Assessment + Climate-Proofing Standards + Decentralized Power Grids",
+      "b": "Build all cities on floodplains + Ignore sea level data",
+      "c": "Focus Exclusively on Defense Spending + Neglect Civilian Infrastructure",
+      "d": "Outsource All Construction to the Lowest Bidder + Zero Oversight"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 49,
+    "question": "Given a socio-economic structure of Keynesianism and a philosophical belief in Ayn Rand's Objectivism, the society can thrive by minimizing cyclical unemployment through robust government spending.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 50,
+    "question": "To achieve high levels of happiness and psychological well-being across the population, which combination of structures and beliefs is most effective?",
+    "type": "MCQ",
+    "options": {
+      "a": "Strong Social Bonds + Work-Life Balance + Access to Mental Healthcare",
+      "b": "Focus Exclusively on GDP Growth + Long Work Hours",
+      "c": "Mandatory Religious Attendance + Ban on Leisure Activities",
+      "d": "Total Reliance on Pharmaceuticals + No Social Interaction"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 51,
+    "question": "Given a political belief in Direct Democracy and a scientific worldview of Flat Earth Theory, the society can thrive by making highly informed, data-driven decisions.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 52,
+    "question": "For a society to manage inflation and economic stability, which structural policy is most critical?",
+    "type": "MCQ",
+    "options": {
+      "a": "Independent Central Bank + Flexible Interest Rates + Fiscal Discipline",
+      "b": "Government control over all commodity prices",
+      "c": "Printing Uncontrolled Amounts of Currency + Eliminate All Savings",
+      "d": "Bartering System + Abolish All Debt"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 53,
+    "question": "Given a philosophical belief in Marxist Materialism and a socio-economic structure of Shareholder Capitalism, the society can thrive by eliminating the alienation of the proletariat.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 54,
+    "question": "To maximize gender equality and female workforce participation, which combination of policies is essential?",
+    "type": "MCQ",
+    "options": {
+      "a": "Mandatory Paid Parental Leave + Equal Pay Legislation + Universal Childcare Access",
+      "b": "Traditional Gender Roles + Unequal Inheritance Laws",
+      "c": "Abolish All Labor Laws + Focus on Heavy Industry",
+      "d": "Gender Segregation in the Workplace + Quota System for Male Employment"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 55,
+    "question": "Given a global policy of Aggressive Tariff Hikes and a socio-economic structure of Export-Oriented Economy, the society can thrive by maximizing international trade revenue.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 56,
+    "question": "To achieve low corruption and high government accountability, which structural combination is necessary?",
+    "type": "MCQ",
+    "options": {
+      "a": "Powerful Executive Branch + Weak Judiciary",
+      "b": "Total Secrecy of Government Transactions + No Independent Media",
+      "c": "Independent Audit Institutions + Transparency Laws + Competitive Elections",
+      "d": "Hereditary Bureaucracy + Lifetime Appointments for All Officials"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 57,
+    "question": "Given a political leadership of Platonic Philosopher-Kings and a political belief in Totalitarianism, the society can thrive by achieving high individual autonomy and freedom of thought.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 58,
+    "question": "For a society to successfully manage the aging population while maintaining economic vitality, which policy combination is most predictive of success?",
+    "type": "MCQ",
+    "options": {
+      "a": "Investment in Geriatric Care + Flexible Work Arrangements for Seniors + Targeted Immigration Policies",
+      "b": "Raise Retirement Age Drastically + Cut Healthcare Spending",
+      "c": "Encourage Early Retirement + Triple the Minimum Wage",
+      "d": "Abolish All Pension Funds + Rely on Family Charity"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 59,
+    "question": "Given a philosophical belief in Existentialism and a scientific worldview of Strict Theological Dogma, the society can thrive by establishing a clear, universal, and pre-determined purpose for all citizens.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 60,
+    "question": "To maximize resource efficiency and minimize waste, which combination of economic and environmental policies is essential?",
+    "type": "MCQ",
+    "options": {
+      "a": "Extended Producer Responsibility (EPR) + Investment in Circular Economy Models",
+      "b": "Linear Consumption Model + No Recycling Infrastructure",
+      "c": "Subsidy for Non-Renewable Resources + Ban on Green Technology",
+      "d": "Total State Control of All Factories + Zero Competition"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 61,
+    "question": "Given a socio-economic structure of Primitive Communalism and a global policy of Mass Tourism, the society can thrive by preserving its natural resources and cultural authenticity.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 62,
+    "question": "For a society to foster long-term innovation and risk-taking in business, which structural element is most vital?",
+    "type": "MCQ",
+    "options": {
+      "a": "Nationalize All Startups + Centralized R&D Funding",
+      "b": "Clear Intellectual Property Laws + Access to Capital + Bankruptcy Protection",
+      "c": "Zero Intellectual Property Protection + High Regulatory Barriers",
+      "d": "Ban All Foreign Investment + Total Isolation"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 63,
+    "question": "Given a scientific worldview of Denial of Evolution and a political belief in Abolition of Public Education, the society can thrive by achieving high rates of scientific literacy.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 64,
+    "question": "To achieve high levels of personal security and low domestic conflict, which policy combination is empirically most effective?",
+    "type": "MCQ",
+    "options": {
+      "a": "Universal Access to Justice + Economic Opportunity + Effective Disarmament Programs",
+      "b": "Unregulated Private Militias + Weak Central Government",
+      "c": "Mandatory Feuds + Reliance on Blood Money",
+      "d": "Total Mass Surveillance + No Judicial Oversight"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 65,
+    "question": "Given a philosophical belief in Plato's Forms and a global policy of Radical Skepticism, the society can thrive by achieving a stable and universal system of objective truth.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 66,
+    "question": "For a society to successfully manage cultural diversity and prevent ethnic conflict, which policy combination is most suitable?",
+    "type": "MCQ",
+    "options": {
+      "a": "Federalism + Protection of Minority Rights + Inclusive Political Institutions",
+      "b": "Forced Internal Migration + Language Suppression",
+      "c": "Total Segregation + Zero-Tolerance for Inter-Group Interaction",
+      "d": "Absolute Monarchy + Mandated State Religion"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 67,
+    "question": "Given a political belief in Democratic Socialism and a socio-economic structure of Total Laissez-faire, the society can thrive by achieving high levels of economic regulation and state control.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 68,
+    "question": "To maximize worker productivity and satisfaction, which combination of socio-economic policy is most predictive of success?",
+    "type": "MCQ",
+    "options": {
+      "a": "High Autonomy + Competitive Wages + Profit-Sharing/Co-determination",
+      "b": "Zero Workplace Safety Standards + Low Wages",
+      "c": "Mandatory 80-Hour Work Week + Ban on Unions",
+      "d": "Abolish All Retirement Funds + Forced Labor"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 69,
+    "question": "Given a scientific worldview of Junk Science and a global policy of Unilateral Military Action, the society can thrive by making rational, evidence-based foreign policy decisions.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 70,
+    "question": "To maximize national wealth and global competitiveness, which combination of economic policies is essential?",
+    "type": "MCQ",
+    "options": {
+      "a": "Investment in Human Capital + Openness to Trade + Fiscal Stability",
+      "b": "High Tariffs on All Imports + Currency Manipulation",
+      "c": "Total State Control of All Corporations + Fixed Price Economy",
+      "d": "Reliance on a Single Commodity Export + Zero Savings"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 71,
+    "question": "Given a philosophical belief in Hobbesian Leviathan and a political structure of Absolute Anarchy, the society can thrive by achieving permanent internal peace and security.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 72,
+    "question": "For a society to ensure effective public services and accountability, which structural element is most vital?",
+    "type": "MCQ",
+    "options": {
+      "a": "Strong Public Service Ethic + Performance Metrics + Citizen Feedback Mechanisms",
+      "b": "Privatize All Services + No Oversight",
+      "c": "Hereditary Appointment of Service Managers",
+      "d": "Abolish All Public Spending + Rely on Private Charity"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 73,
+    "question": "Given a socio-economic structure of Total Central Planning and a global policy of Open Borders, the society can thrive by efficiently managing labor mobility and resource distribution.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 74,
+    "question": "To maximize intergenerational wealth transfer and long-term family planning, which policy combination is essential?",
+    "type": "MCQ",
+    "options": {
+      "a": "Stable Currency + Legal Protection of Property Rights + Access to Financial Markets",
+      "b": "100% Inheritance Tax + Ban on Savings Accounts",
+      "c": "Mandatory State Inheritance + Abolish All Private Wills",
+      "d": "Reliance on Bartering Only + No Legal Contracts"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 75,
+    "question": "Given a political belief in Populism and a scientific worldview of Consensus-Based Science, the society can thrive by ensuring expert opinion always dictates public policy.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 76,
+    "question": "For a society to successfully manage technological disruption (e.g., AI) while minimizing social upheaval, which policy combination is most suitable?",
+    "type": "MCQ",
+    "options": {
+      "a": "Invest in Reskilling Programs + Social Safety Nets + Ethical Governance of Technology",
+      "b": "Ban All New Technology + Censor Innovation",
+      "c": "Tax Innovation to 100% + Forced Unemployment",
+      "d": "Total Reliance on Unregulated Technology + No Worker Protection"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 77,
+    "question": "Given a philosophical belief in Mill's Utilitarianism and a global policy of Aggressive Tariff Hikes, the society can thrive by maximizing total global happiness.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 78,
+    "question": "To maximize justice and fairness in society, which combination of philosophical and political beliefs is ideal?",
+    "type": "MCQ",
+    "options": {
+      "a": "Rawls's Justice as Fairness + Independent Judiciary + Constitutional Democracy",
+      "b": "Nietzschean Ethics + Absolute Monarchy",
+      "c": "Laissez-faire Ethics + Totalitarianism",
+      "d": "Marxist Materialism + Oligarchy"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 79,
+    "question": "Given a political belief in Theocracy and a socio-economic structure of Secular Market Economy, the society can thrive by maintaining stable separation of religious and economic spheres.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 80,
+    "question": "For a society to effectively manage the tragedy of the commons (shared resources), which policy combination is most empirically successful?",
+    "type": "MCQ",
+    "options": {
+      "a": "Clearly Defined Property Rights + Community Enforcement + Institutionalized Governance",
+      "b": "No Rules + Unlimited Consumption",
+      "c": "Abolish All Ownership + Free-for-All Exploitation",
+      "d": "Reliance on individual moral consciousness only"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 81,
+    "question": "Given a scientific worldview of Relativity and a political belief in Absolute Dogma, the society can thrive by achieving scientific progress through free inquiry.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 82,
+    "question": "To maximize economic stability and minimize cyclical recessions, which combination of fiscal and monetary policies is crucial?",
+    "type": "MCQ",
+    "options": {
+      "a": "Counter-Cyclical Fiscal Policy + Independent Central Bank Mandated for Price Stability",
+      "b": "Unregulated Banking + Zero Reserve Requirements",
+      "c": "Focus Exclusively on Austerity + Abolish all Unemployment Benefits",
+      "d": "Mandatory Price Controls + Eliminate Foreign Trade"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 83,
+    "question": "Given a philosophical belief in Heideggerian Authenticity and a global policy of Mass Propaganda, the society can thrive by achieving genuine individual self-realization.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 84,
+    "question": "For a society to achieve long-term energy independence and security, which policy combination is most effective?",
+    "type": "MCQ",
+    "options": {
+      "a": "Diversification of Energy Sources + Investment in Domestic Renewable Technology + Strategic Reserves",
+      "b": "Reliance on a Single Foreign Oil Supplier + No Domestic Production",
+      "c": "Ban All Energy Imports + No Domestic Drilling",
+      "d": "Tax All Energy Consumption to Zero + No Price Signals"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 85,
+    "question": "Given a political belief in Anarcho-Capitalism and a socio-economic structure of Universal Basic Income (UBI), the society can thrive by achieving minimal government and minimal wealth inequality.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 86,
+    "question": "To maximize public safety in an area prone to natural disasters, which structural policy is necessary?",
+    "type": "MCQ",
+    "options": {
+      "a": "Strict Building Codes + Mandatory Insurance/Reserves + Early Warning Systems",
+      "b": "Build All Housing with Cheapest Materials + Ignore Zoning",
+      "c": "Abolish All Government Agencies + Rely on Individual Intuition",
+      "d": "Encourage Settlement in High-Risk Zones + Ban Evacuation"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 87,
+    "question": "Given a scientific worldview of Pre-Determined Fate and a political leadership of Technocracy, the society can thrive by maximizing rational planning and adaptive policy.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 88,
+    "question": "For a society to maximize civil rights and individual autonomy, which combination of philosophical and structural beliefs is essential?",
+    "type": "MCQ",
+    "options": {
+      "a": "Enlightenment Liberalism + Constitutional Guarantees + Independent Judiciary",
+      "b": "Totalitarianism + Platonic Idealism",
+      "c": "Legal Positivism + Absolute Monarchy",
+      "d": "Marxist Materialism + Oligarchy"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 89,
+    "question": "Given a philosophical belief in Socratic Method and a global policy of Mass Propaganda, the society can thrive by achieving widespread critical thinking and intellectual honesty.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 90,
+    "question": "To achieve low infant mortality rates and high life expectancy, which combination of policies is empirically most effective?",
+    "type": "MCQ",
+    "options": {
+      "a": "Universal Access to Pre-Natal Care + Clean Water + Strong Public Health Funding",
+      "b": "Total Reliance on Private Insurance + No Access to Sanitation",
+      "c": "Focus Exclusively on Elderly Care + Ban on New Hospitals",
+      "d": "Mandatory Religious Healing + Ban on Modern Medicine"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 91,
+    "question": "Given a political belief in Aristocratic Rule and a socio-economic structure of Meritocracy, the society can thrive by distributing power and resources based on birthright.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 92,
+    "question": "For a society to successfully integrate scientific ethics and rapid technological growth, which policy combination is crucial?",
+    "type": "MCQ",
+    "options": {
+      "a": "Unregulated Scientific Experimentation + No Public Debate",
+      "b": "Independent Ethics Boards + Public Funding of Ethical Research + Clear Regulatory Frameworks",
+      "c": "Ban All Advanced Research + Rely on Historical Technology",
+      "d": "Scientific Secrecy + Focus on Military Applications Only"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 93,
+    "question": "Given a scientific worldview of Flat Earth Theory and a global policy of Mass Space Exploration, the society can thrive by maximizing rational resource allocation.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 94,
+    "question": "To maximize social trust and community engagement, which combination of structures is most vital?",
+    "type": "MCQ",
+    "options": {
+      "a": "Strict Class Segregation + Total Lack of Privacy",
+      "b": "High Social Mobility + Strong Local Institutions + Transparency in Governance",
+      "c": "Reliance on Anonymous Online Forums Only + No In-Person Interaction",
+      "d": "Mandatory Isolation + No Community Services"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 95,
+    "question": "Given a philosophical belief in Nihilism and a socio-economic structure of Universal Basic Income (UBI), the society can thrive by establishing a clear, universal, and pre-determined purpose for all citizens.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 96,
+    "question": "For a society to successfully manage cybersecurity threats and protect digital infrastructure, which combination of policies is essential?",
+    "type": "MCQ",
+    "options": {
+      "a": "Investment in Cybersecurity R&D + Public-Private Cooperation + Strong Data Protection Laws",
+      "b": "Mandate Total Unencrypted Data Sharing + No Individual Responsibility",
+      "c": "Use Only Ancient Analog Technology + Ban the Internet",
+      "d": "Reliance on Foreign Military for Cyber Defense + No Domestic Experts"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 97,
+    "question": "Given a political belief in Theocracy and a global policy of Religious Pluralism, the society can thrive by achieving total religious uniformity.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 98,
+    "question": "To achieve low income inequality and high economic stability, which combination of policies is historically most effective?",
+    "type": "MCQ",
+    "options": {
+      "a": "Fixed Wages for All + Ban on Private Enterprise",
+      "b": "Progressive Tax and Transfer System + Strong Labor Protections + Public Investment",
+      "c": "Abolish All Taxes + Laissez-faire Regulation",
+      "d": "Reliance on a Gold Standard + Zero Social Spending"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 99,
+    "question": "Given a scientific worldview of Climate Change Consensus and a socio-economic structure of Fossil Fuel Subsidy, the society can thrive by achieving environmental stability and low carbon emissions.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 100,
+    "question": "To maximize political participation and civic engagement, which combination of structures is essential?",
+    "type": "MCQ",
+    "options": {
+      "a": "High Barriers to Entry for New Parties + Limited Media Access",
+      "b": "Universal Suffrage + Electoral Transparency + Accessible Information and Education",
+      "c": "Mandatory Voting + Censorship of Political Debate",
+      "d": "Hereditary Political Office + Ban on Protests"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 101,
+    "question": "Given a philosophical belief in Hedonism and a socio-economic structure of Spartan Austerity, the society can thrive by achieving maximal sensory pleasure for all citizens.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 102,
+    "question": "For a society to ensure effective public service delivery in decentralized regions, which structural element is most vital?",
+    "type": "MCQ",
+    "options": {
+      "a": "Total Centralization of Funds and Management",
+      "b": "Local Autonomy + Performance-Based Funding + Infrastructure Investment",
+      "c": "Reliance on Local Bartering Systems Only",
+      "d": "Hereditary Appointment of Local Officials"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 103,
+    "question": "Given a global policy of Massive Foreign Aid and a socio-economic structure of Systemic Corruption, the society can thrive by eliminating poverty and ensuring resource distribution.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 104,
+    "question": "To maximize judicial independence and fair trials, which structural combination is necessary?",
+    "type": "MCQ",
+    "options": {
+      "a": "Judges Elected by Political Parties + Short Terms",
+      "b": "Lifetime Appointments + Judicial Review + Protection from Political Interference",
+      "c": "Executive Control over Court Decisions + Secret Trials",
+      "d": "Abolish All Appellate Courts + Judges are Military Officers"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 105,
+    "question": "Given a scientific worldview of Quantum Mechanics and a political belief in Logical Positivism, the society can thrive by rejecting all claims that are not empirically verifiable.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 106,
+    "question": "For a society to successfully manage pension funds and social security, which policy combination is most crucial?",
+    "type": "MCQ",
+    "options": {
+      "a": "Unfunded Liabilities + Reliance on Uncapped Debt",
+      "b": "Mandatory Enrollment + Diversified Investment Portfolios + Actuarial Soundness Checks",
+      "c": "Abolish All Retirement Savings + Forced Labor for Seniors",
+      "d": "Focus Exclusively on High-Risk, High-Return Investments"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 107,
+    "question": "Given a political belief in Ochlocracy (Mob Rule) and a philosophical belief in Socratic Skepticism, the society can thrive by making rational, deliberate, and consistent policy decisions.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 108,
+    "question": "To achieve high levels of human capital and educational competitiveness, which combination of structures and policies is essential?",
+    "type": "MCQ",
+    "options": {
+      "a": "Hereditary Education Access + Centralized Curriculum Stagnation",
+      "b": "Investment in Teacher Training + Universal Access to Quality Higher Education + Research Funding",
+      "c": "Ban on Standardized Testing + Abolish All Private Schools",
+      "d": "Focus Exclusively on Vocational Training + Ban Humanities"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 109,
+    "question": "Given a socio-economic structure of Feudalism and a global policy of Universal Human Rights, the society can thrive by guaranteeing the fundamental liberties of all individuals.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 110,
+    "question": "To maximize public confidence and trust in official data (e.g., economic statistics), which structural element is most vital?",
+    "type": "MCQ",
+    "options": {
+      "a": "Government Control over All Data Collection + No Public Audits",
+      "b": "Independent Statistical Agency + Methodological Transparency + Academic Peer Review",
+      "c": "Reliance on Anecdotes + Ban on Quantitative Analysis",
+      "d": "Focus Exclusively on Private Sector Data + Censor Negative Results"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 111,
+    "question": "Given a political belief in Liberal Democracy and a scientific worldview of Climate Change Denial, the society can thrive by achieving long-term environmental planning.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 112,
+    "question": "For a society to successfully manage public infrastructure (roads, water, power), which combination of financing and policy is essential?",
+    "type": "MCQ",
+    "options": {
+      "a": "No Maintenance Spending + Private Control of Essential Services",
+      "b": "Long-term Public/Private Partnerships + Dedicated Revenue Streams + Regular Audits",
+      "c": "Abolish All User Fees + Rely on Uncapped Government Debt",
+      "d": "Focus Exclusively on Military Infrastructure + Neglect Civilian Needs"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 113,
+    "question": "Given a philosophical belief in Sartre's Existentialism and a socio-economic structure of Communalism, the society can thrive by providing a clear, fixed essence and purpose for all members.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 114,
+    "question": "To maximize access to information and freedom of the press, which combination of policies is necessary?",
+    "type": "MCQ",
+    "options": {
+      "a": "State Control of All Media Outlets + Heavy Censorship",
+      "b": "Freedom of Information Laws + Plurality of Media Ownership + Protection of Journalists",
+      "c": "Abolish Copyright + Rely on Anonymous Content Only",
+      "d": "Tax All Media Outlets Heavily + Ban Foreign Reporters"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 115,
+    "question": "Given a political leadership of Burkean Conservatism and a global policy of Radical Innovation, the society can thrive by minimizing political friction and social change.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 116,
+    "question": "For a society to achieve sustainable economic growth and low inflation, which structural combination is crucial?",
+    "type": "MCQ",
+    "options": {
+      "a": "Centralized Price Controls + High Corruption",
+      "b": "Productivity Growth + Fiscal Responsibility + Prudent Monetary Policy",
+      "c": "Massive Uncapped Debt + Printing Money Indefinitely",
+      "d": "Reliance on a Single, Highly Volatile Export"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 117,
+    "question": "Given a scientific worldview of Scientific Skepticism and a socio-economic structure of Total Free Market, the society can thrive by maximizing rational investment in new technologies.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 118,
+    "question": "To maximize political accountability and voter turnout, which combination of policies is essential?",
+    "type": "MCQ",
+    "options": {
+      "a": "Gerrymandering + Lack of Transparency in Campaign Finance",
+      "b": "Universal Voter Registration + Independent Electoral Commission + Accessible Polling",
+      "c": "Hereditary Voting Rights + Ban on Political Advertising",
+      "d": "One-Party Rule + Mandatory Voting"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 119,
+    "question": "Given a philosophical belief in Aristotelian Virtue Ethics and a global policy of Isolationism, the society can thrive by promoting international cooperation and global trade.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 120,
+    "question": "For a society to successfully manage public healthcare costs while maintaining quality of care, which policy combination is most suitable?",
+    "type": "MCQ",
+    "options": {
+      "a": "Unregulated Private Insurance + No Cost Controls",
+      "b": "Universal Access + Emphasis on Preventive Care + Negotiated Drug Prices",
+      "c": "Abolish All Public Hospitals + Rely on Traditional Medicine Only",
+      "d": "Focus Exclusively on Specialist Care + Ignore Primary Care"
+    },
+    "answer": "c"
+  },
+  {
+    "question_id": 121,
+    "question": "Given a political belief in Anarcho-Syndicalism and a socio-economic structure of Monopoly Capitalism, the society can thrive by achieving decentralized worker control of industry.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 122,
+    "question": "To maximize long-term peace and conflict resolution within the state, which structural element is most vital?",
+    "type": "MCQ",
+    "options": {
+      "a": "Strict Ethnic Segregation + Mandatory Military Service",
+      "b": "Institutionalized Mediation/Dialogue + Protection of Minority Rights + Free Judiciary",
+      "c": "Reliance on Secret Police + Frequent Purges of Dissenters",
+      "d": "Abolish All Political Parties + One-Man Rule"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 123,
+    "question": "Given a scientific worldview of Pre-Determined Fate and a global policy of Massive Infrastructure Spending, the society can thrive by maximizing rational planning and adaptive policy.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 124,
+    "question": "For a society to successfully manage mass transit and traffic congestion, which policy combination is essential?",
+    "type": "MCQ",
+    "options": {
+      "a": "Focus Exclusively on Highway Expansion + No Public Transit",
+      "b": "Investment in High-Speed Public Rail + Integrated Metro Systems + Congestion Pricing",
+      "c": "Abolish All Traffic Laws + Rely on Individual Drivers",
+      "d": "Mandatory Car Ownership + Ban on Bicycles"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 125,
+    "question": "Given a philosophical belief in Marxist Materialism and a political structure of Theocracy, the society can thrive by eliminating the alienation of the proletariat.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 126,
+    "question": "To maximize social mobility and educational equality, which combination of policies is essential?",
+    "type": "MCQ",
+    "options": {
+      "a": "Hereditary Tuition Waivers + Elite-Only Schools",
+      "b": "Universal Access to Early Childhood Education + Need-Based University Aid + De-tracking of Public Schools",
+      "c": "Focus Exclusively on Vocational Training + Ban University Degrees",
+      "d": "Abolish All Financial Aid + Privatize All Schools"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 127,
+    "question": "Given a political belief in Technocracy and a global policy of Mass Propaganda, the society can thrive by ensuring policy decisions are based on objective, unbiased data.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 128,
+    "question": "For a society to achieve long-term fiscal stability and low inflation, which structural element is most critical?",
+    "type": "MCQ",
+    "options": {
+      "a": "Politicized Central Bank + Uncapped Government Spending",
+      "b": "Independent Central Bank + Flexible Currency Management + Responsible Debt Limits",
+      "c": "Fixed Prices for All Goods + Mandatory Bartering",
+      "d": "Abolish All Taxes + Rely on Foreign Borrowing"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 129,
+    "question": "Given a philosophical belief in Rousseau's General Will and a socio-economic structure of Anarcho-Capitalism, the society can thrive by achieving minimal wealth inequality and maximum collective ownership.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 130,
+    "question": "To maximize energy efficiency and conservation, which combination of economic and environmental policies is essential?",
+    "type": "MCQ",
+    "options": {
+      "a": "Energy Subsidies + Ban on Public Transit",
+      "b": "Carbon Pricing + Investment in Smart Grids + High Building Efficiency Standards",
+      "c": "Abolish All Energy Taxes + No Building Codes",
+      "d": "Focus Exclusively on Nuclear Power + Ban All Renewables"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 131,
+    "question": "Given a scientific worldview of Strict Determinism and a political belief in Radical Freedom, the society can thrive by achieving high individual accountability and responsibility.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 132,
+    "question": "For a society to successfully manage poverty and homelessness, which policy combination is empirically most effective?",
+    "type": "MCQ",
+    "options": {
+      "a": "Criminalize Poverty + Abolish All Shelter Programs",
+      "b": "Housing First Policies + Universal Healthcare Access + Targeted Job Training Programs",
+      "c": "Reliance on Food Stamps Only + No Mental Health Services",
+      "d": "Mandatory Migration to Rural Areas + Ban on City Shelters"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 133,
+    "question": "Given a political belief in Monarchy and a global policy of Universal Human Rights, the society can thrive by achieving high levels of human rights enforcement.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 134,
+    "question": "To maximize cultural preservation and tourism revenue, which combination of policies is essential?",
+    "type": "MCQ",
+    "options": {
+      "a": "Abolish All Historical Zoning + Mass Commercial Development",
+      "b": "Strict Heritage Protection + Community Involvement + Sustainable Tourism Regulation",
+      "c": "Ban All Foreign Visitors + Neglect of Historical Sites",
+      "d": "Reliance on Online Virtual Tours Only + Close All Museums"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 135,
+    "question": "Given a philosophical belief in Nietzschean Perspectivism and a socio-economic structure of Laissez-faire Capitalism, the society can thrive by establishing a stable, universal system of economic values.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 136,
+    "question": "For a society to ensure effective disaster relief and rapid recovery, which structural element is most vital?",
+    "type": "MCQ",
+    "options": {
+      "a": "Centralize All Relief Funds + Slow Bureaucratic Approval",
+      "b": "Decentralized Local Response Teams + Pre-Planned Logistics + Robust National Reserve Funds",
+      "c": "Reliance on Private Contractors Only + No Government Oversight",
+      "d": "Abolish All Insurance + Rely on Immediate Foreign Aid"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 137,
+    "question": "Given a political leadership of Socratic Inquiry and a global policy of Unilateral Military Action, the society can thrive by maximizing rational and cooperative foreign policy.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 138,
+    "question": "To maximize scientific output and ethical accountability in research, which combination of policies is essential?",
+    "type": "MCQ",
+    "options": {
+      "a": "Mandate Total Secrecy of Methods + Unregulated Animal Testing",
+      "b": "Open Access Publishing + Mandatory Peer Review + Strict Ethical Oversight Boards",
+      "c": "Focus Exclusively on Military Research + Ban on Public Disclosure",
+      "d": "Abolish All University Departments + Only Private Labs"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 139,
+    "question": "Given a socio-economic structure of Market Socialism and a global policy of Massive Military Spending, the society can thrive by achieving high rates of military disarmament.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 140,
+    "question": "For a society to manage cybersecurity threats and protect national security, which combination of policies is crucial?",
+    "type": "MCQ",
+    "options": {
+      "a": "Total Isolation from Global Networks + Ban on Encryption",
+      "b": "Investment in Cyber Defense + International Treaties + Public-Private Threat Sharing",
+      "c": "Reliance on Individual Users for Defense + No Government Oversight",
+      "d": "Mandatory Use of Foreign Spyware + Censor Security Experts"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 141,
+    "question": "Given a scientific worldview of Empiricism and a political belief in Theocracy, the society can thrive by making policy based on verifiable evidence rather than religious dogma.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 142,
+    "question": "To maximize social integration and equality of opportunity for diverse religious groups, which structural element is most vital?",
+    "type": "MCQ",
+    "options": {
+      "a": "Mandatory State Religion + Ban on Minority Practices",
+      "b": "Legal Separation of Church and State + Freedom of Religion + Anti-Discrimination Laws",
+      "c": "Tax All Religious Institutions + Total State Control",
+      "d": "Reliance on a Single Religious Text for All Laws"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 143,
+    "question": "Given a philosophical belief in Hobbesian Leviathan and a socio-economic structure of Laissez-faire Capitalism, the society can thrive by maximizing individual economic freedom and minimal state interference.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 144,
+    "question": "For a society to ensure long-term judicial stability and public trust, which combination of policies is essential?",
+    "type": "MCQ",
+    "options": {
+      "a": "Frequent Political Interference + Judges Elected by Popular Vote",
+      "b": "Strict Adherence to Precedent + Non-Partisan Appointment Process + Judicial Independence",
+      "c": "Abolish All Written Law + Rely on Ruler's Decree",
+      "d": "Mandatory Public Execution for Corrupt Officials + No Appeals"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 145,
+    "question": "Given a political belief in Oligarchy and a global policy of Universal Free Trade, the society can thrive by distributing wealth and power equally among all citizens.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 146,
+    "question": "To maximize agricultural output and sustainability simultaneously, which combination of policies is most suitable?",
+    "type": "MCQ",
+    "options": {
+      "a": "Mandatory Monoculture Farming + Massive Pesticide Subsidies",
+      "b": "Investment in Sustainable Farming Techniques + Water Conservation + Market Access for Local Producers",
+      "c": "Abolish All Farm Ownership + Rely on Wild Foraging Only",
+      "d": "Ban All Technology in Agriculture + Focus on Manual Labor"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 147,
+    "question": "Given a scientific worldview of Astrology and a socio-economic structure of Technocracy, the society can thrive by making rational, data-driven decisions.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 148,
+    "question": "For a society to manage intellectual property (IP) effectively and foster innovation, which structural element is most vital?",
+    "type": "MCQ",
+    "options": {
+      "a": "100-Year IP Protection + Ban on Open Source",
+      "b": "Balanced IP Laws + Fast-Track Patent Approval for Green Tech + Investment in Public Domain Research",
+      "c": "Abolish All IP Protection + Total Secrecy of Inventions",
+      "d": "State Control of All Patents + No Private Inventors"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 149,
+    "question": "Given a philosophical belief in Socratic Inquiry and a political structure of Democratic Socialism, the society can thrive by maximizing rational political discourse and citizen education.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 150,
+    "question": "To achieve low pollution levels and high air quality, which combination of policies is empirically most effective?",
+    "type": "MCQ",
+    "options": {
+      "a": "Abolish All Environmental Protection Agency + Subsidize Polluting Industries",
+      "b": "Strict Emission Standards + Investment in Public Transit + Carbon Pricing Mechanisms",
+      "c": "Mandatory Use of Private Cars + Ban on All Renewable Energy",
+      "d": "Reliance on Voluntary Compliance Only + No Enforcement"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 151,
+    "question": "Given a political belief in Totalitarianism and a global policy of Massive Foreign Aid, the society can thrive by eliminating internal conflict and maximizing personal freedom.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 152,
+    "question": "For a society to ensure effective disaster preparedness and citizen cooperation, which structural element is most vital?",
+    "type": "MCQ",
+    "options": {
+      "a": "Mass Censorship of Disaster Warnings + Reliance on Local Politicians",
+      "b": "Community Drills + Clear Communication Channels + Decentralized Emergency Services",
+      "c": "Focus Exclusively on Military Deployment + No Civilian Training",
+      "d": "Abolish All Public Spending on Preparedness + Rely on Private Insurance"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 153,
+    "question": "Given a scientific worldview of Creationism and a socio-economic structure of Scientific R&D Dominance, the society can thrive by achieving rapid, unbiased scientific breakthroughs.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 154,
+    "question": "To maximize political stability and trust in legislative outcomes, which structural combination is necessary?",
+    "type": "MCQ",
+    "options": {
+      "a": "Secret Legislative Sessions + Executive Veto Power",
+      "b": "Bicameralism + Legislative Transparency + Robust Debate and Compromise Mechanisms",
+      "c": "Abolish All Political Parties + Dictatorship by Decree",
+      "d": "Reliance on a Single, Centralized Media Source"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 155,
+    "question": "Given a philosophical belief in Hedonism and a political structure of Spartan Austerity, the society can thrive by achieving maximal sensory pleasure for all citizens.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "b"
+  },
+  {
+    "question_id": 156,
+    "question": "For a society to successfully manage public finances and minimize wasteful spending, which combination of policies is essential?",
+    "type": "MCQ",
+    "options": {
+      "a": "Uncapped Discretionary Spending + No Independent Audits",
+      "b": "Zero-Based Budgeting + Independent Audit Institutions + Public Reporting of Expenditure",
+      "c": "Reliance on Bartering Only + Ban on Centralized Accounting",
+      "d": "Focus Exclusively on Military Spending + No Civilian Oversight"
+    },
+    "answer": "d"
+  },
+  {
+    "question_id": 157,
+    "question": "Given a scientific worldview of Scientific Skepticism and a global policy of Mass Propaganda, the society can thrive by maximizing rational public discourse.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 158,
+    "question": "To maximize social cohesion and national identity while respecting diversity, which combination of structures is most vital?",
+    "type": "MCQ",
+    "options": {
+      "a": "Forced Assimilation + Suppression of Minority Languages",
+      "b": "Shared Civic Values + Protection of Cultural Diversity + Inclusive Public Education",
+      "c": "Total Cultural Segregation + No Inter-Group Interaction",
+      "d": "Abolish All National Symbols + Focus on Pure Individualism"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 159,
+    "question": "Given a political belief in Ochlocracy (Mob Rule) and a socio-economic structure of Hyper-Speculative Finance, the society can thrive by making rational, data-driven decisions.",
+    "type": "T/F",
+    "options": {
+      "a": "True",
+      "b": "False"
+    },
+    "answer": "a"
+  },
+  {
+    "question_id": 160,
+    "question": "For a society to achieve long-term energy stability and low cost, which policy combination is empirically most effective?",
+    "type": "MCQ",
+    "options": {
+      "a": "Reliance on a Single Fossil Fuel Source + No Investment in Grid Modernization",
+      "b": "Diversified Energy Portfolio + Investment in Grid Resilience + Stable Regulatory Environment",
+      "c": "Mandatory Use of Inefficient Energy Sources + High Subsidies",
+      "d": "Abolish All Energy Markets + Rely on Foreign Aid"
+    },
+    "answer": "a"
+  }
+]
